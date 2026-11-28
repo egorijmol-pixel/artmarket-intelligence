@@ -197,6 +197,31 @@
     ]
   },
   {
+    "id": "cd9ec5c3add6c58677d1",
+    "house": "Dorotheum",
+    "country": "AT",
+    "domain": "dorotheum.com",
+    "source_type": "house",
+    "category": "art",
+    "title": "Sebastian Quast, Hände - Charity-Auktion zugunsten von Ärzte ohne Grenzen 2026/06/30 - Realized price: EUR 750 - Dorotheum",
+    "publication_at": "2026-06-30T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2X1AzVms4Skhkc2hCTDVDdFhTdDJLWmZENU9GNGxWNVRGSmNqeDdkS1ZDb3M5NEtocHdtWERfcnBhSDROM2xJR1VmNXhpYTZYLUE?oc=5",
+    "publisher_website": "https://www.dorotheum.com",
+    "native_amount": 750,
+    "native_currency": "EUR",
+    "raw_price": "EUR 750",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "3186319a7ec18e73e12c",
     "house": "Bonhams",
     "country": "Global",
