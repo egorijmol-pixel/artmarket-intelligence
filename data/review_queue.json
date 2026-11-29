@@ -1,10 +1,10 @@
 [
   {
-    "group_id": "fbf4d4708b7a2264",
+    "group_id": "cb04cf418d3d8e67",
     "title": "A Vincent Van Gogh Painting Sold for a Record $190.4 Million. First Came a Fight Over Its Nazi-Era Past. - FindLaw",
     "category_hint": "art",
-    "articles": 25,
-    "publishers": 23,
+    "articles": 26,
+    "publishers": 24,
     "indicative_usd_values": [
       190000000,
       190400000
@@ -36,6 +36,7 @@
       "c59ce53a4b30037a",
       "f2be0ef380c29ee3",
       "eedadb5fe56348d2",
+      "8fd7f80ef8c2208d",
       "4dd8d2ad17e172c1",
       "0a6dc300151f6206",
       "f85bfbf279bc3baa",
@@ -208,6 +209,15 @@
         "indicative_usd": 190000000
       },
       {
+        "candidate_id": "8fd7f80ef8c2208d",
+        "title": "A van Gogh with a complex past sells for a record $190 million at auction - Boston Herald",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JanV3T014N1BocFlxWFNwSFM2aERWX0ZpdGJGMEJPS3prZVJtZEVWRDR6OHF3ZFdrYVdndUZuQXFrU1pPRzZRVnZXOENzeHppZ3pCZ3hPVkkxUDBBczFjMFZKWXVaakQzeGVaQmN3?oc=5",
+        "publisher_name": "Boston Herald",
+        "publisher_url": "https://www.bostonherald.com",
+        "published_at": "2026-11-19T08:00:00+00:00",
+        "indicative_usd": 190000000
+      },
+      {
         "candidate_id": "4dd8d2ad17e172c1",
         "title": "Painting by van Gogh sells for record $190.4 million at Sotheby’s auction - WHIO TV",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1RYMHBiQmI3ZDJUVnFFUXlKdm1KWEJwem9nZURDNkU4ZGEzNVpjWEJiYlpmT3kzUXI0dUZDYUJhVUNwQ0tyRHhTSkJtSk85bDdReExZREphdktFVG9KVlBsN1A5amNRTkViblFyTlh2eHd3NC1udGR3eUxiMkhYdmIydVpmUHFZTG5oMVk4em9IV1F3TWdKMXNTbVZZanBCSkIzT1B2N3RTUW1GSy0ydHJtazNUMkVjOXdzZ2cwY2hsY3BB0gHYAUFVX3lxTE9tUUE5bDI3ejdUWlhabk9Zc2tuZVJ0R0Jrak9Zd0s2VUdTSUh4ZTh2ZmI1QmRXQWNPUHVRS2xLZk9uUWJqV0JEMUxGaTVKNTFuUGgyeHQ3c3VwSVlDcnRlUWdTMmpLWF9NVWhDZFZuZ0QxTUZnckUwSnNxQS11Y210NVZfN1A5c19rdl9TUUMxckl1eU12TXlBVmRFc3ZIeDhTUzRNbGxkZ2R4c2NtNDM1clFPZ0NsZnVDTG12aFBGdjVJVjdTb0MyaHpXNkRCZnN3bUgwcUY2aA?oc=5",
@@ -215,15 +225,6 @@
         "publisher_url": "https://www.whio.com",
         "published_at": "2026-11-19T08:00:00+00:00",
         "indicative_usd": 190400000
-      },
-      {
-        "candidate_id": "0a6dc300151f6206",
-        "title": "Jewish-heritage Van Gogh painting sells for about $190 million - Israel National News",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZmh3SWhCN2dCSVlPTFVYaERDTEFrV1ZTcXpCeFljRVZ5aGF3SEhINUdvZ3VSQTJ5X25mbmx1Y2tiaDBSekRwRmFRbHdZclFGR3dIY05QZDAzdw?oc=5",
-        "publisher_name": "Israel National News",
-        "publisher_url": "https://www.israelnationalnews.com",
-        "published_at": "2026-11-19T07:15:35+00:00",
-        "indicative_usd": 190000000
       }
     ]
   },
@@ -1300,78 +1301,6 @@
     ]
   },
   {
-    "group_id": "3c41449f7ab23258",
-    "title": "Sealed Copy of ‘Super Mario Bros.’ Sells for Record $3 Million at Heritage Auctions - Intelligent Collector",
-    "category_hint": "other",
-    "articles": 5,
-    "publishers": 5,
-    "indicative_usd_values": [
-      3000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-06-16T15:42:14+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "35e5ab3a61360161",
-      "b2e56d7c39f79d7a",
-      "39ecb105e11b6905",
-      "d5941f9c6cc148cc",
-      "19b02b6d18ee0ed6"
-    ],
-    "links": [
-      {
-        "candidate_id": "35e5ab3a61360161",
-        "title": "Sealed Copy of ‘Super Mario Bros.’ Sells for Record $3 Million at Heritage Auctions - Intelligent Collector",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW5rbXVTYXpGN2xySGtGYkN5a0NRM00zeW11eGVpMFE4eUYxeFBWd2d6UE8zNVJwVVk5Wk4zQ0llVmpILVE2TVR4eVRqTkttdGNqcnBLb3l1MjRfT2RULVNMdFRCbG4zUjV4OFlvMWpaYkZHc0t0cFZoSGVRb2puYWt5b3ZQVE5YaFc4UldrQldjQ2YySFcxRmNtaEtxcnVaZG1TNGR3M0huV0RLajJpLV9Hbw?oc=5",
-        "publisher_name": "Intelligent Collector",
-        "publisher_url": "",
-        "published_at": "2026-06-16T15:42:14+00:00",
-        "indicative_usd": 3000000
-      },
-      {
-        "candidate_id": "b2e56d7c39f79d7a",
-        "title": "Sealed Super Mario Bros. Copy Sells For $3 Million At Auction - Tech My Money",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjV4SlZtSE9sM2xWQWJlMVNlOFp2Q0RKd1p1TjhSWHlYd0g5ZXdRQ0JORE9mQ3cwVC1sTTRma1U4eW1DR1FnYmRacjRNanVhVDZ4SEtKeWpkc2RHZXRwaXJjajZnUnNVczlNTzdUTXQ4MG50UC15TWFpMmdlbFRjN2VzOGFac3dRTC0xTk5STWFLUdIBkgFBVV95cUxNSjV4SlZtSE9sM2xWQWJlMVNlOFp2Q0RKd1p1TjhSWHlYd0g5ZXdRQ0JORE9mQ3cwVC1sTTRma1U4eW1DR1FnYmRacjRNanVhVDZ4SEtKeWpkc2RHZXRwaXJjajZnUnNVczlNTzdUTXQ4MG50UC15TWFpMmdlbFRjN2VzOGFac3dRTC0xTk5STWFLUQ?oc=5",
-        "publisher_name": "Tech My Money",
-        "publisher_url": "https://techmymoney.com",
-        "published_at": "2026-06-15T07:00:00+00:00",
-        "indicative_usd": 3000000
-      },
-      {
-        "candidate_id": "39ecb105e11b6905",
-        "title": "Rare Super Mario Bros. Copy Sells for $3 Million at Auction - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYTkxc2xDd1BwdGhrcU1oU2tLQXRiWEhQMzU0SEJzcDFVUUFaYjZBakdPQThVeDlyc001MWZsdm9mdXZ0bzR2Z0cxT0wxX2lkS2J0SGI0Q0pMRjlzNzFfWFBSeVdOQkozaUNGT3BobVB0eVJSSTRqWE9WVnVNSlhZQnQ2allnRWc?oc=5",
-        "publisher_name": "Yahoo",
-        "publisher_url": "https://www.yahoo.com",
-        "published_at": "2026-06-15T07:00:00+00:00",
-        "indicative_usd": 3000000
-      },
-      {
-        "candidate_id": "d5941f9c6cc148cc",
-        "title": "Highest-Graded Super Mario Bros. Sells for Record $3 Million at Heritage Auctions - Heritage Auctions",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWHIxeXpxTzZ2OW5ia2V0SGlnYThYRDEzdFgyRmlIRTA5WnI1TXRFcGptZlFqbjZpTGgtZmZRbzlnM3Nxbzh0ejRJWVFkd1hvRDFZN25pQU5hRDB4Y29VVW56Mm8tel9kU3NITFlvMk9ualFNZDFCb3BDaUR5dUwzckxGSnRXVUdiTWNFbzVRNlFTdGRTQVRGNDhWdzFacXAzWFZJTXFGcEZ6aXBWYW5RSTFkQURHa2ZPQnM4LTdwRUVYMVpwZWJfSmJPZUFSQ2VkeVFES3lrZ2M2SXZxVmFEY0R3Ty1FTFZLVUxOc3hKVVpCMGRiekhkb0trTkc?oc=5",
-        "publisher_name": "Heritage Auctions",
-        "publisher_url": "https://entertainment.ha.com",
-        "published_at": "2026-06-12T07:00:00+00:00",
-        "indicative_usd": 3000000
-      },
-      {
-        "candidate_id": "19b02b6d18ee0ed6",
-        "title": "Copy of Super Mario Bros. Sells For $3 Million In Auction - Kotaku",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNjNQT1J4SlZLSk5TWVpTYW5YRG4zR3pwRWhzX05lUC1FRDM2cG1jQi1fb2FkM1dVZE9yRUJkZ0QzLTdBZTk5RE1iNDVWRXdMX1ZfQ2ZJVmdEVk9QajRmWmJaSTR4ejBBUGVKb0E1S1NIc083TzhzVUEwTFR2NGdWVUJ1TThSNG51V2R5b0xR?oc=5",
-        "publisher_name": "Kotaku",
-        "publisher_url": "https://kotaku.com",
-        "published_at": "2026-06-12T07:00:00+00:00",
-        "indicative_usd": 3000000
-      }
-    ]
-  },
-  {
     "group_id": "776b24574365c8dc",
     "title": "Logan Paul’s ultra-rare Pikachu Illustrator Pokémon card just sold for a jaw-dropping $16.5 million at auction - 107.5 Kool FM",
     "category_hint": "other",
@@ -2183,6 +2112,110 @@
         "publisher_url": "https://www.wbrc.com",
         "published_at": "2026-08-17T07:00:00+00:00",
         "indicative_usd": 40000000
+      }
+    ]
+  },
+  {
+    "group_id": "62b1b1e65a98ae1d",
+    "title": "Highest-Graded Super Mario Bros. Sells for Record $3 Million at Heritage’s June 12–13 Video Games... - Heritage Auctions",
+    "category_hint": "other",
+    "articles": 3,
+    "publishers": 2,
+    "indicative_usd_values": [
+      3000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-06-17T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "d8e6932a6b401e0f",
+      "d5941f9c6cc148cc",
+      "19b02b6d18ee0ed6"
+    ],
+    "links": [
+      {
+        "candidate_id": "d8e6932a6b401e0f",
+        "title": "Highest-Graded Super Mario Bros. Sells for Record $3 Million at Heritage’s June 12–13 Video Games... - Heritage Auctions",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQMHZVeHdnQXUxUjZSMWRDd0ttMmtUS2J6U2piTFhHMVF6WVVkaVExVzVGQjlKOURNLWZjZUZxVmcwZEVpdlY0aGJvamVJV2pkTFRNZFBMbDhqSERhaDdRQkJPdzRBU3dEMmNvN2trWTFRbkVzbGdWeXhQZ1dJREtncVpZN1BwSVIzOVFNYTJIRFl1VUVhTnpzWlN4LUxjM0J0WWtVNThxbVRZR0d1eHV1ZXNCY2lCMjA5eXhzb1cxRjVsZS1KRjlXNk9xdEhRb2hITVBoaldJYWJUcjFxQjhjY1I3YWtoVnZ0enprUG80a3Q1REZwRE5RX1FLUnd3RXA4M2xQYjdkSWozbXl4NHFHa0doVGpkUVh3RXdVMg?oc=5",
+        "publisher_name": "Heritage Auctions",
+        "publisher_url": "https://entertainment.ha.com",
+        "published_at": "2026-06-17T07:00:00+00:00",
+        "indicative_usd": 3000000
+      },
+      {
+        "candidate_id": "d5941f9c6cc148cc",
+        "title": "Highest-Graded Super Mario Bros. Sells for Record $3 Million at Heritage Auctions - Heritage Auctions",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWHIxeXpxTzZ2OW5ia2V0SGlnYThYRDEzdFgyRmlIRTA5WnI1TXRFcGptZlFqbjZpTGgtZmZRbzlnM3Nxbzh0ejRJWVFkd1hvRDFZN25pQU5hRDB4Y29VVW56Mm8tel9kU3NITFlvMk9ualFNZDFCb3BDaUR5dUwzckxGSnRXVUdiTWNFbzVRNlFTdGRTQVRGNDhWdzFacXAzWFZJTXFGcEZ6aXBWYW5RSTFkQURHa2ZPQnM4LTdwRUVYMVpwZWJfSmJPZUFSQ2VkeVFES3lrZ2M2SXZxVmFEY0R3Ty1FTFZLVUxOc3hKVVpCMGRiekhkb0trTkc?oc=5",
+        "publisher_name": "Heritage Auctions",
+        "publisher_url": "https://entertainment.ha.com",
+        "published_at": "2026-06-12T07:00:00+00:00",
+        "indicative_usd": 3000000
+      },
+      {
+        "candidate_id": "19b02b6d18ee0ed6",
+        "title": "Copy of Super Mario Bros. Sells For $3 Million In Auction - Kotaku",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNjNQT1J4SlZLSk5TWVpTYW5YRG4zR3pwRWhzX05lUC1FRDM2cG1jQi1fb2FkM1dVZE9yRUJkZ0QzLTdBZTk5RE1iNDVWRXdMX1ZfQ2ZJVmdEVk9QajRmWmJaSTR4ejBBUGVKb0E1S1NIc083TzhzVUEwTFR2NGdWVUJ1TThSNG51V2R5b0xR?oc=5",
+        "publisher_name": "Kotaku",
+        "publisher_url": "https://kotaku.com",
+        "published_at": "2026-06-12T07:00:00+00:00",
+        "indicative_usd": 3000000
+      }
+    ]
+  },
+  {
+    "group_id": "47246c10430b9cd8",
+    "title": "Sealed Copy of ‘Super Mario Bros.’ Sells for Record $3 Million at Heritage Auctions - Intelligent Collector",
+    "category_hint": "other",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      3000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-06-16T15:42:14+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "35e5ab3a61360161",
+      "b2e56d7c39f79d7a",
+      "39ecb105e11b6905"
+    ],
+    "links": [
+      {
+        "candidate_id": "35e5ab3a61360161",
+        "title": "Sealed Copy of ‘Super Mario Bros.’ Sells for Record $3 Million at Heritage Auctions - Intelligent Collector",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW5rbXVTYXpGN2xySGtGYkN5a0NRM00zeW11eGVpMFE4eUYxeFBWd2d6UE8zNVJwVVk5Wk4zQ0llVmpILVE2TVR4eVRqTkttdGNqcnBLb3l1MjRfT2RULVNMdFRCbG4zUjV4OFlvMWpaYkZHc0t0cFZoSGVRb2puYWt5b3ZQVE5YaFc4UldrQldjQ2YySFcxRmNtaEtxcnVaZG1TNGR3M0huV0RLajJpLV9Hbw?oc=5",
+        "publisher_name": "Intelligent Collector",
+        "publisher_url": "",
+        "published_at": "2026-06-16T15:42:14+00:00",
+        "indicative_usd": 3000000
+      },
+      {
+        "candidate_id": "b2e56d7c39f79d7a",
+        "title": "Sealed Super Mario Bros. Copy Sells For $3 Million At Auction - Tech My Money",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjV4SlZtSE9sM2xWQWJlMVNlOFp2Q0RKd1p1TjhSWHlYd0g5ZXdRQ0JORE9mQ3cwVC1sTTRma1U4eW1DR1FnYmRacjRNanVhVDZ4SEtKeWpkc2RHZXRwaXJjajZnUnNVczlNTzdUTXQ4MG50UC15TWFpMmdlbFRjN2VzOGFac3dRTC0xTk5STWFLUdIBkgFBVV95cUxNSjV4SlZtSE9sM2xWQWJlMVNlOFp2Q0RKd1p1TjhSWHlYd0g5ZXdRQ0JORE9mQ3cwVC1sTTRma1U4eW1DR1FnYmRacjRNanVhVDZ4SEtKeWpkc2RHZXRwaXJjajZnUnNVczlNTzdUTXQ4MG50UC15TWFpMmdlbFRjN2VzOGFac3dRTC0xTk5STWFLUQ?oc=5",
+        "publisher_name": "Tech My Money",
+        "publisher_url": "https://techmymoney.com",
+        "published_at": "2026-06-15T07:00:00+00:00",
+        "indicative_usd": 3000000
+      },
+      {
+        "candidate_id": "39ecb105e11b6905",
+        "title": "Rare Super Mario Bros. Copy Sells for $3 Million at Auction - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYTkxc2xDd1BwdGhrcU1oU2tLQXRiWEhQMzU0SEJzcDFVUUFaYjZBakdPQThVeDlyc001MWZsdm9mdXZ0bzR2Z0cxT0wxX2lkS2J0SGI0Q0pMRjlzNzFfWFBSeVdOQkozaUNGT3BobVB0eVJSSTRqWE9WVnVNSlhZQnQ2allnRWc?oc=5",
+        "publisher_name": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "published_at": "2026-06-15T07:00:00+00:00",
+        "indicative_usd": 3000000
       }
     ]
   },
@@ -11648,38 +11681,6 @@
     ]
   },
   {
-    "group_id": "4d6bb6e4b6a12053",
-    "title": "Rare Sapphire and Diamond Ring Sold at Auction for $800K - Brides",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      800000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-10-07T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "aa52c027c798eda9"
-    ],
-    "links": [
-      {
-        "candidate_id": "aa52c027c798eda9",
-        "title": "Rare Sapphire and Diamond Ring Sold at Auction for $800K - Brides",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbm1qRnVjRV9XLTM2TXBZZHJkWURwck5tbnRJTFQtc1JJRExJby1CUnVneWNia0JQTTdaWTczT08yX20wQlM4dWZZOHFLLXFVZUdjZ0h0VFhhdjNKY1VmS05RcWUtR2Vqa0FjRmZPaE1lelhSc2dvdlVsTVAyZTNlZDRiX2ttQ0MwQkE?oc=5",
-        "publisher_name": "Brides",
-        "publisher_url": "https://www.brides.com",
-        "published_at": "2025-10-07T07:00:00+00:00",
-        "indicative_usd": 800000
-      }
-    ]
-  },
-  {
     "group_id": "9c68a376fae8c7f6",
     "title": "Christie’s Achieves Its Highest-Ever Watch Auction Total of $58.7M - Rapaport",
     "category_hint": "watch",
@@ -11775,39 +11776,6 @@
         "publisher_url": "https://www.ha.com",
         "published_at": "2025-10-17T07:00:00+00:00",
         "indicative_usd": 3400000
-      }
-    ]
-  },
-  {
-    "group_id": "11813054237ba730",
-    "title": "Guillermo del Toro’s ‘Bleak House’ Auction Brings $1.65 Million at Heritage Auctions - Heritage Auctions",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1650000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-09-29T07:00:00+00:00",
-    "priority": 0,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Возможный общий итог аукциона, не цена одного предмета"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "7b0104a6355080ff"
-    ],
-    "links": [
-      {
-        "candidate_id": "7b0104a6355080ff",
-        "title": "Guillermo del Toro’s ‘Bleak House’ Auction Brings $1.65 Million at Heritage Auctions - Heritage Auctions",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVzY0TXBSTTR6am1PUjFiaGtJd3RlZzlBa3c5VVR3SFB3MnNqUUdvZmdYWUJPaHZhaWFCcjZaczZoS2l5VGU4UkhiQlVaVklzTDNWOGQ5aHF3bkp1a3FsSHZ0RFlLZWRNeGNQbk4xMjluOHNuNXFaLXhMN29iZ1RjOFUtUk9veFdtTWZjUTVxNDN1LWxEdENHUzdKUk1Ickg3VFhBNWk1ZC14TEJZbEM3ODZ6MmppV1VwQWdGNy12TS05UWhXb0d3dXRNUmNrUXhXeWpsRVNtRGRGRWRBTzUwNUlxbVRKYXZJaWFmazRSTGo5eXFSVFV4eGRoclkyQQ?oc=5",
-        "publisher_name": "Heritage Auctions",
-        "publisher_url": "https://entertainment.ha.com",
-        "published_at": "2025-09-29T07:00:00+00:00",
-        "indicative_usd": 1650000
       }
     ]
   }

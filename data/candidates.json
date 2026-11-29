@@ -1106,6 +1106,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "8fd7f80ef8c2208d",
+    "title": "A van Gogh with a complex past sells for a record $190 million at auction - Boston Herald",
+    "summary": "A van Gogh with a complex past sells for a record $190 million at auction    Boston Herald",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JanV3T014N1BocFlxWFNwSFM2aERWX0ZpdGJGMEJPS3prZVJtZEVWRDR6OHF3ZFdrYVdndUZuQXFrU1pPRzZRVnZXOENzeHppZ3pCZ3hPVkkxUDBBczFjMFZKWXVaakQzeGVaQmN3?oc=5",
+    "published_at": "2026-11-19T08:00:00+00:00",
+    "indicative_usd": 190000000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "Boston Herald",
+    "publisher_url": "https://www.bostonherald.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "4dd8d2ad17e172c1",
     "title": "Painting by van Gogh sells for record $190.4 million at Sotheby’s auction - WHIO TV",
     "summary": "Painting by van Gogh sells for record $190.4 million at Sotheby’s auction    WHIO TV",
@@ -6862,20 +6876,6 @@
     "source_name": "Google News: private sale art collectible \"million\"",
     "publisher_name": "ARTnews.com",
     "publisher_url": "https://www.artnews.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "aa52c027c798eda9",
-    "title": "Rare Sapphire and Diamond Ring Sold at Auction for $800K - Brides",
-    "summary": "Rare Sapphire and Diamond Ring Sold at Auction for $800K    Brides",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbm1qRnVjRV9XLTM2TXBZZHJkWURwck5tbnRJTFQtc1JJRExJby1CUnVneWNia0JQTTdaWTczT08yX20wQlM4dWZZOHFLLXFVZUdjZ0h0VFhhdjNKY1VmS05RcWUtR2Vqa0FjRmZPaE1lelhSc2dvdlVsTVAyZTNlZDRiX2ttQ0MwQkE?oc=5",
-    "published_at": "2025-10-07T07:00:00+00:00",
-    "indicative_usd": 800000,
-    "category_hint": "jewelry",
-    "source_name": "Google News: jewelry diamond auction \"sold for\"",
-    "publisher_name": "Brides",
-    "publisher_url": "https://www.brides.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
