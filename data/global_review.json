@@ -48,6 +48,32 @@
     ]
   },
   {
+    "id": "8837b8dc075519b68dad",
+    "house": "Morton & Eden",
+    "country": "GB",
+    "domain": "mortonandeden.com",
+    "source_type": "house",
+    "category": "coins",
+    "title": "Prices Realised Coins, Medals, Plaquettes and Banknotes Auction 139 18 November 2026 1 £500 2 £120 3 £160 5 £180 7 £350 11 - Morton and Eden",
+    "publication_at": "2026-11-18T08:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbzFvcm9QSkpzeG5uMjZfQWQ5b2t3bnhYSllQN0tMN1lTM19PYlJReXFKUFJCanpkcnAwVmRHYWFMSHNfaTFoVThDVXoxVXBTQlJKdTNvUXJyWEhiSUt3UVcyeURqSkZhSWxuam9rVUhFSEhVeTFPSUR3aHZBUUlXTQ?oc=5",
+    "publisher_website": "https://www.mortonandeden.com",
+    "native_amount": 500,
+    "native_currency": "GBP",
+    "raw_price": "£500",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "В заголовке несколько сумм: проверить стоимость именно лота",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "9a6f3ebf79e68b803a89",
     "house": "Heritage Auctions",
     "country": "US",
