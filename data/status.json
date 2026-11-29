@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-11-28T19:19:37.220721+00:00",
+  "last_attempt_utc": "2026-11-29T01:40:20.751207+00:00",
   "sources_checked": 10,
   "sources_ok": 10,
   "candidates_count": 500,
@@ -15,7 +15,7 @@
       "name": "Google News: collectible auction \"sells for\"",
       "status": "ok",
       "articles_seen": 43,
-      "new_candidates": 11
+      "new_candidates": 13
     },
     {
       "name": "Google News: auction \"achieves\" \"$\"",
@@ -26,8 +26,8 @@
     {
       "name": "Google News: private sale art collectible \"million\"",
       "status": "ok",
-      "articles_seen": 32,
-      "new_candidates": 6
+      "articles_seen": 77,
+      "new_candidates": 12
     },
     {
       "name": "Google News: vintage car auction \"sold for\"",
@@ -44,8 +44,8 @@
     {
       "name": "Google News: jewelry diamond auction \"sold for\"",
       "status": "ok",
-      "articles_seen": 70,
-      "new_candidates": 16
+      "articles_seen": 100,
+      "new_candidates": 2
     },
     {
       "name": "Google News: sports card collectible auction \"sold for\"",
@@ -57,13 +57,13 @@
       "name": "Google News: comic book auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 7
+      "new_candidates": 5
     },
     {
       "name": "Google News: watch auction \"sold for\" million",
       "status": "ok",
-      "articles_seen": 100,
-      "new_candidates": 0
+      "articles_seen": 55,
+      "new_candidates": 11
     }
   ],
   "notice": "RSS-публикации являются кандидатами, не подтверждёнными продажами."

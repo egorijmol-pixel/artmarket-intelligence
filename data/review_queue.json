@@ -1,10 +1,10 @@
 [
   {
-    "group_id": "5241cf00abc1c6b4",
+    "group_id": "fbf4d4708b7a2264",
     "title": "A Vincent Van Gogh Painting Sold for a Record $190.4 Million. First Came a Fight Over Its Nazi-Era Past. - FindLaw",
     "category_hint": "art",
-    "articles": 24,
-    "publishers": 22,
+    "articles": 25,
+    "publishers": 23,
     "indicative_usd_values": [
       190000000,
       190400000
@@ -35,6 +35,7 @@
       "e9bc7dfe67249b11",
       "c59ce53a4b30037a",
       "f2be0ef380c29ee3",
+      "eedadb5fe56348d2",
       "4dd8d2ad17e172c1",
       "0a6dc300151f6206",
       "f85bfbf279bc3baa",
@@ -198,6 +199,15 @@
         "indicative_usd": 190400000
       },
       {
+        "candidate_id": "eedadb5fe56348d2",
+        "title": "A van Gogh with a complex past sells for a record $190 million at auction - Hartford Courant",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oeENNemZIT1FLbklfZGpvNDNGQ3NEX3FkQkk1SlZzcDhPc2ZYV1VGeWpxM1YtZThpaVl6VjAwRWluNjNLZDd4bjNvV0J1aFdaTll1ZmQtQ2I1OFdFeXM0ejNoQ25fRHc?oc=5",
+        "publisher_name": "Hartford Courant",
+        "publisher_url": "https://www.courant.com",
+        "published_at": "2026-11-19T08:00:00+00:00",
+        "indicative_usd": 190000000
+      },
+      {
         "candidate_id": "4dd8d2ad17e172c1",
         "title": "Painting by van Gogh sells for record $190.4 million at Sotheby’s auction - WHIO TV",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1RYMHBiQmI3ZDJUVnFFUXlKdm1KWEJwem9nZURDNkU4ZGEzNVpjWEJiYlpmT3kzUXI0dUZDYUJhVUNwQ0tyRHhTSkJtSk85bDdReExZREphdktFVG9KVlBsN1A5amNRTkViblFyTlh2eHd3NC1udGR3eUxiMkhYdmIydVpmUHFZTG5oMVk4em9IV1F3TWdKMXNTbVZZanBCSkIzT1B2N3RTUW1GSy0ydHJtazNUMkVjOXdzZ2cwY2hsY3BB0gHYAUFVX3lxTE9tUUE5bDI3ejdUWlhabk9Zc2tuZVJ0R0Jrak9Zd0s2VUdTSUh4ZTh2ZmI1QmRXQWNPUHVRS2xLZk9uUWJqV0JEMUxGaTVKNTFuUGgyeHQ3c3VwSVlDcnRlUWdTMmpLWF9NVWhDZFZuZ0QxTUZnckUwSnNxQS11Y210NVZfN1A5c19rdl9TUUMxckl1eU12TXlBVmRFc3ZIeDhTUzRNbGxkZ2R4c2NtNDM1clFPZ0NsZnVDTG12aFBGdjVJVjdTb0MyaHpXNkRCZnN3bUgwcUY2aA?oc=5",
@@ -214,15 +224,6 @@
         "publisher_url": "https://www.israelnationalnews.com",
         "published_at": "2026-11-19T07:15:35+00:00",
         "indicative_usd": 190000000
-      },
-      {
-        "candidate_id": "f85bfbf279bc3baa",
-        "title": "Van Gogh Painting Sells for Record $190.4 Million at Auction - JournalArta",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3YyN3E3eFBabU5EWnZJd3F3Q2VvbzVXbFphcWREcmpuSUVFNnd2WExNa0RiNlpSbm9LcFdlc3loQUhWYUxLV1JmQmhWMHpjQmxZNEF0RzZCbjh4dGhzQW0zWmxFeXYzM1lnbjZOSGZXeDh5VXBnaXlaVmYxN3pHX3J5ZkktbnQtT0pvYndwMm5BQQ?oc=5",
-        "publisher_name": "JournalArta",
-        "publisher_url": "https://journalarta.com",
-        "published_at": "2026-11-19T02:07:48+00:00",
-        "indicative_usd": 190400000
       }
     ]
   },
@@ -3620,6 +3621,48 @@
         "publisher_url": "https://www.stuff.co.nz",
         "published_at": "2026-01-11T08:00:00+00:00",
         "indicative_usd": 26000000
+      }
+    ]
+  },
+  {
+    "group_id": "c42b6de9b36eccd8",
+    "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      9000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2025-11-24T08:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "3bed6f56728dbe6e",
+      "36d61bc2ba87e798"
+    ],
+    "links": [
+      {
+        "candidate_id": "3bed6f56728dbe6e",
+        "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3hPNENmUUNOUUpITkJiOHdOcGVsVFRlM1IyeTdyRkZjR0t3UFBGcm1aN21IVmNWZndqcTNlOW9FdUtLTC1XRVFJLWUwUjVCcHY5eV8xenVrR29kNGxMS2hXeWxMbFVNWXRSTFZtTXhuMzM4V1R5NXZrY0VFa2JiMWh6QW15SFVhQzZSNFVjYUZwQmdCX0hPckxJaw?oc=5",
+        "publisher_name": "AP News",
+        "publisher_url": "https://apnews.com",
+        "published_at": "2025-11-24T08:00:00+00:00",
+        "indicative_usd": 9000000
+      },
+      {
+        "candidate_id": "36d61bc2ba87e798",
+        "title": "Copy of SUPERMAN #1 Sold for $9 Million - Nerdist",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVU9fWXFqOHljaFVwNjU2UVpZY2pDZjdyMmJaQXRHZl9HRHBGSUpxY2JrUUE4anVlcGZITWlxMFpHUW1HUVRrYVB0bjdJY3B4VUgycFRCT05pMTJ1MXZ5NnV5VGJIcHdfeDh0akRCcDZaYzdVbklDWVdfTEt1V3kzbWZFSm9iQ29UdHZNT2t5SW5jdVJw?oc=5",
+        "publisher_name": "Nerdist",
+        "publisher_url": "https://nerdist.com",
+        "published_at": "2025-11-20T08:00:00+00:00",
+        "indicative_usd": 9000000
       }
     ]
   },
@@ -9197,6 +9240,38 @@
     ]
   },
   {
+    "group_id": "da5cb9c0dc827ca9",
+    "title": "Phillips achieves highest-grossing single watch auction ever with US$96.3m Geneva sale - TheValue.com",
+    "category_hint": "watch",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      96300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-05-14T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "4295de8a490a33b4"
+    ],
+    "links": [
+      {
+        "candidate_id": "4295de8a490a33b4",
+        "title": "Phillips achieves highest-grossing single watch auction ever with US$96.3m Geneva sale - TheValue.com",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVlFLTkhiY2p3TkdtVm1PWE4wNHNwZUw4d0xnbmE1M2MyWW9MQWJTcGhDWDY4ME1SWWhqRXg3Q3VueUpubjNUWUpZUUczNWkxNzRDbmN3NlNocWY0M0d3SEQwTXg3Vlc0UFdxSExHUjBjNXRveGFxUlFIaG4zblpzTXVlYVVQLWJqbmlKVzhNQmEydmZtSHVnRzNwcDZ1M1ktWmxneE1qRVY2YVpsYWpTMnluLTBIR015NkNhRE1pSmwybjA?oc=5",
+        "publisher_name": "TheValue.com",
+        "publisher_url": "https://en.thevalue.com",
+        "published_at": "2026-05-14T07:00:00+00:00",
+        "indicative_usd": 96300000
+      }
+    ]
+  },
+  {
     "group_id": "25c6910341ae1f41",
     "title": "Christie's Sells the Most Expensive Cartier Watch in History for Over $2 Million USD - Hypebeast",
     "category_hint": "watch",
@@ -11092,38 +11167,6 @@
     ]
   },
   {
-    "group_id": "3f9ed7459826da98",
-    "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      9000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-24T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "3bed6f56728dbe6e"
-    ],
-    "links": [
-      {
-        "candidate_id": "3bed6f56728dbe6e",
-        "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3hPNENmUUNOUUpITkJiOHdOcGVsVFRlM1IyeTdyRkZjR0t3UFBGcm1aN21IVmNWZndqcTNlOW9FdUtLTC1XRVFJLWUwUjVCcHY5eV8xenVrR29kNGxMS2hXeWxMbFVNWXRSTFZtTXhuMzM4V1R5NXZrY0VFa2JiMWh6QW15SFVhQzZSNFVjYUZwQmdCX0hPckxJaw?oc=5",
-        "publisher_name": "AP News",
-        "publisher_url": "https://apnews.com",
-        "published_at": "2025-11-24T08:00:00+00:00",
-        "indicative_usd": 9000000
-      }
-    ]
-  },
-  {
     "group_id": "5032fffba6700524",
     "title": "Copy of first Superman comic sells for $14m after being found in attic - ABC News & Headlines – Australian Broadcasting Corporation",
     "category_hint": "other",
@@ -11635,103 +11678,6 @@
         "publisher_url": "",
         "published_at": "2025-09-15T07:00:00+00:00",
         "indicative_usd": 32000000
-      }
-    ]
-  },
-  {
-    "group_id": "51cfed13fb301d70",
-    "title": "Michael Jordan/Kobe Bryant Logoman Card Brings Record $12,932,000, Leads Heritage’s Summer... - Heritage Auctions",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      12932000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-08-25T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "ed88adc1893a3b67"
-    ],
-    "links": [
-      {
-        "candidate_id": "ed88adc1893a3b67",
-        "title": "Michael Jordan/Kobe Bryant Logoman Card Brings Record $12,932,000, Leads Heritage’s Summer... - Heritage Auctions",
-        "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOc0pXWTR3ODhyRUMzdmxvNEdMbkxEaDZEZnJNb094RHRTdzVTdTBhaHhjUE9Fd3RxcGQxSzVidG9BX3V5endUQklVVmJsOThCa21ENEJTNUhERmNtTEQ5RWt0aHdNT3l0cVhkbWZkeEppTVRXS2JwVWhZbTdhZUhpTFhnSHpNSUxjNFRTcE9STHhWTzcwS0thc2gtc1pFdUpnakluQ3dJbFJVN21NT3ZYemFNRnBmQXV4dUZudkdHalBTbllSNGI0YU1KQ0pOV3hMOEJiU0taU3MyYlJlME5XY0YwNjRrdDF1Qy1BaHZBQkFmOTVMbmo2bWwzaTJqVFZwQnBTWEdGMXVDcTJfbG8zZEhHRzJLbjFnUGNkWlNsbGF5aldPTmw4TWdpTlZLbk1Rc05oaklDR00?oc=5",
-        "publisher_name": "Heritage Auctions",
-        "publisher_url": "https://sports.ha.com",
-        "published_at": "2025-08-25T07:00:00+00:00",
-        "indicative_usd": 12932000
-      }
-    ]
-  },
-  {
-    "group_id": "08e9bad024c4d6d0",
-    "title": "'Holy grail' Jordan-Bryant sports card sells for record $12.9M - ESPN",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      12900000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-08-24T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "deade55126a4970a"
-    ],
-    "links": [
-      {
-        "candidate_id": "deade55126a4970a",
-        "title": "'Holy grail' Jordan-Bryant sports card sells for record $12.9M - ESPN",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT1hfTEdTd2d6NWg2dnZhRmdiMGNKRGhMWS1LX2pVaGVKb21ZbmRDNk0wbXRLbFlPaWJrRS1McWdHUmRSX09CLUdURGgzR1NzYzM3N2NGQlBIdENNeGU3cld3cjRlQW1BSk9fV3JyUk1vZndkWWZlc3pwRmVXczBfaGFERXpOeEppcXZYbXlVdWd1aVQzV05ZUGZ6Tml5bG5I?oc=5",
-        "publisher_name": "ESPN",
-        "publisher_url": "https://www.espn.com",
-        "published_at": "2025-08-24T07:00:00+00:00",
-        "indicative_usd": 12900000
-      }
-    ]
-  },
-  {
-    "group_id": "c1c858d3b69308db",
-    "title": "Gooding Christie's Achieves New Auction Record with $25.3 Million Ferrari 250 GT California Spider Competizione, Grosses over $128 Million at 21st Annual Pebble Beach Auctions - Christie's Press",
-    "category_hint": "cars",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      128000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-08-20T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Не указан адрес оригинального издателя"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "f2e89fbb446fdead"
-    ],
-    "links": [
-      {
-        "candidate_id": "f2e89fbb446fdead",
-        "title": "Gooding Christie's Achieves New Auction Record with $25.3 Million Ferrari 250 GT California Spider Competizione, Grosses over $128 Million at 21st Annual Pebble Beach Auctions - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQYUNsVjRtX0ZOVWRPc2dBNmQ5eTRNNmRER09VZDFXLXpCOEZHNXRtOWJZV1VkaWxtVXBNejh4cEVqUWNlaE0zdE84blhIczRrWVJuVkdIRVlqMzFNOXNjQl9kaDVldVRZaVEzd1puMVFLNUxMWGRwTkNSazVCMUJMd01CUS1NWkl4ME9BeGtFRWxPWkZ6QURBSEZ5d2gzRldtSHRuSF84WGk3N1J4bmx0dTJERnJaLXdDLW5tLU1kdlJ0TTlZX1M2aXlsbXVyR0xjNmU4VjVkU2tRR0FxeGZnVS1GLW5rWURrTnR5RGNBM1hiLTIxYWlHWTcwZ195Z1ptSTE2dmt5T1hiQ2pZb3R5clRvZ3JZSnpzVUNxWkZRbkVaQkNOYmc?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "",
-        "published_at": "2025-08-20T07:00:00+00:00",
-        "indicative_usd": 128000000
       }
     ]
   },
