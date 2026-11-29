@@ -3581,6 +3581,48 @@
     ]
   },
   {
+    "group_id": "585c46dc07eecd76",
+    "title": "See the Record-Breaking Bluefin Tuna the Size of a Grizzly Bear That Sold for $3.2 Million at a Tokyo Fish Market - Smithsonian Magazine",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      3200000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-01-12T08:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "eb00408b0f0f4f34",
+      "5b33945238948e93"
+    ],
+    "links": [
+      {
+        "candidate_id": "eb00408b0f0f4f34",
+        "title": "See the Record-Breaking Bluefin Tuna the Size of a Grizzly Bear That Sold for $3.2 Million at a Tokyo Fish Market - Smithsonian Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLU9xOUVZOTBEbEV2eVJiTjRBSjN5cl8tcElqTDd3TnkxTEdkbzRkM1d3NHlLT0dtSmY2NzFLQnJLcmRIaW5TMEJwYzBTdVRCMGhabzU5aThzb1FBd1Q1UUR0SFY0dHNOZm1ZUnJLNlJxSDh5N2Z2NjlJVGRvLUhCY3g4NURhV0E4WlM0X0MwRzJqX2VMQmgyb0hSZFQ1Z2JQd2ZoamhVU0tNUGMwSTNINFdTTDJUQTVsMVM1MG12ZktuYWtxNWJXZlgtaHJTVHM5SGdQbUJqSnhwbVRZeTI3VTNjMm51UWhUNFQyajhLZEhfTzBsaHFaag?oc=5",
+        "publisher_name": "Smithsonian Magazine",
+        "publisher_url": "https://www.smithsonianmag.com",
+        "published_at": "2026-01-12T08:00:00+00:00",
+        "indicative_usd": 3200000
+      },
+      {
+        "candidate_id": "5b33945238948e93",
+        "title": "Bluefin tuna sells for record $3.2 million at year-opening auction at Tokyo fish market - AP News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEk5TUZIMkRKUHVLcFB1b0RtYml3R1F3djRkVzktNmZlWnN1eUZBZjdpSjNKLUtKVzV0c0cwZUtIZUVvT3NmQ2k2NTdHZmhKTVBGSmIxTHc4TGJjb21fMll3RHFuRmxYN19qSFl2UUNYT2VMYllHQVFIa1NfNV84aGo4YWRVbEVPbGdkaEpwV3oxdnROWTd4OS1iY2c5Zw?oc=5",
+        "publisher_name": "AP News",
+        "publisher_url": "",
+        "published_at": "2026-01-05T08:00:00+00:00",
+        "indicative_usd": 3200000
+      }
+    ]
+  },
+  {
     "group_id": "31ce74b86de7de8d",
     "title": "Superman No.1 comic once stolen from Nicolas Cage sells for $22m - SMH.com.au",
     "category_hint": "other",
@@ -3971,16 +4013,16 @@
     ]
   },
   {
-    "group_id": "9da1f9eb3068ab88",
-    "title": "Picasso Achieves HK$197 Million Breaking Artist's Asia Auction Record at Christie's Hong Kong Evening Sale - Christie's Press",
-    "category_hint": "art",
-    "articles": 2,
+    "group_id": "cf6f730ecd0175f8",
+    "title": "Forgotten artwork found behind Manhattan Closet fetches $4.87 million - Minute Mirror",
+    "category_hint": "other",
+    "articles": 1,
     "publishers": 1,
     "indicative_usd_values": [
-      197000000
+      4870000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-09-26T07:00:00+00:00",
+    "last_publication_at": "2026-11-28T17:59:12+00:00",
     "priority": 1,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -3988,27 +4030,17 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "e6dbd1c826b3663a",
-      "9d9595bdd2698d56"
+      "61adeb7961f396e3"
     ],
     "links": [
       {
-        "candidate_id": "e6dbd1c826b3663a",
-        "title": "Picasso Achieves HK$197 Million Breaking Artist's Asia Auction Record at Christie's Hong Kong Evening Sale - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHRfWGFvT0NNZ2JpdGZtcWhPTjE2Y1QyMS1mWVVOTVprMmFPdW12VGV5bTRpSjZLaDFUZkFVSXRzSmxXVHVfN0hvbFpnUS1fSTY2MTVMS3BvYlhOWHdicHRlMmw4Rmo2ajlqZlJFS2s1eVRBaUpOMjdVd3BnZHBMenpQOTF6aGJKSE03SFhiWnIzQXIybFk0ZUdmanVOQkxpZVl0bUkxZ0c1MjVoVWluV0hNdUpGMFBJaVRyeDdUbGNHQjF2ak5HbTFLQQ?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "https://press.christies.com",
-        "published_at": "2025-09-26T07:00:00+00:00",
-        "indicative_usd": 197000000
-      },
-      {
-        "candidate_id": "9d9595bdd2698d56",
-        "title": "Picasso Achieves HK$197 Million Breaking Artist's Asia Auction Record at Christie's Hong Kong Evening Sale - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcWhfQVJ1YjRaZDVZOUs2bzZwakJpUE51Y0Y4Um05RGgzdjNSVkFKRWUweFJORl9JMEV3Sm5WUVg1T2tFUi1YYnlkMGFXcUJEZE5qR1FWaXRVRXpwYnB4ZF9GbDRxcmd6aVJOdENyemJib0gtNUhKUVFQcVNqc05CT2E5UlNhQjJfd0JucDZFT1FiQVp6N2NVamlEOUNFaGJ6SHhtVEVBMm5CWnFFNTR3ZlFyOGswZkNtUlFFeEVHRXdqZ21wbjhwYXM2UVM?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "",
-        "published_at": "2025-09-26T07:00:00+00:00",
-        "indicative_usd": 197000000
+        "candidate_id": "61adeb7961f396e3",
+        "title": "Forgotten artwork found behind Manhattan Closet fetches $4.87 million - Minute Mirror",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVGQ5V2dTUkFtUnRiSG1GZF82ZVc1TzcxYlhHLWwwcnV1TFc1NDcxN3BEVUpZTUR4UjdFdG94UHNJT21STllyZmpyTFRYM0t1VUpiaUVLMFVRT2V6Nzk1eW92UGl5M3lzbGNPTXVuaURob2xaM3ROMHZZeWFrbnlkUmdmTHJrZTRqd0l3bkVXdmlqSVp1TENfUFZ0LUpST19RQXVmYUN3VQ?oc=5",
+        "publisher_name": "Minute Mirror",
+        "publisher_url": "https://minutemirror.com.pk",
+        "published_at": "2026-11-28T17:59:12+00:00",
+        "indicative_usd": 4870000
       }
     ]
   },
@@ -4041,6 +4073,38 @@
         "publisher_url": "https://timesofindia.indiatimes.com",
         "published_at": "2026-11-26T10:20:00+00:00",
         "indicative_usd": 17700000
+      }
+    ]
+  },
+  {
+    "group_id": "a62b355f8f1b3e31",
+    "title": "Nolan Painting Sells for $4.9 Million at Auction - Wisevoter",
+    "category_hint": "art",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      4900000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-26T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "553dac774f2ec0af"
+    ],
+    "links": [
+      {
+        "candidate_id": "553dac774f2ec0af",
+        "title": "Nolan Painting Sells for $4.9 Million at Auction - Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXc0SldNVFB1dkZjcjgzTFZDV3ZTa09XX002aElrLVBRRUxxcE5hY1pMUDZhNE9oRTVZOVlSZG9jT1hQb1AybmxjUXJ4TXdYWHJiLXNqUVRMV0NSaTZ3SGhNVmVJUzhNMU03dHlkT3NyY3ZUNElHUWlCZ21ESjBBNVZFNzgyb1RSRzF6b1daclZRcEg4Tnpv?oc=5",
+        "publisher_name": "Wisevoter",
+        "publisher_url": "https://wisevoter.com",
+        "published_at": "2026-11-26T08:00:00+00:00",
+        "indicative_usd": 4900000
       }
     ]
   },
@@ -10621,39 +10685,6 @@
     ]
   },
   {
-    "group_id": "67fc5c6195c79145",
-    "title": "Bluefin tuna sells for record $3.2 million at year-opening auction at Tokyo fish market - AP News",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      3200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-01-05T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Не указан адрес оригинального издателя"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "5b33945238948e93"
-    ],
-    "links": [
-      {
-        "candidate_id": "5b33945238948e93",
-        "title": "Bluefin tuna sells for record $3.2 million at year-opening auction at Tokyo fish market - AP News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEk5TUZIMkRKUHVLcFB1b0RtYml3R1F3djRkVzktNmZlWnN1eUZBZjdpSjNKLUtKVzV0c0cwZUtIZUVvT3NmQ2k2NTdHZmhKTVBGSmIxTHc4TGJjb21fMll3RHFuRmxYN19qSFl2UUNYT2VMYllHQVFIa1NfNV84aGo4YWRVbEVPbGdkaEpwV3oxdnROWTd4OS1iY2c5Zw?oc=5",
-        "publisher_name": "AP News",
-        "publisher_url": "",
-        "published_at": "2026-01-05T08:00:00+00:00",
-        "indicative_usd": 3200000
-      }
-    ]
-  },
-  {
     "group_id": "52889f8517c266d6",
     "title": "Kobe-MJ dual Logoman card fetches $3.17 million at auction - ESPN",
     "category_hint": "other",
@@ -11645,39 +11676,6 @@
         "publisher_url": "https://www.brides.com",
         "published_at": "2025-10-07T07:00:00+00:00",
         "indicative_usd": 800000
-      }
-    ]
-  },
-  {
-    "group_id": "e0770147968e013f",
-    "title": "Gemfields Achieves $32M at High-Quality Emerald Auction - nationaljeweler.com",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      32000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-09-15T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Не указан адрес оригинального издателя"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c520dd539bd52bad"
-    ],
-    "links": [
-      {
-        "candidate_id": "c520dd539bd52bad",
-        "title": "Gemfields Achieves $32M at High-Quality Emerald Auction - nationaljeweler.com",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUlTeG9EM19sZTRocVB2SzFXVUsyd2RYdnBYcjRyaHRiMUpsMEROdXJwQ25HNGZycThWcTRDU3FidkEtalB4OEYwZVM5V1lIdzR0WEprNWlHTXlMWVoyVXlBeWVsMlduZ041TldKbHlCcUtJMEtQZmdPNVVpRWo0eHRZMkJrUU5rYkRlenZtOVI4Q2pVV0hjQUdwWEJIUQ?oc=5",
-        "publisher_name": "nationaljeweler.com",
-        "publisher_url": "",
-        "published_at": "2025-09-15T07:00:00+00:00",
-        "indicative_usd": 32000000
       }
     ]
   },

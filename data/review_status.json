@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-11-29T01:40:26.525964+00:00",
+  "generated_at_utc": "2026-11-29T07:40:23.202566+00:00",
   "candidate_messages": 500,
   "potential_sale_groups": 311,
   "potential_repeats": 189,
-  "groups_with_multiple_publishers": 60,
+  "groups_with_multiple_publishers": 61,
   "groups_with_price_conflicts": 3,
   "officially_verified_by_this_step": 0,
   "status": "triage_only",
