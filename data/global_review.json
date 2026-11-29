@@ -174,6 +174,31 @@
     ]
   },
   {
+    "id": "139c9079a89900df1cc4",
+    "house": "Artinvestment",
+    "country": "RU",
+    "domain": "artinvestment.ru",
+    "source_type": "platform",
+    "category": "art",
+    "title": "Картина Моне «Ирис» продана на Sotheby's в Париже за €50 млн: рекорд для аукционов во Франции - ARTinvestment.RU",
+    "publication_at": "2026-10-27T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LTEhkSHhDUm02YTFUcGtPamxwZE95OGhHbk4wX3Y0dGNfejhvY0FpZS1Eb2hhUDU4aFBPN2labHN0VTRXbURRajlCRWo3bWpfTVlOSnJEOElJeW91ZEhEWkQ1dmRoaXZpVGc?oc=5",
+    "publisher_website": "https://artinvestment.ru",
+    "native_amount": 50000000,
+    "native_currency": "EUR",
+    "raw_price": "€50 млн",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "df9ffef9a966f8a5c281",
     "house": "Heritage Auctions",
     "country": "US",
