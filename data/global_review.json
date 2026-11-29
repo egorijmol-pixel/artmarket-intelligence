@@ -1168,6 +1168,30 @@
     ]
   },
   {
+    "id": "0147687874784eb96886",
+    "house": "Stack's Bowers",
+    "country": "US",
+    "domain": "stacksbowers.com",
+    "source_type": "house",
+    "category": "coins",
+    "title": "Rare Dime Sells For Record $1.84 Million at Auction in Philadelphia - Stack's Bowers",
+    "publication_at": "2012-08-14T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KekIwM3dEVXVGUlNyUFFnNjFYeFQtU2FYU3k5elNxdnJVdi16MFNiRnZvSVJnUFFzMlpYOUFSSFBSRUc0bFRobjAxNEZTWE1lTjNoc1JtNXlsNWl0WXZ5NGpERkVYa2YyY1VDS3JmVjlPajZRNUVyNjVHaC0?oc=5",
+    "publisher_website": "https://stacksbowers.com",
+    "native_amount": 1840000,
+    "native_currency": "USD",
+    "raw_price": "$1.84 Million",
+    "indicative_usd": 1840000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "152c2db9e76510826c5a",
     "house": "Gooding Christie's",
     "country": "US",
