@@ -1,9 +1,9 @@
 {
-  "checked_utc": "2026-11-29T13:27:33.940373+00:00",
+  "checked_utc": "2026-11-29T19:21:48.653838+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
   "sources_ok": 8,
-  "new_rss_candidates": 60,
+  "new_rss_candidates": 64,
   "total_rss_review_leads": 90,
   "confirmed_sales_added": 0,
   "minimum_sale_price_usd": 300000,
@@ -19,29 +19,29 @@
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 13,
+      "new_candidates": 17,
       "previously_known": 3
     },
     {
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 27,
-      "previously_known": 9
+      "new_candidates": 25,
+      "previously_known": 11
     },
     {
       "source": "Stack's Bowers",
       "status": "ok",
-      "rss_articles_seen": 100,
-      "new_candidates": 8,
+      "rss_articles_seen": 60,
+      "new_candidates": 7,
       "previously_known": 0
     },
     {
       "source": "Stack's Bowers",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 0,
-      "previously_known": 3
+      "new_candidates": 1,
+      "previously_known": 2
     },
     {
       "source": "Christie's",
@@ -53,21 +53,21 @@
     {
       "source": "Sotheby's",
       "status": "ok",
-      "rss_articles_seen": 60,
-      "new_candidates": 4,
+      "rss_articles_seen": 100,
+      "new_candidates": 6,
       "previously_known": 0
     },
     {
       "source": "Bonhams",
       "status": "ok",
-      "rss_articles_seen": 100,
+      "rss_articles_seen": 60,
       "new_candidates": 0,
       "previously_known": 0
     },
     {
       "source": "Goldin",
       "status": "ok",
-      "rss_articles_seen": 100,
+      "rss_articles_seen": 50,
       "new_candidates": 0,
       "previously_known": 0
     }
