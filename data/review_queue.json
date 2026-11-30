@@ -6621,6 +6621,38 @@
     ]
   },
   {
+    "group_id": "a02c213d2d3c861b",
+    "title": "Shohei Ohtani Market Continuing to Crash? 1/1 3-Logoman Collectible Sells for Much Less Than $1 Million - Men's Journal",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-19T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "81ef108683997459"
+    ],
+    "links": [
+      {
+        "candidate_id": "81ef108683997459",
+        "title": "Shohei Ohtani Market Continuing to Crash? 1/1 3-Logoman Collectible Sells for Much Less Than $1 Million - Men's Journal",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOWVIeFBoc1Vzd3YxYWc5ZDlfMVJDR1RYQXUxenZ2cE9NdUFQa3M0QTJ6VWJ4M1pMZXNQejZxUEdJcnkzcFFqaFhkTDA4YzhXVEdSRzJpYVNQSGlib3JkakNtMDFENlR3YW92ZXVMWXhpblh5bkg1MGNvaF9wX3gwUXVnQU9kaDhDSGJQUFdMOVVZMFZ6N0xpMUhEOFpZMGVnVWJHeG90dTVGY0dXdjAyYW9UdEc3V1ZxUnFyejVTQUJScExYLUdwQVdYcksyeEw0MjVYUHJiRnQ1UQ?oc=5",
+        "publisher_name": "Men's Journal",
+        "publisher_url": "https://www.mensjournal.com",
+        "published_at": "2026-10-19T07:00:00+00:00",
+        "indicative_usd": 1000000
+      }
+    ]
+  },
+  {
     "group_id": "1f9f29957bca60f1",
     "title": "1959 Gibson Les Paul Brings $781,250 at Heritage, Setting World Auction Record for a Vintage... - Heritage Auctions",
     "category_hint": "other",
@@ -11656,38 +11688,6 @@
         "publisher_url": "https://comics.ha.com",
         "published_at": "2025-10-21T07:00:00+00:00",
         "indicative_usd": 781250
-      }
-    ]
-  },
-  {
-    "group_id": "e1e015b7d9bde028",
-    "title": "This Legendary Gold Rolex Just Sold For $6.2 Million - GQ",
-    "category_hint": "watch",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      6200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-10-20T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "8944d3163d1fbf1a"
-    ],
-    "links": [
-      {
-        "candidate_id": "8944d3163d1fbf1a",
-        "title": "This Legendary Gold Rolex Just Sold For $6.2 Million - GQ",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQOTlHZU9RZTBDNndTLWR3dEQ1cXZDRG9UMGZYTWRVbkQzMDlpbkppYVdseXBKOVlqOXpRb0JpWHN1dmhjWjd4RHZIOHc5dEhHemdPWHktcVpsa3ZHMjkybFMtRXJvNlBfUEN5SDdySHRKY28x?oc=5",
-        "publisher_name": "GQ",
-        "publisher_url": "https://www.gq.com",
-        "published_at": "2025-10-20T07:00:00+00:00",
-        "indicative_usd": 6200000
       }
     ]
   },

@@ -2954,6 +2954,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "81ef108683997459",
+    "title": "Shohei Ohtani Market Continuing to Crash? 1/1 3-Logoman Collectible Sells for Much Less Than $1 Million - Men's Journal",
+    "summary": "Shohei Ohtani Market Continuing to Crash? 1/1 3-Logoman Collectible Sells for Much Less Than $1 Million    Men's Journal",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOWVIeFBoc1Vzd3YxYWc5ZDlfMVJDR1RYQXUxenZ2cE9NdUFQa3M0QTJ6VWJ4M1pMZXNQejZxUEdJcnkzcFFqaFhkTDA4YzhXVEdSRzJpYVNQSGlib3JkakNtMDFENlR3YW92ZXVMWXhpblh5bkg1MGNvaF9wX3gwUXVnQU9kaDhDSGJQUFdMOVVZMFZ6N0xpMUhEOFpZMGVnVWJHeG90dTVGY0dXdjAyYW9UdEc3V1ZxUnFyejVTQUJScExYLUdwQVdYcksyeEw0MjVYUHJiRnQ1UQ?oc=5",
+    "published_at": "2026-10-19T07:00:00+00:00",
+    "indicative_usd": 1000000,
+    "category_hint": "other",
+    "source_name": "Google News: collectible auction \"sells for\"",
+    "publisher_name": "Men's Journal",
+    "publisher_url": "https://www.mensjournal.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "4d061c950233f292",
     "title": "1959 Gibson Les Paul Brings $781,250 at Heritage, Setting World Auction Record for a Vintage... - Heritage Auctions",
     "summary": "1959 Gibson Les Paul Brings $781,250 at Heritage, Setting World Auction Record for a Vintage... Heritage Auctions",
@@ -6864,19 +6878,5 @@
     "publisher_url": "https://comics.ha.com",
     "status": "candidate",
     "note": "Заголовок источника, проверка полного текста, суммы за лот и даты торгов ещё требуется."
-  },
-  {
-    "id": "8944d3163d1fbf1a",
-    "title": "This Legendary Gold Rolex Just Sold For $6.2 Million - GQ",
-    "summary": "This Legendary Gold Rolex Just Sold For $6.2 Million    GQ",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQOTlHZU9RZTBDNndTLWR3dEQ1cXZDRG9UMGZYTWRVbkQzMDlpbkppYVdseXBKOVlqOXpRb0JpWHN1dmhjWjd4RHZIOHc5dEhHemdPWHktcVpsa3ZHMjkybFMtRXJvNlBfUEN5SDdySHRKY28x?oc=5",
-    "published_at": "2025-10-20T07:00:00+00:00",
-    "indicative_usd": 6200000,
-    "category_hint": "watch",
-    "source_name": "Google News: watch auction \"sold for\" million",
-    "publisher_name": "GQ",
-    "publisher_url": "https://www.gq.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
 ]
