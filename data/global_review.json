@@ -878,6 +878,30 @@
     ]
   },
   {
+    "id": "758761b01684e8f1cfb7",
+    "house": "Heritage Auctions",
+    "country": "US",
+    "domain": "ha.com",
+    "source_type": "house",
+    "category": "collectibles",
+    "title": "'Super Mario 64' sells for $1.56 Million at Heritage Auctions, Shattering World Record for a Video Game - Heritage Auctions",
+    "publication_at": "2021-07-12T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQU1Fpa2xueFllMmh6SHdvS1lqWDdfMFFfTVN0c3Q3U3FwR0JyVmVmVi1iV3dRcEppSG5vdEsyVllvNkpUN2pUUWlPMDdXb1Q3a1FtT1VoWEsyOGxFQmRjcHZLd19jcjI2NnpSUk1DbmJxZ1kxTHlYU1lELXlpbXc4YjJaSEE2cXdpN1JQZ0p5UnhyUk5nUWxCRWtJNnp5NXFwbFZiOWhxeGxKV2YyMVpyankzY1dUTmoyRWxDT3lBajd5cHdJaFNNa3ZHSFNCMXJGU2NrQWVKajNxclktdnNxZHRVZWw0M25WRXlmZ2dLRkpkN05SZk16M0IzVG44LVd6TlZYWTRFUkc4XzJDZVE?oc=5",
+    "publisher_website": "https://comics.ha.com",
+    "native_amount": 1560000,
+    "native_currency": "USD",
+    "raw_price": "$1.56 Million",
+    "indicative_usd": 1560000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "ec154ef75573eca1c6a5",
     "house": "Woolley & Wallis",
     "country": "GB",
