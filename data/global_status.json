@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-11-30T19:41:51.613312+00:00",
+  "checked_utc": "2026-11-30T21:28:46.262420+00:00",
   "registry_sources": 156,
   "auctions_and_houses": 142,
   "discovery_platforms": 14,
@@ -44,7 +44,7 @@
   "candidate_queue_size": 52,
   "verified_sales_added": 0,
   "minimum_usd": 300000,
-  "next_cursor": 26,
+  "next_cursor": 39,
   "scan_cycles_completed": 13,
   "discovery_method": "official publisher-site filtered Google News RSS",
   "restrictions": [
@@ -55,105 +55,105 @@
   ],
   "checks": [
     {
-      "house": "Piasa",
-      "country": "FR",
-      "domain": "piasa.fr",
+      "house": "Neumeister",
+      "country": "DE",
+      "domain": "neumeister.com",
+      "status": "ok",
+      "rss_items": 29,
+      "new_leads": 0
+    },
+    {
+      "house": "Hampel",
+      "country": "DE",
+      "domain": "hampel-auctions.com",
+      "status": "ok",
+      "rss_items": 49,
+      "new_leads": 0
+    },
+    {
+      "house": "Nagel Auktionen",
+      "country": "DE",
+      "domain": "nagel-auctions.de",
+      "status": "ok",
+      "rss_items": 0,
+      "new_leads": 0
+    },
+    {
+      "house": "Quittenbaum",
+      "country": "DE",
+      "domain": "quittenbaum.de",
+      "status": "ok",
+      "rss_items": 80,
+      "new_leads": 0
+    },
+    {
+      "house": "Bassenge",
+      "country": "DE",
+      "domain": "bassenge.com",
       "status": "ok",
       "rss_items": 58,
       "new_leads": 0
     },
     {
-      "house": "Aguttes",
-      "country": "FR",
-      "domain": "aguttes.com",
+      "house": "Karl & Faber",
+      "country": "DE",
+      "domain": "karlundfaber.de",
       "status": "ok",
-      "rss_items": 59,
+      "rss_items": 80,
       "new_leads": 0
     },
     {
-      "house": "Osenat",
-      "country": "FR",
-      "domain": "osenat.com",
+      "house": "Henry's Auktionshaus",
+      "country": "DE",
+      "domain": "henrys.de",
       "status": "ok",
-      "rss_items": 58,
+      "rss_items": 36,
       "new_leads": 0
     },
     {
-      "house": "Millon",
-      "country": "FR",
-      "domain": "millon.com",
+      "house": "Dorotheum",
+      "country": "AT",
+      "domain": "dorotheum.com",
       "status": "ok",
-      "rss_items": 56,
+      "rss_items": 80,
       "new_leads": 0
     },
     {
-      "house": "Ader",
-      "country": "FR",
-      "domain": "ader-paris.fr",
+      "house": "Im Kinsky",
+      "country": "AT",
+      "domain": "imkinsky.com",
       "status": "ok",
-      "rss_items": 57,
+      "rss_items": 80,
       "new_leads": 0
     },
     {
-      "house": "Rossini",
-      "country": "FR",
-      "domain": "rossini.fr",
+      "house": "WestLicht",
+      "country": "AT",
+      "domain": "westlicht-auction.com",
       "status": "ok",
-      "rss_items": 59,
+      "rss_items": 0,
       "new_leads": 0
     },
     {
-      "house": "Drouot",
-      "country": "FR",
-      "domain": "drouot.com",
+      "house": "Numismatik Naumann",
+      "country": "AT",
+      "domain": "numismatik-naumann.at",
+      "status": "ok",
+      "rss_items": 51,
+      "new_leads": 0
+    },
+    {
+      "house": "Koller",
+      "country": "CH",
+      "domain": "kollerauktionen.ch",
       "status": "ok",
       "rss_items": 61,
       "new_leads": 0
     },
     {
-      "house": "Interencheres",
-      "country": "FR",
-      "domain": "interencheres.com",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Hôtel des Ventes de Monte-Carlo",
-      "country": "MC",
-      "domain": "hvmc.com",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Lempertz",
-      "country": "DE",
-      "domain": "lempertz.com",
-      "status": "ok",
-      "rss_items": 60,
-      "new_leads": 0
-    },
-    {
-      "house": "Grisebach",
-      "country": "DE",
-      "domain": "grisebach.com",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Ketterer Kunst",
-      "country": "DE",
-      "domain": "kettererkunst.com",
-      "status": "ok",
-      "rss_items": 17,
-      "new_leads": 0
-    },
-    {
-      "house": "Van Ham",
-      "country": "DE",
-      "domain": "van-ham.com",
+      "house": "Piguet",
+      "country": "CH",
+      "domain": "piguet.com",
       "status": "ok",
       "rss_items": 80,
       "new_leads": 0
