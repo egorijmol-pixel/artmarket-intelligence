@@ -5420,6 +5420,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "5aed2e7ba78898ea",
+    "title": "T206 Honus Wagner card that Joe Garagiola once acquired in a trade sells for $3.5 million - The Athletic - The New York Times",
+    "summary": "T206 Honus Wagner card that Joe Garagiola once acquired in a trade sells for $3.5 million - The Athletic    The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZnY2VzFIbU1UTWxzczU2XzNST3hmMlBKZjk2QmdOTWc0MjFGNVFYdWY2YUdMN0ptTWk3Z2ZMWHVnZnF3c2d4WU1wbWYtMTY4dGVDVlgtU1hTckliX1RlOTF6QzN4UFhlNnNmSDBEbmVSNllqN0c1N0gwMXN4eUtFb2F6aENOR2hZQ3RrbDRR?oc=5",
+    "published_at": "2026-02-28T08:00:00+00:00",
+    "indicative_usd": 3500000,
+    "category_hint": "other",
+    "source_name": "Google News: sports card collectible auction \"sold for\"",
+    "publisher_name": "The New York Times",
+    "publisher_url": "https://www.nytimes.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "2c9a8b3da2528bb6",
     "title": "Batman's First Appearance Just Sold for $2.3 Million. It Went for $1.5 Million Six Years Ago. - Nerdbeak",
     "summary": "Batman's First Appearance Just Sold for $2.3 Million. It Went for $1.5 Million Six Years Ago.    Nerdbeak",
@@ -6864,19 +6878,5 @@
     "publisher_url": "https://www.ha.com",
     "status": "candidate",
     "note": "Заголовок источника, проверка полного текста, суммы за лот и даты торгов ещё требуется."
-  },
-  {
-    "id": "b11fd08d9c1bb0d1",
-    "title": "Anonymous Artist XCOPY’s Digital Work ‘Last Selfie’ Sells for Record-Breaking $3.27 M. to Private Collector - ARTnews.com",
-    "summary": "Anonymous Artist XCOPY’s Digital Work ‘Last Selfie’ Sells for Record-Breaking $3.27 M. to Private Collector    ARTnews.com",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcV9uc1FaWGppdGx6UVZlZEdTYUlnS2o0TlFhNmE5aVlicGJmLVRWWHVxX0xyMjhISmhLYjBFNW9lQzVpTWRBYWVQdjZQSFc0Z1BnUEU5MTJKX3dIWUtqdVFYTzlVWXpzV1ItWTIyMjhhNEVIcF9rVkN6b1hrajE0dGkzYk5hNDVlV0N1d2lZLTNrMmdsbnBKeG52aVpSMFd5M3BBNFh0VTdpRHBnbnlqZ1E0STdydnVWTTA5bTU4dHNxY0NMUmlQcTB5Z0hLS2hZX04xejJRTEtHdjhndlJ1aFlWbzdmYnM?oc=5",
-    "published_at": "2025-10-09T07:00:00+00:00",
-    "indicative_usd": 3270000,
-    "category_hint": "art",
-    "source_name": "Google News: private sale art collectible \"million\"",
-    "publisher_name": "ARTnews.com",
-    "publisher_url": "https://www.artnews.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
 ]
