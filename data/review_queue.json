@@ -4089,6 +4089,38 @@
     ]
   },
   {
+    "group_id": "3b2ad60fc2de50c7",
+    "title": "Court Sells BAM Despina for $8.6 Million - Wisevoter",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      8600000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-30T08:59:16+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "6e02d6b699319b8a"
+    ],
+    "links": [
+      {
+        "candidate_id": "6e02d6b699319b8a",
+        "title": "Court Sells BAM Despina for $8.6 Million - Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFdrMG9ubC0wX3E2SlZNd3JHeklQY2oyQkN2dHk3UFdEM1ZRYWpsZkxSdzlSYlkyVjdoZHpkY1h3QVU4SVFINDBuWlRVWEJaREZSbXFjakxkYTNuSGdoSTFVTUI5dEU0U2xtYzBDc2hEXzZTSk1WWnZaeDA2QmZnVGdFTWVZWmR3WGMwUg?oc=5",
+        "publisher_name": "Wisevoter",
+        "publisher_url": "https://wisevoter.com",
+        "published_at": "2026-11-30T08:59:16+00:00",
+        "indicative_usd": 8600000
+      }
+    ]
+  },
+  {
     "group_id": "cf6f730ecd0175f8",
     "title": "Forgotten artwork found behind Manhattan Closet fetches $4.87 million - Minute Mirror",
     "category_hint": "other",
@@ -11722,39 +11754,6 @@
         "publisher_url": "https://motorsportsnewswire.com",
         "published_at": "2025-12-24T08:00:00+00:00",
         "indicative_usd": 1000000000
-      }
-    ]
-  },
-  {
-    "group_id": "404252e501e7035e",
-    "title": "Heritage's October 16 Prints & Multiples Auction Brings $3.4 Million and Breaks Auction Records... - Heritage Auctions",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      3400000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-10-17T07:00:00+00:00",
-    "priority": 0,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Возможный общий итог аукциона, не цена одного предмета"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "0636dcf27cc21730"
-    ],
-    "links": [
-      {
-        "candidate_id": "0636dcf27cc21730",
-        "title": "Heritage's October 16 Prints & Multiples Auction Brings $3.4 Million and Breaks Auction Records... - Heritage Auctions",
-        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOM0piVEhSUUtGN3drWW83ZElqQXY4R0IzWVMxSUt5NUZoeTNhTmthLWtjekxYemJwY2M5TFRqZWVPNXVLYkozZGFGekRQVWFsOGlqVTM2WkV6YkxxSU95Q2Vobmt6bzE0SGYxMlpnelRRamlyek1fUUxUSS11SDZ6UlpCU0p0c3NFVmJZdnFKOG5UejYwRS0zTXdYbDlaZFVXTllIMmUybzFBZC16bzRjZHVvQkJILWFYZlZ6Zi1GTWNRa08tRGlJbUc2bS03dU1ybHg1aWxpSjVYU3EzS1drQWtQMU1JMTBCcWNKaVRyMzliMkZhVUxNUm8yb04wdmVlNXREcjdNd2sxRkR1NHM0Zlh4bnZVWUxMX1NfZm9DYmEzNFZVLXFDcEpRMGJaRVE?oc=5",
-        "publisher_name": "Heritage Auctions",
-        "publisher_url": "https://www.ha.com",
-        "published_at": "2025-10-17T07:00:00+00:00",
-        "indicative_usd": 3400000
       }
     ]
   }
