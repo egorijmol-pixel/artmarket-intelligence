@@ -1162,6 +1162,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "3ccd25d37334f1d4",
+    "title": "A van Gogh with a complex past sells for a record $190 million at auction - AP News",
+    "summary": "A van Gogh with a complex past sells for a record $190 million at auction    AP News",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFhicEp0ZWRrUE85a3h4b2plaDU4eTZSeWdSYTJaQndPeWl3dG9sWUhWLVkwcFNyZVV2X0JtOWVLakpLWDM0TEcwU2JyNjgxVVJERmFyZlNMSG9XTG1SMEVEcENVSzdlRnMxcWpSMjFLWkpXUWtGa25xZzFGUlJYSGpRVEtiaVo5Rzc4Wkk4LWFma1k3aDRN?oc=5",
+    "published_at": "2026-11-19T08:00:00+00:00",
+    "indicative_usd": 190000000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "AP News",
+    "publisher_url": "https://apnews.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "322010cb7d89f3b8",
     "title": "Van Gogh painting sets artist’s auction record at $190.4 million after settlement over Nazi-era sale - Digg",
     "summary": "Van Gogh painting sets artist’s auction record at $190.4 million after settlement over Nazi-era sale    Digg",
@@ -1788,6 +1802,20 @@
     "source_name": "Google News: auction \"sold for\" \"million\"",
     "publisher_name": "The Straits Times",
     "publisher_url": "https://www.straitstimes.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
+    "id": "42812a97a098e409",
+    "title": "Long-lost Georgia O’Keeffe painting found in Manhattan closet sells for $4.8M - AP News",
+    "summary": "Long-lost Georgia O’Keeffe painting found in Manhattan closet sells for $4.8M    AP News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOVN0S1VJVmhwQk1ZQ085REw1c2VNMnE5VTl5UlVJbTFtQ0dZUjd4dzIyLUItbmZEU05YcXhRazEtcUtNemZVRnpTWUM0bjExaUl2aXhlWnJwdHRtSjJuTkpWYkx5OGptUGdmNmtIQ0NBOUN5QVpxei02Q1FlOUgzX3NQRTQwR1c2eFhReEtyVmJ3bnNxSVg3cjFDanRLZDgxenh6TkJPXzBMbXc?oc=5",
+    "published_at": "2026-11-17T08:00:00+00:00",
+    "indicative_usd": 4800000,
+    "category_hint": "art",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "AP News",
+    "publisher_url": "https://apnews.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
@@ -6850,33 +6878,5 @@
     "publisher_url": "https://rapaport.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "f8cbb0d777a06678",
-    "title": "'Mellon Blue' diamond ring sells for $25 million in Geneva auction - Reuters",
-    "summary": "'Mellon Blue' diamond ring sells for $25 million in Geneva auction    Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVZ4UnFxZThjNDJoZ2xEeU1PLTNuZU9RMDdTLUNQamFIQTRoanlWS2M2aHlKRnJzNmlhQlN1S1VpZzhLQUhEdFlDYmxJalU1MEF4bV9pOExVeDN3RnkxaDRnb3g3cU9ETmttUncweFJIZlNtM181RVF3VnJncHBLNWkzNGNpR21CaV8tM1FidVYyM1g5V1RQS2Y3d196TUtyZFhscw?oc=5",
-    "published_at": "2025-11-11T08:00:00+00:00",
-    "indicative_usd": 25000000,
-    "category_hint": "jewelry",
-    "source_name": "Google News: jewelry diamond auction \"sold for\"",
-    "publisher_name": "Reuters",
-    "publisher_url": "https://www.reuters.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "6fbe337303ac8e4f",
-    "title": "'The Walking Dead Universe Auction' Brings $1.96 Million at Heritage Oct. 31-Nov. 1 - Heritage Auctions",
-    "summary": "'The Walking Dead Universe Auction' Brings $1.96 Million at Heritage Oct. 31-Nov. 1 Heritage Auctions",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMi04cERycGR3dU9KdDVxOGo5SDlyRkViNVIzaDJpLXdlaDNqdUJLWGNNMVJVZUc5UW8xMzBJUEZ3ck85d3JuUVBlRWFBYU1QcnR0bEhOQ1ZoenFZTDNQdHZBZVJ1N3VhckFILXZsZExBQnNrTGxiOExPR3gzMXJSMFBYRlZ4RHVMM0dsRmFBdWVLNkRTTWFva2dpTkFFX0xVdThwSjFuMjZEU3RIS3hnM09iNm1KSEZKdGs1UzdMdXo0dERJc0VlRkNYVjNhTVpULXFOZFFUWjhsQ3BqZTFfc2FLOF9FUUQ5NGhJU3Q1TTQ?oc=5",
-    "published_at": "2025-11-05T08:00:00+00:00",
-    "indicative_usd": 1960000,
-    "category_hint": "other",
-    "source_name": "Google News (official publisher): Heritage Auctions",
-    "publisher_name": "Heritage Auctions",
-    "publisher_url": "https://www.ha.com",
-    "status": "candidate",
-    "note": "Заголовок источника, проверка полного текста, суммы за лот и даты торгов ещё требуется."
   }
 ]

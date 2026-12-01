@@ -1,10 +1,10 @@
 [
   {
-    "group_id": "cb04cf418d3d8e67",
+    "group_id": "351a86423c300fce",
     "title": "A Vincent Van Gogh Painting Sold for a Record $190.4 Million. First Came a Fight Over Its Nazi-Era Past. - FindLaw",
     "category_hint": "art",
-    "articles": 26,
-    "publishers": 24,
+    "articles": 27,
+    "publishers": 25,
     "indicative_usd_values": [
       190000000,
       190400000
@@ -38,6 +38,7 @@
       "eedadb5fe56348d2",
       "8fd7f80ef8c2208d",
       "4dd8d2ad17e172c1",
+      "3ccd25d37334f1d4",
       "0a6dc300151f6206",
       "f85bfbf279bc3baa",
       "73a53281bd2c47cd",
@@ -920,6 +921,88 @@
     ]
   },
   {
+    "group_id": "cb017add030497b5",
+    "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KCRA",
+    "category_hint": "art",
+    "articles": 6,
+    "publishers": 6,
+    "indicative_usd_values": [
+      4800000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-18T01:49:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "e8b2cde0466c2961",
+      "d04a5d25d3c2ec42",
+      "7d5b98aeb48d73e0",
+      "7266f317373b3a5f",
+      "381867aec25a1643",
+      "42812a97a098e409"
+    ],
+    "links": [
+      {
+        "candidate_id": "e8b2cde0466c2961",
+        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KCRA",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbl92em1KSFBBZEtkNWw3dWljMlFqeFgyTmFHcUNIWjVQLXpkRWJ6RWRabGY0Qk1wNGdnY1NmQ3JrdTVOQ2FtVVdkQmNCTTQ5OFVSS1pla05NQXluVHkwRWxTRmREZ3BIX0NCTDVvcU81THNHZkNpelpMSTZzSVYxZmlwX25fT3ozNXFTU2RSSEY5UDBj?oc=5",
+        "publisher_name": "KCRA",
+        "publisher_url": "https://www.kcra.com",
+        "published_at": "2026-11-18T01:49:00+00:00",
+        "indicative_usd": 4800000
+      },
+      {
+        "candidate_id": "d04a5d25d3c2ec42",
+        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KCCI",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeENnYjlrN1ZTb3Q0RmVxenlvTERFTlNXcHVLYjlUMXptczRxVnZteHZXbWx5THZyejZTbzJTaGI4YjJUZ3RKZXR2VFMzeFpsbDZzUy1oSTRiazFaN3FkLS1weElzNUpteFlzWDdHT1M4TFZXdDBWemM4RTJpZzRuczNoNVdBdXppb3dfM2lmbnF5TEJt?oc=5",
+        "publisher_name": "KCCI",
+        "publisher_url": "https://www.kcci.com",
+        "published_at": "2026-11-18T01:49:00+00:00",
+        "indicative_usd": 4800000
+      },
+      {
+        "candidate_id": "7d5b98aeb48d73e0",
+        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KOCO",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjZTaTZ6bnZTOHNXWk9zb2JBNEc5Tk8yMWQydUpJRWhjLUIzb01rVWZTQXdtNXRGVDl2eXJ6ZzZWX2xOY3BrMlR4VDJxQ24wcHpQaS1vVUlxclJ6cUhlWV9TekNBY2t4QkNPUk50RVRWdmExSVZha2tLRldwNmVPb1BpaGx3ckJZZmNsX0dqRzFCWFRO?oc=5",
+        "publisher_name": "KOCO",
+        "publisher_url": "https://www.koco.com",
+        "published_at": "2026-11-18T01:49:00+00:00",
+        "indicative_usd": 4800000
+      },
+      {
+        "candidate_id": "7266f317373b3a5f",
+        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - WTAE",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNlNEYktJeDhZZHZybnkzRXlpY2FtWGVwWDBlSWExdUFnQWNISFBUZTRINmlhaTZWU3dmem5YUnF3WjJuUmYxejJqQ19SYWVwT1U1SXEtb0d3ai1lZk9KTzBPM0R2dnZCYW94eTI1SU1KZEg5RXJPR0hNbWR4OW44NXliVDE5cm9PWWhkeE9Ob2dLSzRK?oc=5",
+        "publisher_name": "WTAE",
+        "publisher_url": "https://www.wtae.com",
+        "published_at": "2026-11-18T01:49:00+00:00",
+        "indicative_usd": 4800000
+      },
+      {
+        "candidate_id": "381867aec25a1643",
+        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - WBAL-TV",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWRwMXdIWFpZcm9iVnI5VnJGQ3A2QVVKVzZlaG9WUmpOV054eTJVTGI2UzVQSms2RGxsWWJsTDN5bW5HbDlIM25vSjJLUkZQcHkxWWszWkNmakVDV0VDUkM0ckxfaE5wbF9MalVmQ3pUTWtldHd1TzNXekszczBRMXVvakVXb20xSUVmMzdVNUNnSk1XNENj?oc=5",
+        "publisher_name": "WBAL-TV",
+        "publisher_url": "https://www.wbaltv.com",
+        "published_at": "2026-11-18T01:49:00+00:00",
+        "indicative_usd": 4800000
+      },
+      {
+        "candidate_id": "42812a97a098e409",
+        "title": "Long-lost Georgia O’Keeffe painting found in Manhattan closet sells for $4.8M - AP News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOVN0S1VJVmhwQk1ZQ085REw1c2VNMnE5VTl5UlVJbTFtQ0dZUjd4dzIyLUItbmZEU05YcXhRazEtcUtNemZVRnpTWUM0bjExaUl2aXhlWnJwdHRtSjJuTkpWYkx5OGptUGdmNmtIQ0NBOUN5QVpxei02Q1FlOUgzX3NQRTQwR1c2eFhReEtyVmJ3bnNxSVg3cjFDanRLZDgxenh6TkJPXzBMbXc?oc=5",
+        "publisher_name": "AP News",
+        "publisher_url": "https://apnews.com",
+        "published_at": "2026-11-17T08:00:00+00:00",
+        "indicative_usd": 4800000
+      }
+    ]
+  },
+  {
     "group_id": "05a39ccc5be50286",
     "title": "Rare T. rex fossil sells for record $50.1 million at auction - WISN",
     "category_hint": "other",
@@ -1080,78 +1163,6 @@
         "publisher_url": "https://www.cbc.ca",
         "published_at": "2026-01-09T08:00:00+00:00",
         "indicative_usd": 15000000
-      }
-    ]
-  },
-  {
-    "group_id": "89db819d5da90870",
-    "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KCRA",
-    "category_hint": "art",
-    "articles": 5,
-    "publishers": 5,
-    "indicative_usd_values": [
-      4800000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-11-18T01:49:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "e8b2cde0466c2961",
-      "d04a5d25d3c2ec42",
-      "7d5b98aeb48d73e0",
-      "7266f317373b3a5f",
-      "381867aec25a1643"
-    ],
-    "links": [
-      {
-        "candidate_id": "e8b2cde0466c2961",
-        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KCRA",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbl92em1KSFBBZEtkNWw3dWljMlFqeFgyTmFHcUNIWjVQLXpkRWJ6RWRabGY0Qk1wNGdnY1NmQ3JrdTVOQ2FtVVdkQmNCTTQ5OFVSS1pla05NQXluVHkwRWxTRmREZ3BIX0NCTDVvcU81THNHZkNpelpMSTZzSVYxZmlwX25fT3ozNXFTU2RSSEY5UDBj?oc=5",
-        "publisher_name": "KCRA",
-        "publisher_url": "https://www.kcra.com",
-        "published_at": "2026-11-18T01:49:00+00:00",
-        "indicative_usd": 4800000
-      },
-      {
-        "candidate_id": "d04a5d25d3c2ec42",
-        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KCCI",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeENnYjlrN1ZTb3Q0RmVxenlvTERFTlNXcHVLYjlUMXptczRxVnZteHZXbWx5THZyejZTbzJTaGI4YjJUZ3RKZXR2VFMzeFpsbDZzUy1oSTRiazFaN3FkLS1weElzNUpteFlzWDdHT1M4TFZXdDBWemM4RTJpZzRuczNoNVdBdXppb3dfM2lmbnF5TEJt?oc=5",
-        "publisher_name": "KCCI",
-        "publisher_url": "https://www.kcci.com",
-        "published_at": "2026-11-18T01:49:00+00:00",
-        "indicative_usd": 4800000
-      },
-      {
-        "candidate_id": "7d5b98aeb48d73e0",
-        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KOCO",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjZTaTZ6bnZTOHNXWk9zb2JBNEc5Tk8yMWQydUpJRWhjLUIzb01rVWZTQXdtNXRGVDl2eXJ6ZzZWX2xOY3BrMlR4VDJxQ24wcHpQaS1vVUlxclJ6cUhlWV9TekNBY2t4QkNPUk50RVRWdmExSVZha2tLRldwNmVPb1BpaGx3ckJZZmNsX0dqRzFCWFRO?oc=5",
-        "publisher_name": "KOCO",
-        "publisher_url": "https://www.koco.com",
-        "published_at": "2026-11-18T01:49:00+00:00",
-        "indicative_usd": 4800000
-      },
-      {
-        "candidate_id": "7266f317373b3a5f",
-        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - WTAE",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNlNEYktJeDhZZHZybnkzRXlpY2FtWGVwWDBlSWExdUFnQWNISFBUZTRINmlhaTZWU3dmem5YUnF3WjJuUmYxejJqQ19SYWVwT1U1SXEtb0d3ai1lZk9KTzBPM0R2dnZCYW94eTI1SU1KZEg5RXJPR0hNbWR4OW44NXliVDE5cm9PWWhkeE9Ob2dLSzRK?oc=5",
-        "publisher_name": "WTAE",
-        "publisher_url": "https://www.wtae.com",
-        "published_at": "2026-11-18T01:49:00+00:00",
-        "indicative_usd": 4800000
-      },
-      {
-        "candidate_id": "381867aec25a1643",
-        "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - WBAL-TV",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWRwMXdIWFpZcm9iVnI5VnJGQ3A2QVVKVzZlaG9WUmpOV054eTJVTGI2UzVQSms2RGxsWWJsTDN5bW5HbDlIM25vSjJLUkZQcHkxWWszWkNmakVDV0VDUkM0ckxfaE5wbF9MalVmQ3pUTWtldHd1TzNXekszczBRMXVvakVXb20xSUVmMzdVNUNnSk1XNENj?oc=5",
-        "publisher_name": "WBAL-TV",
-        "publisher_url": "https://www.wbaltv.com",
-        "published_at": "2026-11-18T01:49:00+00:00",
-        "indicative_usd": 4800000
       }
     ]
   },
@@ -2375,60 +2386,6 @@
         "publisher_url": "https://www.nbcnews.com",
         "published_at": "2025-11-23T08:00:00+00:00",
         "indicative_usd": 2300000
-      }
-    ]
-  },
-  {
-    "group_id": "8b11f5adbefd502f",
-    "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
-    "category_hint": "jewelry",
-    "articles": 3,
-    "publishers": 3,
-    "indicative_usd_values": [
-      25000000,
-      25500000,
-      25600000
-    ],
-    "amount_variation_pct": 2.3,
-    "last_publication_at": "2025-11-12T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "62bf9823cd7c19f2",
-      "4c3e8f41ffbbea3f",
-      "f8cbb0d777a06678"
-    ],
-    "links": [
-      {
-        "candidate_id": "62bf9823cd7c19f2",
-        "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0VmUVV3R3dVX19lcXQtQ2xJZktQdnhXcGhMMUk0X2wxNVdMWVdQZVNqVnhJWXRkZE5mZHpjeEtxOEhqblZnVExVTV9CNDBBWkM2c2EwS2dIOElhOWNaVF9EOTRiVE9lSzZWT1JVZjNNTW9LYlpmTHVhamdWSVhfc1lGWDNlVFcxWVl1V3hHRHdGbXJLSTh5WG5fT3FPbzR1aUlMYk5vTHRqazNlb0VoQlRtWDVza05vb0l5ag?oc=5",
-        "publisher_name": "Forbes",
-        "publisher_url": "https://www.forbes.com",
-        "published_at": "2025-11-12T08:00:00+00:00",
-        "indicative_usd": 25500000
-      },
-      {
-        "candidate_id": "4c3e8f41ffbbea3f",
-        "title": "Mellon Blue Diamond Sells for $25.6M at Christie’s - Rapaport",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHlIbnZwYk0tdWVnbUJBbWtmNWJhYmNHU3c1d0pfRlZEMzNtS0o1UmRDREw2RFIzdjBTZkJtTEJKMnZsNjJSSFpQVkhiaGNmbXVoblVacHlHV1pSUWRLZ0NQVWdCRWg1VVRvQmx4dVB0MkpXckxjV1NTWWdVbG5scw?oc=5",
-        "publisher_name": "Rapaport",
-        "publisher_url": "https://rapaport.com",
-        "published_at": "2025-11-12T08:00:00+00:00",
-        "indicative_usd": 25600000
-      },
-      {
-        "candidate_id": "f8cbb0d777a06678",
-        "title": "'Mellon Blue' diamond ring sells for $25 million in Geneva auction - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVZ4UnFxZThjNDJoZ2xEeU1PLTNuZU9RMDdTLUNQamFIQTRoanlWS2M2aHlKRnJzNmlhQlN1S1VpZzhLQUhEdFlDYmxJalU1MEF4bV9pOExVeDN3RnkxaDRnb3g3cU9ETmttUncweFJIZlNtM181RVF3VnJncHBLNWkzNGNpR21CaV8tM1FidVYyM1g5V1RQS2Y3d196TUtyZFhscw?oc=5",
-        "publisher_name": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "published_at": "2025-11-11T08:00:00+00:00",
-        "indicative_usd": 25000000
       }
     ]
   },
@@ -3823,6 +3780,49 @@
         "publisher_url": "https://nerdist.com",
         "published_at": "2025-11-20T08:00:00+00:00",
         "indicative_usd": 9000000
+      }
+    ]
+  },
+  {
+    "group_id": "f0477af2dc12b5b0",
+    "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
+    "category_hint": "jewelry",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      25500000,
+      25600000
+    ],
+    "amount_variation_pct": 0.4,
+    "last_publication_at": "2025-11-12T08:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "62bf9823cd7c19f2",
+      "4c3e8f41ffbbea3f"
+    ],
+    "links": [
+      {
+        "candidate_id": "62bf9823cd7c19f2",
+        "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0VmUVV3R3dVX19lcXQtQ2xJZktQdnhXcGhMMUk0X2wxNVdMWVdQZVNqVnhJWXRkZE5mZHpjeEtxOEhqblZnVExVTV9CNDBBWkM2c2EwS2dIOElhOWNaVF9EOTRiVE9lSzZWT1JVZjNNTW9LYlpmTHVhamdWSVhfc1lGWDNlVFcxWVl1V3hHRHdGbXJLSTh5WG5fT3FPbzR1aUlMYk5vTHRqazNlb0VoQlRtWDVza05vb0l5ag?oc=5",
+        "publisher_name": "Forbes",
+        "publisher_url": "https://www.forbes.com",
+        "published_at": "2025-11-12T08:00:00+00:00",
+        "indicative_usd": 25500000
+      },
+      {
+        "candidate_id": "4c3e8f41ffbbea3f",
+        "title": "Mellon Blue Diamond Sells for $25.6M at Christie’s - Rapaport",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHlIbnZwYk0tdWVnbUJBbWtmNWJhYmNHU3c1d0pfRlZEMzNtS0o1UmRDREw2RFIzdjBTZkJtTEJKMnZsNjJSSFpQVkhiaGNmbXVoblVacHlHV1pSUWRLZ0NQVWdCRWg1VVRvQmx4dVB0MkpXckxjV1NTWWdVbG5scw?oc=5",
+        "publisher_name": "Rapaport",
+        "publisher_url": "https://rapaport.com",
+        "published_at": "2025-11-12T08:00:00+00:00",
+        "indicative_usd": 25600000
       }
     ]
   },
@@ -11634,38 +11634,6 @@
         "publisher_url": "https://www.nytimes.com",
         "published_at": "2025-11-12T08:00:00+00:00",
         "indicative_usd": 25600000
-      }
-    ]
-  },
-  {
-    "group_id": "4af0c858e3f85022",
-    "title": "'The Walking Dead Universe Auction' Brings $1.96 Million at Heritage Oct. 31-Nov. 1 - Heritage Auctions",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1960000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-05T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "6fbe337303ac8e4f"
-    ],
-    "links": [
-      {
-        "candidate_id": "6fbe337303ac8e4f",
-        "title": "'The Walking Dead Universe Auction' Brings $1.96 Million at Heritage Oct. 31-Nov. 1 - Heritage Auctions",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMi04cERycGR3dU9KdDVxOGo5SDlyRkViNVIzaDJpLXdlaDNqdUJLWGNNMVJVZUc5UW8xMzBJUEZ3ck85d3JuUVBlRWFBYU1QcnR0bEhOQ1ZoenFZTDNQdHZBZVJ1N3VhckFILXZsZExBQnNrTGxiOExPR3gzMXJSMFBYRlZ4RHVMM0dsRmFBdWVLNkRTTWFva2dpTkFFX0xVdThwSjFuMjZEU3RIS3hnM09iNm1KSEZKdGs1UzdMdXo0dERJc0VlRkNYVjNhTVpULXFOZFFUWjhsQ3BqZTFfc2FLOF9FUUQ5NGhJU3Q1TTQ?oc=5",
-        "publisher_name": "Heritage Auctions",
-        "publisher_url": "https://www.ha.com",
-        "published_at": "2025-11-05T08:00:00+00:00",
-        "indicative_usd": 1960000
       }
     ]
   },
