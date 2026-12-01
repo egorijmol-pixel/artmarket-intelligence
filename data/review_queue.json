@@ -2896,6 +2896,48 @@
     ]
   },
   {
+    "group_id": "86d551fe02f87fd5",
+    "title": "Michael Jordan’s 1998 NBA Finals jersey sells for $14 million, setting basketball memorabilia record - TheGrio",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      14000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-13T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "fd3263958446d101",
+      "422ad7547607606c"
+    ],
+    "links": [
+      {
+        "candidate_id": "fd3263958446d101",
+        "title": "Michael Jordan’s 1998 NBA Finals jersey sells for $14 million, setting basketball memorabilia record - TheGrio",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWR1T05abUstN3ltc3Y1WXRCNVBfNE5pRUxCYUlGNGxZWUpxQmNpQk5uV0J1LVZ6QmdiU05BSVdJbGo4eE9KcGJiR2FuWEN6c2pYeHFQaE5sckYtVDJybWtrYmt3eTFBWjlhN214WFJETWNHU01BVVdCdFg4LU9RdkE5UTFJRkF0?oc=5",
+        "publisher_name": "TheGrio",
+        "publisher_url": "https://thegrio.com",
+        "published_at": "2026-10-13T07:00:00+00:00",
+        "indicative_usd": 14000000
+      },
+      {
+        "candidate_id": "422ad7547607606c",
+        "title": "Michael Jordan jersey from 1998 NBA Finals sells for record $14 million - Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YejFqYnEySmtuOHVVZWJ2UWludHMyYjVaclczWEh1Z0xJSENyNVVHT2tmMEVjZHVNOFhzaGY0QUtqN2NKZUpLZHplOE9XQjIyM2ozN1FGTWV0ZDAxUmc?oc=5",
+        "publisher_name": "Ynetnews",
+        "publisher_url": "https://www.ynetnews.com",
+        "published_at": "2026-10-12T23:26:39+00:00",
+        "indicative_usd": 14000000
+      }
+    ]
+  },
+  {
     "group_id": "ed0c85ad2436e8ea",
     "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
     "category_hint": "watch",
@@ -4085,6 +4127,38 @@
         "publisher_url": "https://press.christies.com",
         "published_at": "2026-02-04T08:00:00+00:00",
         "indicative_usd": 54130050
+      }
+    ]
+  },
+  {
+    "group_id": "70605df873d9198d",
+    "title": "Dural Estate Sells for A$7.28 Million at Auction - Wisevoter",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      7280000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-01T05:49:35+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "2b4faacc54558c00"
+    ],
+    "links": [
+      {
+        "candidate_id": "2b4faacc54558c00",
+        "title": "Dural Estate Sells for A$7.28 Million at Auction - Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQTZmUDlYaFVfV01wdXlHeTZhbWpUZXd0WS1SVTB6UUtoeDdrVHI3WGVyVG1KYWVHbDFmWXgzM19JMWFsV3pmSkt0YUkyUWw0dUZxWXFzN2hwc0ZxbjNzdDRvOXdpX3hvd1kwWnJ2RXpIbnM3TGVXWU8tamRBTWRPLU43ZTZud25Od2JtYkNB?oc=5",
+        "publisher_name": "Wisevoter",
+        "publisher_url": "https://wisevoter.com",
+        "published_at": "2026-12-01T05:49:35+00:00",
+        "indicative_usd": 7280000
       }
     ]
   },
@@ -5819,6 +5893,38 @@
     ]
   },
   {
+    "group_id": "634c68279e747933",
+    "title": "Licensable video: Darth Vader's lightsaber sells for record $4.875m - Reuters Connect",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      4875000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-13T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "dc3121a29b1a272b"
+    ],
+    "links": [
+      {
+        "candidate_id": "dc3121a29b1a272b",
+        "title": "Licensable video: Darth Vader's lightsaber sells for record $4.875m - Reuters Connect",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWmJvVEdKVVhmc2FiSVR4ekdqcDBMbE9wRldUT1dndnJub0Z3LU12SHdsVzQybmgwalZNZ2xmWlVNMUo1ZGEtTFhvSEVyUU13YlNYLTJfZXQyWkpFSkV1VUVzV3poQVExY3RDT2FNNWR6WEdmSTV5TGF6MFZBMDhUcXRtUkxpSURUOEJDdi1zcC04UFZJVWc1ZVl4YXdIWVBWUTNaNVBwU2lUczdRdlRyWmlQOTdwOHg3ZGdMTUloSHRaZGdmdVJrQ09GOFhiYUlKVUtEa1dKZ2lIckVvZmM4LWdYQjU?oc=5",
+        "publisher_name": "Reuters Connect",
+        "publisher_url": "https://www.reutersconnect.com",
+        "published_at": "2026-11-13T08:00:00+00:00",
+        "indicative_usd": 4875000
+      }
+    ]
+  },
+  {
     "group_id": "d921c056e94bbe0a",
     "title": "Darth Vader’s light saber used in ‘I am your father’ duel sells for nearly $5 million - WTOP News",
     "category_hint": "other",
@@ -6713,38 +6819,6 @@
         "publisher_url": "https://www.ha.com",
         "published_at": "2026-10-16T07:00:00+00:00",
         "indicative_usd": 400000
-      }
-    ]
-  },
-  {
-    "group_id": "4d7d63e16c9bf1b4",
-    "title": "Michael Jordan’s 1998 NBA Finals jersey sells for $14 million, setting basketball memorabilia record - TheGrio",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      14000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-13T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "fd3263958446d101"
-    ],
-    "links": [
-      {
-        "candidate_id": "fd3263958446d101",
-        "title": "Michael Jordan’s 1998 NBA Finals jersey sells for $14 million, setting basketball memorabilia record - TheGrio",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWR1T05abUstN3ltc3Y1WXRCNVBfNE5pRUxCYUlGNGxZWUpxQmNpQk5uV0J1LVZ6QmdiU05BSVdJbGo4eE9KcGJiR2FuWEN6c2pYeHFQaE5sckYtVDJybWtrYmt3eTFBWjlhN214WFJETWNHU01BVVdCdFg4LU9RdkE5UTFJRkF0?oc=5",
-        "publisher_name": "TheGrio",
-        "publisher_url": "https://thegrio.com",
-        "published_at": "2026-10-13T07:00:00+00:00",
-        "indicative_usd": 14000000
       }
     ]
   },
@@ -11592,102 +11666,6 @@
         "publisher_url": "https://www.ha.com",
         "published_at": "2025-11-05T08:00:00+00:00",
         "indicative_usd": 1960000
-      }
-    ]
-  },
-  {
-    "group_id": "5501140e92b1c336",
-    "title": "SUN: Rare 1914 Babe Ruth rookie card sells for just over $4M at auction, well short of $7M - WBFF",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      7000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-10-27T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "d5723659d117cd38"
-    ],
-    "links": [
-      {
-        "candidate_id": "d5723659d117cd38",
-        "title": "SUN: Rare 1914 Babe Ruth rookie card sells for just over $4M at auction, well short of $7M - WBFF",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUE1RFprLTlGdWVCRm1la1Y4WWlXamlpcVJmVlV2Z0V5cnVaX1BYWllNaGhKeC05RlFjZHctMVI4a25YYXRydGpFU3ZkTV9lWVRGXzhlbDJIWTAyQTBSTUhUdl9zblZValNma1pWX3JUNkJLTU0zaTVhSHlQOXRvNjUzekdNczJxYVZXbEJnTHd0eHBxSDRZRk9uTVU0bTJYelhHWWdTbFVHZ2M?oc=5",
-        "publisher_name": "WBFF",
-        "publisher_url": "https://foxbaltimore.com",
-        "published_at": "2025-10-27T07:00:00+00:00",
-        "indicative_usd": 7000000
-      }
-    ]
-  },
-  {
-    "group_id": "15d82f79a27360c3",
-    "title": "Michael Jordan autographed rookie card sells for $2.7 million, another record - The New York Times",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      2700000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-10-25T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "113712c250a989d9"
-    ],
-    "links": [
-      {
-        "candidate_id": "113712c250a989d9",
-        "title": "Michael Jordan autographed rookie card sells for $2.7 million, another record - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGo1MUU1RzU0ZmJoYW1vaWdrdU1yMkhkTzZMeFlvMnFGc0RNWVFtOXFIUXFwdHdrTmZHRWFBSEoxemNUYnc1YklsbkI0QWZBNDBGN052RTNsb3lNb0FtaFRPSC0tLWVBN0lpd2VuLXJwNmNjbUZFNG9XcVhWWUE5OThqeGpDeTZjcTYxR3BaaV9pTmJ4M2ZfT2tYREE4Wk0?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "published_at": "2025-10-25T07:00:00+00:00",
-        "indicative_usd": 2700000
-      }
-    ]
-  },
-  {
-    "group_id": "993727819e9402c9",
-    "title": "Todd McFarlane Batman Cover Brings Record $781,250 to Lead Heritage’s Keif Fromm Collection Comic... - Heritage Auctions",
-    "category_hint": "books",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      781250
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-10-21T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c7d96a08abf13337"
-    ],
-    "links": [
-      {
-        "candidate_id": "c7d96a08abf13337",
-        "title": "Todd McFarlane Batman Cover Brings Record $781,250 to Lead Heritage’s Keif Fromm Collection Comic... - Heritage Auctions",
-        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOM21USUlPSWFEem82MEF1RVZWbmFLV2dSWnJfcHVfbXNBYUZTMDBkUzNjamR3RHRva2RkOVhBVDhDc0dfS211OHlkMUNzSDV1blRmdnJFbEZ5ZmFfSGZGNDdtYWlXNl83cG1QUHJicjdBNi1nbzJjX1hYcFJrZlp4emNJOHotTXNSRlRoazZoYndwTHVBMUVabTM1TzJic2pfRnlYOHlfQXU5dkEtcTdvUWRjdnphdC1LeDVyZzU5SnNXcnpiTk9PcDFPRXQySVFaX3F3Vlc5dmRNUldQRWVqcnlXZ0dLaWFfU0U4Q0w5eGxQWFpyempodm83VlFLX1JCdlA0aWJKZVEtbWx5WThVQVJXSTEtS3ZhaUNYU1h5ZGhSbjJJUUJ2dVFxdzFkRnJz?oc=5",
-        "publisher_name": "Heritage Auctions",
-        "publisher_url": "https://comics.ha.com",
-        "published_at": "2025-10-21T07:00:00+00:00",
-        "indicative_usd": 781250
       }
     ]
   },
