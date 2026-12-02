@@ -3784,49 +3784,6 @@
     ]
   },
   {
-    "group_id": "f0477af2dc12b5b0",
-    "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
-    "category_hint": "jewelry",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      25500000,
-      25600000
-    ],
-    "amount_variation_pct": 0.4,
-    "last_publication_at": "2025-11-12T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "62bf9823cd7c19f2",
-      "4c3e8f41ffbbea3f"
-    ],
-    "links": [
-      {
-        "candidate_id": "62bf9823cd7c19f2",
-        "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0VmUVV3R3dVX19lcXQtQ2xJZktQdnhXcGhMMUk0X2wxNVdMWVdQZVNqVnhJWXRkZE5mZHpjeEtxOEhqblZnVExVTV9CNDBBWkM2c2EwS2dIOElhOWNaVF9EOTRiVE9lSzZWT1JVZjNNTW9LYlpmTHVhamdWSVhfc1lGWDNlVFcxWVl1V3hHRHdGbXJLSTh5WG5fT3FPbzR1aUlMYk5vTHRqazNlb0VoQlRtWDVza05vb0l5ag?oc=5",
-        "publisher_name": "Forbes",
-        "publisher_url": "https://www.forbes.com",
-        "published_at": "2025-11-12T08:00:00+00:00",
-        "indicative_usd": 25500000
-      },
-      {
-        "candidate_id": "4c3e8f41ffbbea3f",
-        "title": "Mellon Blue Diamond Sells for $25.6M at Christie’s - Rapaport",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHlIbnZwYk0tdWVnbUJBbWtmNWJhYmNHU3c1d0pfRlZEMzNtS0o1UmRDREw2RFIzdjBTZkJtTEJKMnZsNjJSSFpQVkhiaGNmbXVoblVacHlHV1pSUWRLZ0NQVWdCRWg1VVRvQmx4dVB0MkpXckxjV1NTWWdVbG5scw?oc=5",
-        "publisher_name": "Rapaport",
-        "publisher_url": "https://rapaport.com",
-        "published_at": "2025-11-12T08:00:00+00:00",
-        "indicative_usd": 25600000
-      }
-    ]
-  },
-  {
     "group_id": "770027235054cf87",
     "title": "Gooding Christie's Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 - Christie's Press",
     "category_hint": "other",
@@ -5921,6 +5878,38 @@
         "publisher_url": "https://www.reutersconnect.com",
         "published_at": "2026-11-13T08:00:00+00:00",
         "indicative_usd": 4875000
+      }
+    ]
+  },
+  {
+    "group_id": "58237f45f93dcec8",
+    "title": "Historic ‘Romanov Sapphire’ Achieves $4.9M at Sotheby’s - nationaljeweler.com",
+    "category_hint": "jewelry",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      4900000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-13T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "ae8bb80168090a00"
+    ],
+    "links": [
+      {
+        "candidate_id": "ae8bb80168090a00",
+        "title": "Historic ‘Romanov Sapphire’ Achieves $4.9M at Sotheby’s - nationaljeweler.com",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSUY5SUR1eUFWMWNGRFdYYXVUSmRZcUZsUERYUGFYU2hQdmN3NnF2dkJnVVlXeXk2aDhqVVFSTnlyNWRGMFcyMmtuY2Q2NmtMR0lKMUliYlR4RnFyV09sN0tpN1NabWdCelFxam5zbENqcThGdGJwa3RnaVFvSTNndmZnLURqcW9IYnVqMXJORzFzNUFMLXhnRUplcw?oc=5",
+        "publisher_name": "nationaljeweler.com",
+        "publisher_url": "https://nationaljeweler.com",
+        "published_at": "2026-11-13T08:00:00+00:00",
+        "indicative_usd": 4900000
       }
     ]
   },
@@ -11634,6 +11623,38 @@
         "publisher_url": "https://www.nytimes.com",
         "published_at": "2025-11-12T08:00:00+00:00",
         "indicative_usd": 25600000
+      }
+    ]
+  },
+  {
+    "group_id": "3c77110fa219231f",
+    "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
+    "category_hint": "jewelry",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      25500000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2025-11-12T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "62bf9823cd7c19f2"
+    ],
+    "links": [
+      {
+        "candidate_id": "62bf9823cd7c19f2",
+        "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0VmUVV3R3dVX19lcXQtQ2xJZktQdnhXcGhMMUk0X2wxNVdMWVdQZVNqVnhJWXRkZE5mZHpjeEtxOEhqblZnVExVTV9CNDBBWkM2c2EwS2dIOElhOWNaVF9EOTRiVE9lSzZWT1JVZjNNTW9LYlpmTHVhamdWSVhfc1lGWDNlVFcxWVl1V3hHRHdGbXJLSTh5WG5fT3FPbzR1aUlMYk5vTHRqazNlb0VoQlRtWDVza05vb0l5ag?oc=5",
+        "publisher_name": "Forbes",
+        "publisher_url": "https://www.forbes.com",
+        "published_at": "2025-11-12T08:00:00+00:00",
+        "indicative_usd": 25500000
       }
     ]
   },
