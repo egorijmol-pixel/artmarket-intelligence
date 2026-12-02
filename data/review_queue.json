@@ -230,11 +230,11 @@
     ]
   },
   {
-    "group_id": "2ca97b7bdfa8839c",
+    "group_id": "17c2d55a95c73337",
     "title": "Superman Comic Sells for Record $9.12 Million - NewsForKids.net",
     "category_hint": "other",
-    "articles": 20,
-    "publishers": 20,
+    "articles": 17,
+    "publishers": 17,
     "indicative_usd_values": [
       9000000,
       9100000,
@@ -265,10 +265,7 @@
       "78e85c20a671c6ec",
       "78121a36e1575145",
       "73b0f2961ea0d6ad",
-      "6d5b147f8f2eb29b",
-      "4d019a2b3485faa6",
-      "19ebc32707c24945",
-      "ddee473bea80f691"
+      "6d5b147f8f2eb29b"
     ],
     "links": [
       {
@@ -423,33 +420,6 @@
         "publisher_url": "https://www.theguardian.com",
         "published_at": "2025-11-21T08:00:00+00:00",
         "indicative_usd": 9120000
-      },
-      {
-        "candidate_id": "4d019a2b3485faa6",
-        "title": "Rare Superman comic book found in mom’s attic breaks record and sells for over $9M - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDZwNzZudXNpTmphYVdMZFFDUVA2NHppaUI3d05GU3cyeTJrNFktaGp6Szk2clJ6b1QtMUhRV1J0YllxSXlxbll6R3Q2bDU2UHRnVFpDX0NmSDNacXp0NDltVnF4a2xES3ZEX2gxYjdWaG1lLVNGZzRuelZLa0o2dzQwNHdWeDk1YzMwT3VPd3QxX0lObkxVOE9FaEVmUE5CS0h6bWJFQ3kzUQ?oc=5",
-        "publisher_name": "New York Post",
-        "publisher_url": "https://nypost.com",
-        "published_at": "2025-11-21T08:00:00+00:00",
-        "indicative_usd": 9000000
-      },
-      {
-        "candidate_id": "19ebc32707c24945",
-        "title": "'Superman No. 1' - The most valuable comic ever sells for record $9 million - The National Desk",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdEoxVjRreng3UzBJWkpVTGlGN3l4WnMyRnBHaS1xZzlXU1ZXU1c2eUJQQnZKODIxU09FSXVGMFNlMmVSWV8wRVNYY0lJelZNb2xvT2tzT1VTYVlrVXR3cTBtd0hiMEYweUo5OG9QUGxqdUpXQWJIWWdPdDNKQmdrUWdEbExMNXFDRjhJTU5CV2hUSUZjRmZQVjRaTUJhOUwyODFjeUlxV1piRXRKRGgzRW1TYjJsVVU?oc=5",
-        "publisher_name": "The National Desk",
-        "publisher_url": "https://thenationaldesk.com",
-        "published_at": "2025-11-21T08:00:00+00:00",
-        "indicative_usd": 9000000
-      },
-      {
-        "candidate_id": "ddee473bea80f691",
-        "title": "Most Valuable Comic Ever: ‘Superman No. 1’ Sells for a Record $9 Million - The Hollywood Reporter",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnFkVEVqNk9rUWV2WWZJeE5wRHc4a0djVzFSb1lmem5VYUdGb045U3RGdVZFSFdNTEJkV2dpN2d6NWVoTGZicy1HNktqLVN4Z29MczMtQXh5cFhMM2VOSjVveUNLbEZJREhUQTI3RTNnME84NVQ1dDJicURvNUZqRmFLeDhaU3p2bC05Z3ZJREQ0N2dzVEtSbFFZajE?oc=5",
-        "publisher_name": "The Hollywood Reporter",
-        "publisher_url": "https://www.hollywoodreporter.com",
-        "published_at": "2025-11-20T08:00:00+00:00",
-        "indicative_usd": 9000000
       }
     ]
   },
@@ -2458,6 +2428,48 @@
     ]
   },
   {
+    "group_id": "e00633f252a116be",
+    "title": "18th-Century Soup Dish Sets Silver Auction Record at Nearly $16 Million - Wide Open Country",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      16000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-02T20:04:17+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "d85c9a39969ad2f6",
+      "4e5867d205e0d426"
+    ],
+    "links": [
+      {
+        "candidate_id": "d85c9a39969ad2f6",
+        "title": "18th-Century Soup Dish Sets Silver Auction Record at Nearly $16 Million - Wide Open Country",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVk5zRFFsYmVuRkpSdkoydHd3d2xqTGxSNFdmdXI5UTk2Tk5rWDFSVjFNQnRLdWlDM2ZRUFFWVWpqUGJDeDN4WE84MWVJdTMxMWhpNVRrMVVmbndGeHlzU01LaDhISFp4dzBONVVEWm1tc2JXX2xzXzdmVDFJWHQ4TFNUYXVhQ0RaM3BUdFlva1ZpQmhkNk01M1ZZUzIzdTE2ekRLUGxR?oc=5",
+        "publisher_name": "Wide Open Country",
+        "publisher_url": "https://www.wideopencountry.com",
+        "published_at": "2026-12-02T20:04:17+00:00",
+        "indicative_usd": 16000000
+      },
+      {
+        "candidate_id": "4e5867d205e0d426",
+        "title": "18th Century Silver Soup Dish Sets New Auction Record, Fetching Nearly $16 Million - Yahoo News Canada",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1md2lTM0R1SHEtc3BTQ2VfWUQycXBNVDRRczh2N21tTVhiam5KN1Q1Y2dVdlBEak03T1BDVkRZNmhKY1o1cS1EZzIwRy1wNTFiVVlVRGN3NTRaWEx0TXRMeEFzSGU1M0RvbG9aandfbjFVQzZXcVh1M09R?oc=5",
+        "publisher_name": "Yahoo News Canada",
+        "publisher_url": "https://ca.news.yahoo.com",
+        "published_at": "2026-12-02T17:02:18+00:00",
+        "indicative_usd": 16000000
+      }
+    ]
+  },
+  {
     "group_id": "af28904bb7626076",
     "title": "The Princess Diana Look That Sold For Over $1 Million At Auction — No, Not The Revenge Dress - Yahoo",
     "category_hint": "other",
@@ -4110,6 +4122,38 @@
         "publisher_url": "https://press.christies.com",
         "published_at": "2026-02-04T08:00:00+00:00",
         "indicative_usd": 54130050
+      }
+    ]
+  },
+  {
+    "group_id": "b90ea70115269ccb",
+    "title": "18th-century silverware was sold at auction for a record $15 million - UA.NEWS",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      15000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-02T19:17:17+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "53555d3be42785f1"
+    ],
+    "links": [
+      {
+        "candidate_id": "53555d3be42785f1",
+        "title": "18th-century silverware was sold at auction for a record $15 million - UA.NEWS",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGFVYUo0amdpVWxabWFfUGl0MlJPZFFpZlFNdEJ4X1FuZllwNlZSbVVBOWdLaVpaM3ZYempwQThQNjh1a3pnTTJjOVBXMnBxbHVkZjVscklmS3VMNDNVT3pYdllEQkE5Njlaa2hWTUNJcThNOEU0Sm1NWVFqalhFUlpYcjFHRVpMNGlmM1VaaVExdEVuMkJOTWVB?oc=5",
+        "publisher_name": "UA.NEWS",
+        "publisher_url": "https://ua.news",
+        "published_at": "2026-12-02T19:17:17+00:00",
+        "indicative_usd": 15000000
       }
     ]
   },
@@ -8378,6 +8422,38 @@
     ]
   },
   {
+    "group_id": "6c71d5218cb7b972",
+    "title": "Jony Ive-designed Ferrari Luce sells for $40M at auction - AppleInsider",
+    "category_hint": "cars",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      40000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-08-16T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "96e8ef59cecb1d23"
+    ],
+    "links": [
+      {
+        "candidate_id": "96e8ef59cecb1d23",
+        "title": "Jony Ive-designed Ferrari Luce sells for $40M at auction - AppleInsider",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQnd6Tl9PdE1MZExsbEV4aGtSemlWbFlUb1Y0bUxmTzRpVnZGX3g1TWU3bDE5U3VzV3BiRW9WamJGY1NvSDRocWNrazNON1ZzMkZHX3ZFbGtwMFktV0JKVVhFSWo4XzdnNW5Zd0VXSktLYmNadHR4OWxBVHR6eFBnRUU4QTVqUFp6cDhmcmc1U2UzMF9sYTNwWWprd3hjS1E?oc=5",
+        "publisher_name": "AppleInsider",
+        "publisher_url": "https://appleinsider.com",
+        "published_at": "2026-08-16T07:00:00+00:00",
+        "indicative_usd": 40000000
+      }
+    ]
+  },
+  {
     "group_id": "07a7b348fec692bd",
     "title": "One-off McLaren F1 GTR sold for a whopping $34.6 million at auction - The Supercar Blog",
     "category_hint": "cars",
@@ -11679,39 +11755,6 @@
         "publisher_url": "https://www.comicsbeat.com",
         "published_at": "2025-11-21T08:00:00+00:00",
         "indicative_usd": 9120000
-      }
-    ]
-  },
-  {
-    "group_id": "612fc52fd6afb993",
-    "title": "Frida Kahlo Masterpiece Sells for $54.7 Million, New Auction Record for Artwork by a Woman - Artnet News",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      54700000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-20T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Не указан адрес оригинального издателя"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "800022a25b95992c"
-    ],
-    "links": [
-      {
-        "candidate_id": "800022a25b95992c",
-        "title": "Frida Kahlo Masterpiece Sells for $54.7 Million, New Auction Record for Artwork by a Woman - Artnet News",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWG9RUk9ncjhGVE8tRlpsMDVWaVlxRHFuQks1RVQ1NUJRUTA0cWVuUmNLM01sZFRUc08zR0VQU1lyNnlsUnZVUHJJWmI4bncxRDF1U25fWHZiejdhWm5NUWpob2JaNmtPMUlrbkU1R284a214cHplZERhQkhiRHpjUDd30gGKAUFVX3lxTE00bXpSYVU0cGVKQW5ET2h4M19vUHRLTE5sVWFYdE44MkxSSUwxdHBpWGtxYWNTeHV0NXBWSWRTdGpxc2x1RG1MY2tSNlJyYzFDYlhRMlduXzVvaGd6TzNKTURSXzVYZDVHcF9neDZrWmg2eUN4T1M2bnRqM3VuX2c1eFh2WVlqOEZTZw?oc=5",
-        "publisher_name": "Artnet News",
-        "publisher_url": "",
-        "published_at": "2025-11-20T08:00:00+00:00",
-        "indicative_usd": 54700000
       }
     ]
   },
