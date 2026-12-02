@@ -122,30 +122,6 @@
     ]
   },
   {
-    "id": "f304a436413761d8",
-    "house": "Christie's",
-    "title": "Rare Michelangelo Study for the Sistine Chapel, Newly Discovered by Christie's, Sells for $27.2M, An Artist Record at Auction - Christie's Press",
-    "indicative_usd": 27200000,
-    "publication_at": "2026-02-05T08:00:00+00:00",
-    "google_news_article": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3dxVjBLbFNvTGUwNmpuanJwc2FnUUZNLW00MTNfZ2RUVTV6bTBPSkI0dVVpTHR6TXdUM0FvOXpKdV9hSFZiVHQxYUNRYlUtd19kNHRUTjBvcEV5TXo1WkNfT3pvQ25JdWxEMExOdU5zeHo3YjIzRWRkaS0ydXF1dUM0UWlRbFRVazE1V3MzaXFFRm5ucUlvd09hR2lkTTJSTGJ5alJnT3pIX19UUFJXdkdtZjQzaDRkdU5CZFAzc3lVYW5IYXhRZlIwRHl2eTBVYl9QZGZrRloyWmYyUzlmUA?oc=5",
-    "publisher_name": "Christie's Press",
-    "publisher_website": "https://press.christies.com",
-    "corroborating_news": [
-      {
-        "publisher": "Christie’s",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNGtZVXJJRUgxU2tLY0lSbEhsTEVIaENteTlERlNqTTdvQW1Ba0FWZmdPS09LWGN0eGl0cjdpamFpUnRnM1RUN1I4LVpqUExIVVJ4dS15azc1OHU3S2tNMjFIa1BmT1J3dnY2WGRleDhtNkpNRTJ1cUdET0d0eDBqZDlsd2E5NmhrM3lvTHZuSXBFZk5xTWl4TjJPU2N4elNpWThVdWhMbXdqSWpUZy0zX1RNRW1GQQ?oc=5",
-        "indicative_usd": 27200000
-      }
-    ],
-    "review_status": "needs_primary_source_full_text",
-    "is_verified_sale": false,
-    "checks_needed": [
-      "Открыть оригинальную публикацию и проверить цену отдельного лота",
-      "Установить дату самой продажи, не публикации",
-      "Проверить, не является ли сумма итогом аукциона или оценкой"
-    ]
-  },
-  {
     "id": "3cf5747bd0b40152",
     "house": "Christie's",
     "title": "Michelangelo study for the Sistine Chapel sells for $27.2M - Christie’s",
@@ -379,6 +355,24 @@
     "indicative_usd": 195000000,
     "publication_at": "2026-03-25T15:46:39+00:00",
     "google_news_article": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnX2hlT1Q0cHpmRXlIMlV5anRLU0E0WlVLQ1pqZG00LTE4MTZFUXF1TlZKelFvRzR2Tml4RF9sRjJoZDJIcmlob0lGMVB4eVY2QnVUSzhMdHpTczhnbFpQM1RsV09OQlI0QTA2QzlKYWpOQ3FxSm1zRGRB?oc=5",
+    "publisher_name": "Christie's Press",
+    "publisher_website": "https://press.christies.com",
+    "corroborating_news": [],
+    "review_status": "needs_primary_source_full_text",
+    "is_verified_sale": false,
+    "checks_needed": [
+      "Открыть оригинальную публикацию и проверить цену отдельного лота",
+      "Установить дату самой продажи, не публикации",
+      "Проверить, не является ли сумма итогом аукциона или оценкой"
+    ]
+  },
+  {
+    "id": "f304a436413761d8",
+    "house": "Christie's",
+    "title": "Rare Michelangelo Study for the Sistine Chapel, Newly Discovered by Christie's, Sells for $27.2M, An Artist Record at Auction - Christie's Press",
+    "indicative_usd": 27200000,
+    "publication_at": "2026-02-05T08:00:00+00:00",
+    "google_news_article": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3dxVjBLbFNvTGUwNmpuanJwc2FnUUZNLW00MTNfZ2RUVTV6bTBPSkI0dVVpTHR6TXdUM0FvOXpKdV9hSFZiVHQxYUNRYlUtd19kNHRUTjBvcEV5TXo1WkNfT3pvQ25JdWxEMExOdU5zeHo3YjIzRWRkaS0ydXF1dUM0UWlRbFRVazE1V3MzaXFFRm5ucUlvd09hR2lkTTJSTGJ5alJnT3pIX19UUFJXdkdtZjQzaDRkdU5CZFAzc3lVYW5IYXhRZlIwRHl2eTBVYl9QZGZrRloyWmYyUzlmUA?oc=5",
     "publisher_name": "Christie's Press",
     "publisher_website": "https://press.christies.com",
     "corroborating_news": [],
