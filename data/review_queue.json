@@ -230,11 +230,11 @@
     ]
   },
   {
-    "group_id": "8e8f92499ef1af4b",
+    "group_id": "2ca97b7bdfa8839c",
     "title": "Superman Comic Sells for Record $9.12 Million - NewsForKids.net",
     "category_hint": "other",
-    "articles": 24,
-    "publishers": 24,
+    "articles": 20,
+    "publishers": 20,
     "indicative_usd_values": [
       9000000,
       9100000,
@@ -268,11 +268,7 @@
       "6d5b147f8f2eb29b",
       "4d019a2b3485faa6",
       "19ebc32707c24945",
-      "ddee473bea80f691",
-      "459a7ffde563ab3a",
-      "22f471e60d6593e3",
-      "1091cd388a4f3c4f",
-      "101ef827c7f651c6"
+      "ddee473bea80f691"
     ],
     "links": [
       {
@@ -921,6 +917,98 @@
     ]
   },
   {
+    "group_id": "03942e83ac8e56e2",
+    "title": "Rare T. rex fossil sells for record $50.1 million at auction - WISN",
+    "category_hint": "other",
+    "articles": 7,
+    "publishers": 7,
+    "indicative_usd_values": [
+      50100000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-07-14T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "591239eadd350255",
+      "57929bfe174cb1b5",
+      "40ffdca6c26bc153",
+      "375421c1adbc6f56",
+      "2ffa4a405f6d68bb",
+      "2017067e79fa8b0a",
+      "1e15948f5ca9f4ff"
+    ],
+    "links": [
+      {
+        "candidate_id": "591239eadd350255",
+        "title": "Rare T. rex fossil sells for record $50.1 million at auction - WISN",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEpXZng2RUVMSzZaTUlZTkx5d2FwcWZ6SHpMbHVZbUhSR2pheWN2OTV2YVpUMENjV1d6bm1CeGJDbmZpd0JPWUVBZXlPU0ExNENsZ2lHNmxaMFVkUWJuWnNOb3VHVnVWbWpic2h5akg0NUJaZG8yaURSbU02YndST2t0RDZDbEVma2VVZ1BIZEI?oc=5",
+        "publisher_name": "WISN",
+        "publisher_url": "https://www.wisn.com",
+        "published_at": "2026-07-14T07:00:00+00:00",
+        "indicative_usd": 50100000
+      },
+      {
+        "candidate_id": "57929bfe174cb1b5",
+        "title": "Rare T. rex fossil sells for record $50.1 million at auction - Gulf Coast News and Weather",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3lrR0lRTWJVYl9tSWhabW0tWFhJdmg0TGg3QlhmcjJqV3FIZUhGUHA4QVIzZnJRbEZyRDRRMXVIcjNZNlNBeThnY2dKcklWeGhUWEdYU0xIa3pwTF9TNS03TzhwYllNRkxxRFdzNDNBRDU3OGhFWk9LMUNZVlJlTF96eU15QjJOT2tacnBWbFl1UFJRc01MOGlKakpPTDY4?oc=5",
+        "publisher_name": "Gulf Coast News and Weather",
+        "publisher_url": "",
+        "published_at": "2026-07-14T07:00:00+00:00",
+        "indicative_usd": 50100000
+      },
+      {
+        "candidate_id": "40ffdca6c26bc153",
+        "title": "Rare T. rex fossil sells for record $50.1 million at auction - WESH",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1p6a0JuQUxHbmlMTDBMc3p3WXV2RDJUYllFMHBwOEJkUjFxcnVlYTdvSVVoRWNpUHVhZERNU1NIaU9TaVp1b3Y5czljb2RCcUtiaU9rbVVKdm5Tb2pwQVZBTFhZYUR6aDR2NUpTR3R3Y2FraThPN2VjbTdGTUplUldsWnRLYVBMdHlDMEVBWUo?oc=5",
+        "publisher_name": "WESH",
+        "publisher_url": "https://www.wesh.com",
+        "published_at": "2026-07-14T07:00:00+00:00",
+        "indicative_usd": 50100000
+      },
+      {
+        "candidate_id": "375421c1adbc6f56",
+        "title": "Rare T. rex fossil sells for record $50.1 million at auction - KETV",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN18wcXpfOTg2anJ5bDY3M3RGNm8tOEFuUG8yX3ZMWTJKaVJuVmtqVmNTdUFleHdoVnplcnd2eGo2X0I1WGhCUEMxY2oydVpiQnZEd1JvVkE3ZVBodWdYV0ozTlNlcXVoeVNzc0UzSklQWFdTOTNRMXB4NDhBY1BYQXd0TERCT0xCU0o4UmlqMlU?oc=5",
+        "publisher_name": "KETV",
+        "publisher_url": "https://www.ketv.com",
+        "published_at": "2026-07-14T07:00:00+00:00",
+        "indicative_usd": 50100000
+      },
+      {
+        "candidate_id": "2ffa4a405f6d68bb",
+        "title": "Rare T. rex fossil sells for record $50.1 million at auction - KCRA",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0c2VTdfaVItQzhXUmYzWnE2RXlkUmsyU2JhM3V1UTFRM2N0WFNLbmVvSXFIU3ZlUmthcnlUbV9JOW11UHVKNkxhTXViV2tQY2pIcXNqc05adnI0VW1GOTRsWC1SeDRPczlYVFlCM05sQXVYWTIzb1NkRTdKcTYySmV5eWRCRHFJd24yc3NxLTE?oc=5",
+        "publisher_name": "KCRA",
+        "publisher_url": "https://www.kcra.com",
+        "published_at": "2026-07-14T07:00:00+00:00",
+        "indicative_usd": 50100000
+      },
+      {
+        "candidate_id": "2017067e79fa8b0a",
+        "title": "Rare T. rex fossil sells for record $50.1 million at auction - WMTW",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSGxTd0w5ZUVqNU1VcHRuN3JoYjJ1SlRaNUZtcmFDVldHTVdxejV1Q2k4eTNUMnF0bnBjd1F1VlFqMDZibFNyNFpfVW93a1d5d3g2VWVVMnlTUnY1bHI2YUJnVk5WMXFMNmppSENqQ3o4Xzh2RDRwOERTdlZzXzNqY2lrZ1dXTkpuTHJsb0s4VzA?oc=5",
+        "publisher_name": "WMTW",
+        "publisher_url": "https://www.wmtw.com",
+        "published_at": "2026-07-14T07:00:00+00:00",
+        "indicative_usd": 50100000
+      },
+      {
+        "candidate_id": "1e15948f5ca9f4ff",
+        "title": "Rare T. rex fossil sells for record $50.1 million at auction - CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPakhkY1hCYjg2aWM2eVhvN0REVEk2SkpyeFVZWlA1OUlVVldJZ2w1VG9WTE55RXk1Q3B1TmVaai10NVdfc2M5Qng2aXczSWdDVHZJYmhnNWp4aWtRZ3p6dkZWc1NNQ283VzU3UWM0bUtfd3hHTk9oc29HZDIyVkphb0pn?oc=5",
+        "publisher_name": "CBS News",
+        "publisher_url": "https://www.cbsnews.com",
+        "published_at": "2026-07-14T07:00:00+00:00",
+        "indicative_usd": 50100000
+      }
+    ]
+  },
+  {
     "group_id": "cb017add030497b5",
     "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KCRA",
     "category_hint": "art",
@@ -999,88 +1087,6 @@
         "publisher_url": "https://apnews.com",
         "published_at": "2026-11-17T08:00:00+00:00",
         "indicative_usd": 4800000
-      }
-    ]
-  },
-  {
-    "group_id": "05a39ccc5be50286",
-    "title": "Rare T. rex fossil sells for record $50.1 million at auction - WISN",
-    "category_hint": "other",
-    "articles": 6,
-    "publishers": 6,
-    "indicative_usd_values": [
-      50100000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-07-14T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "591239eadd350255",
-      "57929bfe174cb1b5",
-      "40ffdca6c26bc153",
-      "375421c1adbc6f56",
-      "2ffa4a405f6d68bb",
-      "2017067e79fa8b0a"
-    ],
-    "links": [
-      {
-        "candidate_id": "591239eadd350255",
-        "title": "Rare T. rex fossil sells for record $50.1 million at auction - WISN",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEpXZng2RUVMSzZaTUlZTkx5d2FwcWZ6SHpMbHVZbUhSR2pheWN2OTV2YVpUMENjV1d6bm1CeGJDbmZpd0JPWUVBZXlPU0ExNENsZ2lHNmxaMFVkUWJuWnNOb3VHVnVWbWpic2h5akg0NUJaZG8yaURSbU02YndST2t0RDZDbEVma2VVZ1BIZEI?oc=5",
-        "publisher_name": "WISN",
-        "publisher_url": "https://www.wisn.com",
-        "published_at": "2026-07-14T07:00:00+00:00",
-        "indicative_usd": 50100000
-      },
-      {
-        "candidate_id": "57929bfe174cb1b5",
-        "title": "Rare T. rex fossil sells for record $50.1 million at auction - Gulf Coast News and Weather",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3lrR0lRTWJVYl9tSWhabW0tWFhJdmg0TGg3QlhmcjJqV3FIZUhGUHA4QVIzZnJRbEZyRDRRMXVIcjNZNlNBeThnY2dKcklWeGhUWEdYU0xIa3pwTF9TNS03TzhwYllNRkxxRFdzNDNBRDU3OGhFWk9LMUNZVlJlTF96eU15QjJOT2tacnBWbFl1UFJRc01MOGlKakpPTDY4?oc=5",
-        "publisher_name": "Gulf Coast News and Weather",
-        "publisher_url": "",
-        "published_at": "2026-07-14T07:00:00+00:00",
-        "indicative_usd": 50100000
-      },
-      {
-        "candidate_id": "40ffdca6c26bc153",
-        "title": "Rare T. rex fossil sells for record $50.1 million at auction - WESH",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1p6a0JuQUxHbmlMTDBMc3p3WXV2RDJUYllFMHBwOEJkUjFxcnVlYTdvSVVoRWNpUHVhZERNU1NIaU9TaVp1b3Y5czljb2RCcUtiaU9rbVVKdm5Tb2pwQVZBTFhZYUR6aDR2NUpTR3R3Y2FraThPN2VjbTdGTUplUldsWnRLYVBMdHlDMEVBWUo?oc=5",
-        "publisher_name": "WESH",
-        "publisher_url": "https://www.wesh.com",
-        "published_at": "2026-07-14T07:00:00+00:00",
-        "indicative_usd": 50100000
-      },
-      {
-        "candidate_id": "375421c1adbc6f56",
-        "title": "Rare T. rex fossil sells for record $50.1 million at auction - KETV",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN18wcXpfOTg2anJ5bDY3M3RGNm8tOEFuUG8yX3ZMWTJKaVJuVmtqVmNTdUFleHdoVnplcnd2eGo2X0I1WGhCUEMxY2oydVpiQnZEd1JvVkE3ZVBodWdYV0ozTlNlcXVoeVNzc0UzSklQWFdTOTNRMXB4NDhBY1BYQXd0TERCT0xCU0o4UmlqMlU?oc=5",
-        "publisher_name": "KETV",
-        "publisher_url": "https://www.ketv.com",
-        "published_at": "2026-07-14T07:00:00+00:00",
-        "indicative_usd": 50100000
-      },
-      {
-        "candidate_id": "2ffa4a405f6d68bb",
-        "title": "Rare T. rex fossil sells for record $50.1 million at auction - KCRA",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0c2VTdfaVItQzhXUmYzWnE2RXlkUmsyU2JhM3V1UTFRM2N0WFNLbmVvSXFIU3ZlUmthcnlUbV9JOW11UHVKNkxhTXViV2tQY2pIcXNqc05adnI0VW1GOTRsWC1SeDRPczlYVFlCM05sQXVYWTIzb1NkRTdKcTYySmV5eWRCRHFJd24yc3NxLTE?oc=5",
-        "publisher_name": "KCRA",
-        "publisher_url": "https://www.kcra.com",
-        "published_at": "2026-07-14T07:00:00+00:00",
-        "indicative_usd": 50100000
-      },
-      {
-        "candidate_id": "2017067e79fa8b0a",
-        "title": "Rare T. rex fossil sells for record $50.1 million at auction - WMTW",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSGxTd0w5ZUVqNU1VcHRuN3JoYjJ1SlRaNUZtcmFDVldHTVdxejV1Q2k4eTNUMnF0bnBjd1F1VlFqMDZibFNyNFpfVW93a1d5d3g2VWVVMnlTUnY1bHI2YUJnVk5WMXFMNmppSENqQ3o4Xzh2RDRwOERTdlZzXzNqY2lrZ1dXTkpuTHJsb0s4VzA?oc=5",
-        "publisher_name": "WMTW",
-        "publisher_url": "https://www.wmtw.com",
-        "published_at": "2026-07-14T07:00:00+00:00",
-        "indicative_usd": 50100000
       }
     ]
   },
@@ -1381,6 +1387,68 @@
         "publisher_url": "",
         "published_at": "2026-02-16T08:00:00+00:00",
         "indicative_usd": 16500000
+      }
+    ]
+  },
+  {
+    "group_id": "c64712ed1251a84e",
+    "title": "In 2019, a rancher found a dinosaur on her Montana ranch; seven years later it sold for $47.3 million - MARCA",
+    "category_hint": "other",
+    "articles": 4,
+    "publishers": 3,
+    "indicative_usd_values": [
+      47300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-01T11:38:01+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "bc66eaf6df74c3d8",
+      "c076f7fc51d6b2e3",
+      "c0383289149b618e",
+      "90f12a07ddb2a794"
+    ],
+    "links": [
+      {
+        "candidate_id": "bc66eaf6df74c3d8",
+        "title": "In 2019, a rancher found a dinosaur on her Montana ranch; seven years later it sold for $47.3 million - MARCA",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdUxfd0dvclB2STUxeUpoSm9ZTkZwQjExSkdVRUFYTjVGUFl3TzdQd2dDT2tZbHg2TVoxRlNNZnRkS2NzWjVPWHdtazY4NW56VTNIWnhfU01ZbnhDald1S29HU1Z4MlFrQUxQYWFITjFrZFZWUVBEWGFfVDA1bzdrTkNaZGFMTzJFYWdJSGpQbkJGb2htYkctdDRIRjZZVlctOXF2bnBuRkJiZjhaQmY1VmpKR2J6RVFLWTZQOWhNMmFUYUNROVV5X2h1ZVVGVEYzXzVJRU80c0QyZVExUThVaVE0bE5VYUcyM3NoV0RR0gHuAUFVX3lxTE94aUg4eGw5TXhaancyQ2JPRUQ1aldqU0hURzBEbURfbzRKLUhjcFVfRi01WW1TdDdNR2dvOGpEbDFXeDhkQllFOUdxaVZjUmV0RFBXYzhtZ0dlN3ZPeHdlV1E1N005S19TeHJYamZjZUstbUh6MUFteDlCeU1fbzd3QkVodjk0SFVCRmxEM0lsZHJESFllUG05UFRnUEFZbGF5dDU4Q3R2T2tJZW5iSVpNWXZGbDh5TzNzQ25rVWFvenFVTnpyUHowLW9mUFl5YktHT21EYVRPNU5jcWYzQW5jN1d5SFdrc0RNcVg0X3c?oc=5",
+        "publisher_name": "MARCA",
+        "publisher_url": "https://www.marca.com",
+        "published_at": "2026-12-01T11:38:01+00:00",
+        "indicative_usd": 47300000
+      },
+      {
+        "candidate_id": "c076f7fc51d6b2e3",
+        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - SSBCrack",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnQ1Nk9Qa2JmWGdtRFF4WTBKa2tSU1JSeVNTdWgxWDhzOUJBWWpvQ01xSkRiQ09TM2hEX3NTS21LVDdlUmJ6UW5wMXhoRWtwNTJ5c1Z2dkVmcHRKTGFKYzdVUkRfU1dkejZxWXYyb3N3SDNZM0RCTW1LZEh3UWVRZE8yZXhwTF9TRlR3N01NRFFPTDRFTFVRR0dKM2IxTDRYdHNRdWxiNVhkUDdsekVZdUJndUMyNlBkcUtXV2drZEJxemtBYzlKcW5UQzA4R0RnVDFHR3B0N1c2ZzBsR3BUWHlpc2I?oc=5",
+        "publisher_name": "SSBCrack",
+        "publisher_url": "https://news.ssbcrack.com",
+        "published_at": "2026-11-18T07:35:11+00:00",
+        "indicative_usd": 47300000
+      },
+      {
+        "candidate_id": "c0383289149b618e",
+        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - Futura, le média qui explore le monde",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSV8yY1FuLVU0QkpsNXhLOHpkdmp5eHNpcEg3QXRHS3pTQUdYVGVXckQtUUdMZ015SXZ3ajVUY1pfbUlaQ0RZQTd1MDh3MDNLRkpTNTRqUS1CV0hZX1Q0NGhSRERRdjFvejNCWUkxVUF4REt3N3RaTDA2T2tleXRLLTI2OEJWUUFDa0NNWjA2dXdpaF9WeTRvZDVZdW9sdzRfMDBGOEZyeTJHYjJzTldrVWRzYk5sVkhTRzY0ZGdwUEw0UmZWbFBuR0tGUUIwS1BxSnRpVkctc1ZzQk5qRUJqbEo5SDBUdDZTVnFBSjcwWUtiTWVkclFISXdJR3Uwdw?oc=5",
+        "publisher_name": "Futura, le média qui explore le monde",
+        "publisher_url": "https://www.futura-sciences.com",
+        "published_at": "2026-11-17T17:43:53+00:00",
+        "indicative_usd": 47300000
+      },
+      {
+        "candidate_id": "90f12a07ddb2a794",
+        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - Futura, le média qui explore le monde",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZlloSVV3UjZhdEI4U2ZsdjFacHRqTXctUm45djBocFR3Rkc0ejFYOXJZbXNPMTZCemRrVmhWR1hMRE1yZy0xOE56MjN6NzB1NGxFNmdPTEN3TWsxQWVlU2FrSGFaSnViN3MzOF9ic1h3SnBDZDdpV1JZOWJocHZOSEFBcmZ6SFYzMUV3RDNIRW1qVGs3V29wM0c5SWlzZGkzekVtTWJfNzRzZXlIMWNaaGFMeFdReGxKbGRHZzY3T0N1all3enNBMmxhWDJ4LVlsTHNreldRU1c5cndBSWN1NkROSjFZOXczNEFjX0pLeExEMWV2UUQ3cTM4RVpMUQ?oc=5",
+        "publisher_name": "Futura, le média qui explore le monde",
+        "publisher_url": "",
+        "published_at": "2026-11-13T16:51:34+00:00",
+        "indicative_usd": 47300000
       }
     ]
   },
@@ -1760,6 +1828,58 @@
     ]
   },
   {
+    "group_id": "6c672a4cebf36158",
+    "title": "A silver soup dish smashes records and sells for almost $16M at auction - KSL News",
+    "category_hint": "other",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      16000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-02T13:44:15+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "8b8b3f61ea2b5a84",
+      "5828272b5d8e6b4c",
+      "c0960fcb2dd47dad"
+    ],
+    "links": [
+      {
+        "candidate_id": "8b8b3f61ea2b5a84",
+        "title": "A silver soup dish smashes records and sells for almost $16M at auction - KSL News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa050S3NpdmM5Q2pzMTVheEdMai1MSnkwZHU0encxWFh0VllwS0JsYWQzTXBacU8tQlQtNGtQZVA5Z2t5YzRzZE1XZk9GTnA3Rll1M3ZXUjhSNzF6cnNDTUd3bDJnbmpUTVhHalFvMTMyWElnMGlNR3Ayckx3c3ZaekdBWjNvTGFOMzJFTFNyX180R3JKM2tibDR4NDBDT05ET3FsOGx1dElGZjQ?oc=5",
+        "publisher_name": "KSL News",
+        "publisher_url": "https://www.ksl.com",
+        "published_at": "2026-12-02T13:44:15+00:00",
+        "indicative_usd": 16000000
+      },
+      {
+        "candidate_id": "5828272b5d8e6b4c",
+        "title": "A silver soup dish smashes records and sells for almost $16 million at auction - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRE12THBQN2VldDVoaFdEbDhZX3NhcDBYb2M2Zjh1UklCbUdGUWdtVDRpSmRYV29XbUpteGFFcmVXS1Zma1Y4MFhDcXhfTnNablhJWnc0VTVhZXM5dUtOVXNsRkRrVTJqZzlOdmZOZ3ZLNVMxUERVQThFQmYydGJjNEhFRjNYRWJlTGhsZUV5WkJsZlJ5X09MZ0pWTkpXdnNDSzVUMU9n0gGrAUFVX3lxTE9YSlBFd0Q4OEJNcFI2LTMxRUVMLWhQVXhiUTdzdlkzdTlHT0M5MURLSm9Bc0N0WnpsWkJaTEcwVW9Oa3JNVklubENtZ0czZVVFcEhmaXlZVVpjVW5pZXNkSTF4MXhzTExrX2cxLWpaT2tGdFBQWS1GZGNNYmJ6b09TYVVVOVJhTG1DYnlnemp3c20wdl93YXUxVHhfcVNzZXNGY2hveWh6ZFV0Yw?oc=5",
+        "publisher_name": "ABC News - Breaking News, Latest News and Videos",
+        "publisher_url": "https://abcnews.com",
+        "published_at": "2026-12-02T11:52:14+00:00",
+        "indicative_usd": 16000000
+      },
+      {
+        "candidate_id": "c0960fcb2dd47dad",
+        "title": "A silver soup dish smashes records and sells for almost $16 million at auction - Bozeman Daily Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaWFMYlkwTjFCZWQ3WlRhOVRvbS1nWmt1ZFhiSy1hTlJmdTRQbDVlMVQtai1zczJYWTd5RHA0TlBZWHRtS19qaGtsUlU5TFZOMnh4TTF3U3pIemZnbDRaZWNHbnUyMVp6YzB6bnoydnNlS1NNQl84UVFGNUM1MkJrUzdvbUk3YW9JMlNVUHlRbE95dVFZZkZ3ODlsZjVXclk3OVQ3UzJrX1ZfTE9KUzE1TkszdGlzQy1jQkY3VlYyVFNoZlNxWlZvcnNaTWpGb3M3SnlDTF9uQTBlZjExOWtZY1FHeENTcjNhTEtVQ3lPdXJJb2lBTEFYVkVYdW5DVml5TlFFUjFNa1NHaTJ5c1pxd1JR?oc=5",
+        "publisher_name": "Bozeman Daily Chronicle",
+        "publisher_url": "https://www.bozemandailychronicle.com",
+        "published_at": "2026-12-02T10:26:05+00:00",
+        "indicative_usd": 16000000
+      }
+    ]
+  },
+  {
     "group_id": "8a7b55f08d214b02",
     "title": "In 2021, a Tom Brady rookie card sold at auction for a record $2.25 million; two months later, a different copy sold for $3.1 million - Yardbarker",
     "category_hint": "other",
@@ -1965,58 +2085,6 @@
         "publisher_url": "https://www.silive.com",
         "published_at": "2026-11-18T19:15:00+00:00",
         "indicative_usd": 1925000
-      }
-    ]
-  },
-  {
-    "group_id": "3b736f557b58b1e7",
-    "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - SSBCrack",
-    "category_hint": "other",
-    "articles": 3,
-    "publishers": 2,
-    "indicative_usd_values": [
-      47300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-11-18T07:35:11+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c076f7fc51d6b2e3",
-      "c0383289149b618e",
-      "90f12a07ddb2a794"
-    ],
-    "links": [
-      {
-        "candidate_id": "c076f7fc51d6b2e3",
-        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - SSBCrack",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnQ1Nk9Qa2JmWGdtRFF4WTBKa2tSU1JSeVNTdWgxWDhzOUJBWWpvQ01xSkRiQ09TM2hEX3NTS21LVDdlUmJ6UW5wMXhoRWtwNTJ5c1Z2dkVmcHRKTGFKYzdVUkRfU1dkejZxWXYyb3N3SDNZM0RCTW1LZEh3UWVRZE8yZXhwTF9TRlR3N01NRFFPTDRFTFVRR0dKM2IxTDRYdHNRdWxiNVhkUDdsekVZdUJndUMyNlBkcUtXV2drZEJxemtBYzlKcW5UQzA4R0RnVDFHR3B0N1c2ZzBsR3BUWHlpc2I?oc=5",
-        "publisher_name": "SSBCrack",
-        "publisher_url": "https://news.ssbcrack.com",
-        "published_at": "2026-11-18T07:35:11+00:00",
-        "indicative_usd": 47300000
-      },
-      {
-        "candidate_id": "c0383289149b618e",
-        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - Futura, le média qui explore le monde",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSV8yY1FuLVU0QkpsNXhLOHpkdmp5eHNpcEg3QXRHS3pTQUdYVGVXckQtUUdMZ015SXZ3ajVUY1pfbUlaQ0RZQTd1MDh3MDNLRkpTNTRqUS1CV0hZX1Q0NGhSRERRdjFvejNCWUkxVUF4REt3N3RaTDA2T2tleXRLLTI2OEJWUUFDa0NNWjA2dXdpaF9WeTRvZDVZdW9sdzRfMDBGOEZyeTJHYjJzTldrVWRzYk5sVkhTRzY0ZGdwUEw0UmZWbFBuR0tGUUIwS1BxSnRpVkctc1ZzQk5qRUJqbEo5SDBUdDZTVnFBSjcwWUtiTWVkclFISXdJR3Uwdw?oc=5",
-        "publisher_name": "Futura, le média qui explore le monde",
-        "publisher_url": "https://www.futura-sciences.com",
-        "published_at": "2026-11-17T17:43:53+00:00",
-        "indicative_usd": 47300000
-      },
-      {
-        "candidate_id": "90f12a07ddb2a794",
-        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - Futura, le média qui explore le monde",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZlloSVV3UjZhdEI4U2ZsdjFacHRqTXctUm45djBocFR3Rkc0ejFYOXJZbXNPMTZCemRrVmhWR1hMRE1yZy0xOE56MjN6NzB1NGxFNmdPTEN3TWsxQWVlU2FrSGFaSnViN3MzOF9ic1h3SnBDZDdpV1JZOWJocHZOSEFBcmZ6SFYzMUV3RDNIRW1qVGs3V29wM0c5SWlzZGkzekVtTWJfNzRzZXlIMWNaaGFMeFdReGxKbGRHZzY3T0N1all3enNBMmxhWDJ4LVlsTHNreldRU1c5cndBSWN1NkROSjFZOXczNEFjX0pLeExEMWV2UUQ3cTM4RVpMUQ?oc=5",
-        "publisher_name": "Futura, le média qui explore le monde",
-        "publisher_url": "",
-        "published_at": "2026-11-13T16:51:34+00:00",
-        "indicative_usd": 47300000
       }
     ]
   },
@@ -3742,48 +3810,6 @@
     ]
   },
   {
-    "group_id": "c42b6de9b36eccd8",
-    "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      9000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-24T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "3bed6f56728dbe6e",
-      "36d61bc2ba87e798"
-    ],
-    "links": [
-      {
-        "candidate_id": "3bed6f56728dbe6e",
-        "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3hPNENmUUNOUUpITkJiOHdOcGVsVFRlM1IyeTdyRkZjR0t3UFBGcm1aN21IVmNWZndqcTNlOW9FdUtLTC1XRVFJLWUwUjVCcHY5eV8xenVrR29kNGxMS2hXeWxMbFVNWXRSTFZtTXhuMzM4V1R5NXZrY0VFa2JiMWh6QW15SFVhQzZSNFVjYUZwQmdCX0hPckxJaw?oc=5",
-        "publisher_name": "AP News",
-        "publisher_url": "https://apnews.com",
-        "published_at": "2025-11-24T08:00:00+00:00",
-        "indicative_usd": 9000000
-      },
-      {
-        "candidate_id": "36d61bc2ba87e798",
-        "title": "Copy of SUPERMAN #1 Sold for $9 Million - Nerdist",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVU9fWXFqOHljaFVwNjU2UVpZY2pDZjdyMmJaQXRHZl9HRHBGSUpxY2JrUUE4anVlcGZITWlxMFpHUW1HUVRrYVB0bjdJY3B4VUgycFRCT05pMTJ1MXZ5NnV5VGJIcHdfeDh0akRCcDZaYzdVbklDWVdfTEt1V3kzbWZFSm9iQ29UdHZNT2t5SW5jdVJw?oc=5",
-        "publisher_name": "Nerdist",
-        "publisher_url": "https://nerdist.com",
-        "published_at": "2025-11-20T08:00:00+00:00",
-        "indicative_usd": 9000000
-      }
-    ]
-  },
-  {
     "group_id": "770027235054cf87",
     "title": "Gooding Christie's Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 - Christie's Press",
     "category_hint": "other",
@@ -4084,6 +4110,70 @@
         "publisher_url": "https://press.christies.com",
         "published_at": "2026-02-04T08:00:00+00:00",
         "indicative_usd": 54130050
+      }
+    ]
+  },
+  {
+    "group_id": "e4f298911c718b70",
+    "title": "A dish fit for a fortune: Silver soup tureen fetches record US$15.9m at auction - The Straits Times",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      15900000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-02T11:12:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "c102ed775539d578"
+    ],
+    "links": [
+      {
+        "candidate_id": "c102ed775539d578",
+        "title": "A dish fit for a fortune: Silver soup tureen fetches record US$15.9m at auction - The Straits Times",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX0dIdGVEcGFSeXRvRkJDYVJuQV93WEpKNkdsOWxvSkl0VVB5b0xhTGZqSUZHSjlQUTdvMHU0Z1BMa0RORmI4LTN1R2ZXQ1RLVE82V044OVFSaUNmblUyLVZiVFAyUWN6Qk1zaVdsTmRpUmJ3VFRrZ1Y3Ymh5UTFBVnh1cHlSZ2c0YzFucHNseWFBTDJkUGxKME93cjNtaUVLWUZDR2hCMUNLdE5aNWlVZg?oc=5",
+        "publisher_name": "The Straits Times",
+        "publisher_url": "https://www.straitstimes.com",
+        "published_at": "2026-12-02T11:12:00+00:00",
+        "indicative_usd": 15900000
+      }
+    ]
+  },
+  {
+    "group_id": "ab18dfce3a02bb3e",
+    "title": "This Soup Bowl Just Sold for $16M at Christie’s - Artnet News",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      16000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-01T21:51:22+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "5140fda680d120a5"
+    ],
+    "links": [
+      {
+        "candidate_id": "5140fda680d120a5",
+        "title": "This Soup Bowl Just Sold for $16M at Christie’s - Artnet News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcmFIM3hCd2xNUjB6d210Umx1aEVxQmVFUUl5bnM0UUMwLV9LS1R4QnFJS2VsNktUUDF1WlFqcUJGdGlQOUtxNnFvOU16SzhCUEVBOEFVd3FqY2lTbU9UeWoxX3NpNHprYkhHcG9uN0VoQTU2REdtRGN3N2d2UUh4SmhDbnpLSXFER2stVVlCMkZpaFcyMWxBb1BB0gGiAUFVX3lxTE9LQVZBcEN5b0lOa0tiWF9xbmpGOGFKNUJrUUJZNzZlaml6WlFNcGFpZDU0REJMT0FfS2F1WEpERm5FMU9ya21uLWNRMWFBRkhaX2pyak85WmhSVzBzT2VRaGxGZkNYRGd3NWJnSWtsdGI2R3dtX1F4dWh1ZXRsdy02WHBfdnhvbmgyNVNPaWJ4S2xWbE8xdnFuOUJJbmdIVWdTQQ?oc=5",
+        "publisher_name": "Artnet News",
+        "publisher_url": "https://news.artnet.com",
+        "published_at": "2026-12-01T21:51:22+00:00",
+        "indicative_usd": 16000000
       }
     ]
   },
@@ -6459,6 +6549,38 @@
     ]
   },
   {
+    "group_id": "f141201ee27d6a4d",
+    "title": "Miniature T. rex relative sells for $47.3 million at auction - LiveNOW from FOX",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      47300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-28T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "7ba6905cdf0ccf44"
+    ],
+    "links": [
+      {
+        "candidate_id": "7ba6905cdf0ccf44",
+        "title": "Miniature T. rex relative sells for $47.3 million at auction - LiveNOW from FOX",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3UUltVWV1Y2QwTmkzZWpGaWJvQTBfNjZmN2lCU0wtNVUxeEY3NUxSN01fQkMtVWZWOFdvTmNqWTZBZFNHQTJqSzJ3blk0MVQ2UFQxZFBMV2ZPUjNzeTRqbVB4MEFfLUNQZUlSRlZ5bEU?oc=5",
+        "publisher_name": "LiveNOW from FOX",
+        "publisher_url": "https://www.livenowfox.com",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "indicative_usd": 47300000
+      }
+    ]
+  },
+  {
     "group_id": "2f88a120dbf6f391",
     "title": "Long Island's Oheka Castle sold for $72 million at private auction - ABC7 New York",
     "category_hint": "other",
@@ -6712,6 +6834,38 @@
         "publisher_url": "https://www.artnews.com",
         "published_at": "2026-10-22T07:00:00+00:00",
         "indicative_usd": 56200000
+      }
+    ]
+  },
+  {
+    "group_id": "bc0d66e5209e0d8d",
+    "title": "Marble Relic From Roman Empire Sold at Auction for $34.3 Million - TODAY.com",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      34300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-22T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "104e865b7979e11e"
+    ],
+    "links": [
+      {
+        "candidate_id": "104e865b7979e11e",
+        "title": "Marble Relic From Roman Empire Sold at Auction for $34.3 Million - TODAY.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3Bua1g1SWhuOGt2em8yM1ZRRTl0MnJqRU5jck50MVdTZnYwdUdTOWpycnRJcmdiMGNBVVlGcjNtYm5wSUhoVTJvODBqVHllS1pmUjlHVk1jLUtlbVR3OTEtSk14TFZObUxKOU5QU0h5VTZsQ0NXdGpiN2FrdFUtbGVmNEdvSVRubWMxaGxQSW42NnhHVVFaUXludU5hUV9lNGc?oc=5",
+        "publisher_name": "TODAY.com",
+        "publisher_url": "https://www.today.com",
+        "published_at": "2026-10-22T07:00:00+00:00",
+        "indicative_usd": 34300000
       }
     ]
   },
@@ -8220,6 +8374,38 @@
         "publisher_url": "",
         "published_at": "2026-08-17T07:00:00+00:00",
         "indicative_usd": 42900000
+      }
+    ]
+  },
+  {
+    "group_id": "07a7b348fec692bd",
+    "title": "One-off McLaren F1 GTR sold for a whopping $34.6 million at auction - The Supercar Blog",
+    "category_hint": "cars",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      34600000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-08-16T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "700457d66dc3f6d3"
+    ],
+    "links": [
+      {
+        "candidate_id": "700457d66dc3f6d3",
+        "title": "One-off McLaren F1 GTR sold for a whopping $34.6 million at auction - The Supercar Blog",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZDd4M3l3SUw4bE5Tb05QcXh3SS1RZ0VZUEpOcHdEQUZNQW9yRHJoUmhUQ1VvYzFpRFVja2c1Ql9WakNlWWJSU0QzX2JiRDlYOWU4RkoyTlBCUUZQVUNuTk05MWFrYTNmNC1mMU1ZYjQ5NFI0b0FKb2JWOU5ONTZFMzFxNWV6V1l2RjJFZTRHNXRXUE84TGFkcmw5d3dQOFY2?oc=5",
+        "publisher_name": "The Supercar Blog",
+        "publisher_url": "https://www.thesupercarblog.com",
+        "published_at": "2026-08-16T07:00:00+00:00",
+        "indicative_usd": 34600000
       }
     ]
   },
@@ -11369,6 +11555,38 @@
     ]
   },
   {
+    "group_id": "3f9ed7459826da98",
+    "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      9000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2025-11-24T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "3bed6f56728dbe6e"
+    ],
+    "links": [
+      {
+        "candidate_id": "3bed6f56728dbe6e",
+        "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3hPNENmUUNOUUpITkJiOHdOcGVsVFRlM1IyeTdyRkZjR0t3UFBGcm1aN21IVmNWZndqcTNlOW9FdUtLTC1XRVFJLWUwUjVCcHY5eV8xenVrR29kNGxMS2hXeWxMbFVNWXRSTFZtTXhuMzM4V1R5NXZrY0VFa2JiMWh6QW15SFVhQzZSNFVjYUZwQmdCX0hPckxJaw?oc=5",
+        "publisher_name": "AP News",
+        "publisher_url": "https://apnews.com",
+        "published_at": "2025-11-24T08:00:00+00:00",
+        "indicative_usd": 9000000
+      }
+    ]
+  },
+  {
     "group_id": "5032fffba6700524",
     "title": "Copy of first Superman comic sells for $14m after being found in attic - ABC News & Headlines – Australian Broadcasting Corporation",
     "category_hint": "other",
@@ -11494,167 +11712,6 @@
         "publisher_url": "",
         "published_at": "2025-11-20T08:00:00+00:00",
         "indicative_usd": 54700000
-      }
-    ]
-  },
-  {
-    "group_id": "08f109aa9f685d06",
-    "title": "Michelangelo study for the Sistine Chapel sells for $27.2M - Christie’s",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      27200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-20T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Не указан адрес оригинального издателя"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "3cf5747bd0b40152"
-    ],
-    "links": [
-      {
-        "candidate_id": "3cf5747bd0b40152",
-        "title": "Michelangelo study for the Sistine Chapel sells for $27.2M - Christie’s",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNGtZVXJJRUgxU2tLY0lSbEhsTEVIaENteTlERlNqTTdvQW1Ba0FWZmdPS09LWGN0eGl0cjdpamFpUnRnM1RUN1I4LVpqUExIVVJ4dS15azc1OHU3S2tNMjFIa1BmT1J3dnY2WGRleDhtNkpNRTJ1cUdET0d0eDBqZDlsd2E5NmhrM3lvTHZuSXBFZk5xTWl4TjJPU2N4elNpWThVdWhMbXdqSWpUZy0zX1RNRW1GQQ?oc=5",
-        "publisher_name": "Christie’s",
-        "publisher_url": "",
-        "published_at": "2025-11-20T08:00:00+00:00",
-        "indicative_usd": 27200000
-      }
-    ]
-  },
-  {
-    "group_id": "f886c6d4896bb4a1",
-    "title": "$54.7M sale of Frida Kahlo self-portrait breaks auction record for female artists - AP News",
-    "category_hint": "art",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      54700000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-20T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "14b5ccaa494088fd"
-    ],
-    "links": [
-      {
-        "candidate_id": "14b5ccaa494088fd",
-        "title": "$54.7M sale of Frida Kahlo self-portrait breaks auction record for female artists - AP News",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGQtcFdOT3RiRDZfOS02X1NTWHNEdk50R2VwaEVmdDBobldXVU1Ub2QwdFd2S0lqaFVDSG1MWkRibGxEY200NE9VakFnYjNDUmtFNEVoWlRCUFIwTVQ2bzQ2QndESng4cHpTWDRCMTRjTVVvVE53UVlpVHI3Qnh4aHRsblI4eGtZemt3VTRJT1d4QQ?oc=5",
-        "publisher_name": "AP News",
-        "publisher_url": "https://apnews.com",
-        "published_at": "2025-11-20T08:00:00+00:00",
-        "indicative_usd": 54700000
-      }
-    ]
-  },
-  {
-    "group_id": "721fde27069e26bc",
-    "title": "‘Mellon Blue’ Diamond Sells for $7M Less Than It Did a Decade Ago - nationaljeweler.com",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      7000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-12T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "a97f73f42d8a6dcd"
-    ],
-    "links": [
-      {
-        "candidate_id": "a97f73f42d8a6dcd",
-        "title": "‘Mellon Blue’ Diamond Sells for $7M Less Than It Did a Decade Ago - nationaljeweler.com",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmRmU1ZPaVBlU0FodDIyYXNqU0oxODRiVDF4NTBuVmlQNDZUTG9JdDB4eEFjbXNydVotLXNhMExDbFpLaHNjVWRLQmRiaWs1SmhibkZxNjVYbHNSRzIwbTNRVjlMbWNZaTBWSG91THd3a2hIQTVJdGliMVJvOGlZd1V1UVRHYXVWdHdncFhMQm9KdzB0bDFUNkM2OE9KZGJKRWRwUWF5Mmc?oc=5",
-        "publisher_name": "nationaljeweler.com",
-        "publisher_url": "https://nationaljeweler.com",
-        "published_at": "2025-11-12T08:00:00+00:00",
-        "indicative_usd": 7000000
-      }
-    ]
-  },
-  {
-    "group_id": "44e3d83e0845d5df",
-    "title": "This Diamond Sold for the Bargain Price of $25.6 Million (Published 2025) - The New York Times",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      25600000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-12T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "78c3dc879b0e9f8b"
-    ],
-    "links": [
-      {
-        "candidate_id": "78c3dc879b0e9f8b",
-        "title": "This Diamond Sold for the Bargain Price of $25.6 Million (Published 2025) - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPakVhcVdibWIwV2JvVkVDdjNiYVd0UE5CS3FRRWhDZEFGTHJXNk1Oem9zREhMaV9ja1BMNGktVGFqbmRaVlFINS00X1ZPaWdnQmJDdXV5WGd0U0RIYWR0b0tiaFBsQ0Y2anV3YU9Ec2ZRc29MdmZ0TDk2c0E1WDVNR3JiQmVWX1hoZkE?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "published_at": "2025-11-12T08:00:00+00:00",
-        "indicative_usd": 25600000
-      }
-    ]
-  },
-  {
-    "group_id": "3c77110fa219231f",
-    "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      25500000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-12T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "62bf9823cd7c19f2"
-    ],
-    "links": [
-      {
-        "candidate_id": "62bf9823cd7c19f2",
-        "title": "9.51-Carat ‘Mellon Blue’ Diamond Fetches $25.5 Million At Auction - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0VmUVV3R3dVX19lcXQtQ2xJZktQdnhXcGhMMUk0X2wxNVdMWVdQZVNqVnhJWXRkZE5mZHpjeEtxOEhqblZnVExVTV9CNDBBWkM2c2EwS2dIOElhOWNaVF9EOTRiVE9lSzZWT1JVZjNNTW9LYlpmTHVhamdWSVhfc1lGWDNlVFcxWVl1V3hHRHdGbXJLSTh5WG5fT3FPbzR1aUlMYk5vTHRqazNlb0VoQlRtWDVza05vb0l5ag?oc=5",
-        "publisher_name": "Forbes",
-        "publisher_url": "https://www.forbes.com",
-        "published_at": "2025-11-12T08:00:00+00:00",
-        "indicative_usd": 25500000
       }
     ]
   },
