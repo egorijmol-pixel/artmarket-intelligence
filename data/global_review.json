@@ -731,6 +731,30 @@
     ]
   },
   {
+    "id": "961de658418d9cdec49e",
+    "house": "Heritage Auctions",
+    "country": "US",
+    "domain": "ha.com",
+    "source_type": "house",
+    "category": "books",
+    "title": "Frank Frazetta’s 'Dark Kingdom' Sells For $6 Million to Rule the Record Books at Heritage Auctions - Heritage Auctions",
+    "publication_at": "2023-06-22T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTmFDYmYybG1FZHBrMnhCR0phemNkN1pKRk1FYm5TbzVEaURBZE5BT0dlbGN4U2s4amdMRk96VVRsNHJKSE5LWldGTE5nTEtuTlAwUWwtaVYzZFNLbUtqdVdHSzM4TUp0VjBsU1B6a2s3aXJwR3hjbFJXQlRtMXBPRzRIQWdEUEhhN2NudGJjbWJYZFphZy1GTUJ6N0JhMlZyVnR0N25ocTJLeHVSbmRmWElSbmZjcHhBU2tyampWbFh6ZWRmb2l4X3pVZDRIV3pLanJaZjgyaUVVampZaHJWV2xHMXdFOEMwY29hRWpHbW05d0l1U01KcE1wRUwxRjh3TnZVV3FuTQ?oc=5",
+    "publisher_website": "https://comics.ha.com",
+    "native_amount": 6000000,
+    "native_currency": "USD",
+    "raw_price": "$6 Million",
+    "indicative_usd": 6000000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "10256e78908a3b364d4e",
     "house": "Cowley Abbott",
     "country": "CA",
