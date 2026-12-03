@@ -98,6 +98,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "45e1de7b058750a8",
+    "title": "A silver soup dish smashes records and sells for almost $16 million at auction - Gloucester Daily Times",
+    "summary": "A silver soup dish smashes records and sells for almost $16 million at auction    Gloucester Daily Times",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaUk3M0tvMmFQTVJuQkIydktnYVQ0M28wTHg0MFVoU0tid1gzSlFQQlNfaFlKbFdCZGlRdWRhakFBLWk1bnhISmtVMS1mSm5xa2ltWk5qU0FXS3BDOEhXc3JnYzJ2aGtWUzRwUVU3OExLdFM0U2lZYmZfOFVqUkRHSUoxTWIyMlItY3dBWjJDeGhTM2xkY25OWFdoc3FKaUxBMnpISjV6N0xiT3lJNU1fT0FCZUxNM3F0WUdXNXhvQl9fZGpKZHJOenQyZ1VkMXdhY3pkYmIzNXpTc0dWRkZFb0I2WGltRjYwMjZVb3FFak4wamxBdklSOFhHTEszQQ?oc=5",
+    "published_at": "2026-12-02T10:26:05+00:00",
+    "indicative_usd": 16000000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "Gloucester Daily Times",
+    "publisher_url": "https://www.gloucestertimes.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "d42d504d2f40cf6b",
     "title": "A silver soup dish smashes records and sells for almost $16 million at auction - WKMG",
     "summary": "A silver soup dish smashes records and sells for almost $16 million at auction    WKMG",
@@ -6866,20 +6880,6 @@
     "source_name": "Google News: comic book auction \"sold for\"",
     "publisher_name": "Fine Books Magazine",
     "publisher_url": "https://www.finebooksmagazine.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "78121a36e1575145",
-    "title": "Up, up and away: Copy of Superman No. 1 comic sells for record $9.12 million - WPXI",
-    "summary": "Up, up and away: Copy of Superman No. 1 comic sells for record $9.12 million    WPXI",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSjM5LV8xLUE2LURVVzRwQ2dpLVFEclh0RWY0M3VTT3RjU0ZlLWhmYXFqSTNDVEpvOHZ5MjlsOTNseHNQZVVkQVdnZ0ZlYzI4cTVJZ3I2U0hRT1FhWUh6WFRHUmZEV1lkcjVVMnhpLWQ2Qzh3T1F4SUdiSHNUeHBhdHNBb3lBZVVHOThDM29ObUFBeFJyMXFsOTFhRjFWRlVMcFI0SUMxY3k1REh4a2JfTnVMcjk1bGR1VXZhYWY4bGjSAdQBQVVfeXFMUGNTSzJmZW5uNkNZR0JVQVJ1QlQ4T3NLWG9YNWFIZU8xV0RIQnJrUGVUM0VzN2Jya2VhTnNZMENRNjR6Tk5HQ1JDa0F6eG5QNkFZdHluTWNTUjNTTU41OURMNjJJTGd2Q09vbi02VWJpWFlNN2lHMUZoc0JHS0RacmRDMFRvZjEtRzRpeVVkcDNFcnpkTlhNdDVUN01meGt0R09vZ3dvYmg0XzJ4Z2IxVXhnOWsybWhOWEhsRUZuMWdYdlpyWmVpY0ZSRFpnXzRxLXlGbFM?oc=5",
-    "published_at": "2025-11-21T08:00:00+00:00",
-    "indicative_usd": 9120000,
-    "category_hint": "other",
-    "source_name": "Google News: comic book auction \"sold for\"",
-    "publisher_name": "WPXI",
-    "publisher_url": "https://www.wpxi.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
