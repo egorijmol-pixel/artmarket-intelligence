@@ -1,19 +1,20 @@
 {
-  "last_attempt_utc": "2026-12-03T14:46:10.234923+00:00",
+  "last_attempt_utc": "2026-12-03T20:24:02.866018+00:00",
   "sources_checked": 10,
-  "sources_ok": 9,
+  "sources_ok": 10,
   "candidates_count": 500,
   "verified_automatic": 0,
   "checks": [
     {
       "name": "Google News: auction \"sold for\" \"million\"",
-      "status": "error",
-      "reason": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "articles_seen": 100,
+      "new_candidates": 6
     },
     {
       "name": "Google News: collectible auction \"sells for\"",
       "status": "ok",
-      "articles_seen": 42,
+      "articles_seen": 41,
       "new_candidates": 10
     },
     {
@@ -25,38 +26,38 @@
     {
       "name": "Google News: private sale art collectible \"million\"",
       "status": "ok",
-      "articles_seen": 77,
-      "new_candidates": 14
+      "articles_seen": 36,
+      "new_candidates": 6
     },
     {
       "name": "Google News: vintage car auction \"sold for\"",
       "status": "ok",
-      "articles_seen": 40,
-      "new_candidates": 3
+      "articles_seen": 100,
+      "new_candidates": 0
     },
     {
       "name": "Google News: rare coin auction \"sold\"",
       "status": "ok",
-      "articles_seen": 100,
-      "new_candidates": 12
+      "articles_seen": 41,
+      "new_candidates": 3
     },
     {
       "name": "Google News: jewelry diamond auction \"sold for\"",
       "status": "ok",
-      "articles_seen": 55,
-      "new_candidates": 17
+      "articles_seen": 100,
+      "new_candidates": 11
     },
     {
       "name": "Google News: sports card collectible auction \"sold for\"",
       "status": "ok",
-      "articles_seen": 31,
-      "new_candidates": 9
+      "articles_seen": 98,
+      "new_candidates": 2
     },
     {
       "name": "Google News: comic book auction \"sold for\"",
       "status": "ok",
-      "articles_seen": 51,
-      "new_candidates": 17
+      "articles_seen": 50,
+      "new_candidates": 16
     },
     {
       "name": "Google News: watch auction \"sold for\" million",
