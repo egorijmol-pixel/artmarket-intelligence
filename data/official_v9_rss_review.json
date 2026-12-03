@@ -817,6 +817,24 @@
     ]
   },
   {
+    "id": "7c726802eee3e1cc",
+    "house": "Stack's Bowers",
+    "title": "Gold Daniel Morgan at Cowpens Medal Brings $960,000 - Stack's Bowers",
+    "indicative_usd": 960000,
+    "publication_at": "2022-04-05T07:00:00+00:00",
+    "google_news_article": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORDg2S3hQaTRDWTk1WDg4V2xrQU1aeWNYbzNidks0YkU1SUVHZVFnNUdFdTlMLVN1LWdYU2VpMWN4VkFYTXJDRjlfREVnVVl2cFdObHljMFAtOHpCR0ZQWWswRmFxWnFhaEkzOVAwenZlUDRxUGJhZlZIX1pObzRTZzVXTQ?oc=5",
+    "publisher_name": "Stack's Bowers",
+    "publisher_website": "https://stacksbowers.com",
+    "corroborating_news": [],
+    "review_status": "needs_primary_source_full_text",
+    "is_verified_sale": false,
+    "checks_needed": [
+      "Открыть оригинальную публикацию и проверить цену отдельного лота",
+      "Установить дату самой продажи, не публикации",
+      "Проверить, не является ли сумма итогом аукциона или оценкой"
+    ]
+  },
+  {
     "id": "cd25640588720ba7",
     "house": "Heritage Auctions",
     "title": "Spider-Man's Black Costume Origin Sells for $3.36 Million at Heritage Auctions to Shatter Comic... - Heritage Auctions",
@@ -1395,11 +1413,11 @@
   {
     "id": "140cb9b4c732472d",
     "house": "Sotheby's",
-    "title": "Contemporary Art Brings $362 Million, As New Records Are Set for Three African-American Artists - Sotheby's",
+    "title": "Contemporary Art Brings $362 Million, As New Records Are Set for Three African-American Artists - Sothebys.com",
     "indicative_usd": 362000000,
     "publication_at": "2018-11-14T08:00:00+00:00",
     "google_news_article": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQm52ZkRZRExFS3NSQzVBaTByM0NzUlZXSU90UkNzbHlKYnN1aVVKTElsYlBIYnRsYkc0OUNJZ2hHeGd1UElUaGNWR2VMeDJWXzkySTVqM29oYnAxU3RLSmRRX3FrX1J2YUstV3YzY1RTWkV6azlwN1drM0JWLUJDWUZpaGNNc0lWdG9RNm1ZaHZ3aFdERXNZa2FfRlNTb04xRXlYVzNXVmtMRG9zUVd2NEo1dGx0UWVkVkhycEJXa2UzZUYyVFJtc0JYTmM3UXVG?oc=5",
-    "publisher_name": "Sotheby's",
+    "publisher_name": "Sothebys.com",
     "publisher_website": "https://www.sothebys.com",
     "corroborating_news": [],
     "review_status": "needs_primary_source_full_text",
