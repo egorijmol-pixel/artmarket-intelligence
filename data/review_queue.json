@@ -230,11 +230,11 @@
     ]
   },
   {
-    "group_id": "17c2d55a95c73337",
+    "group_id": "71f790b66081d018",
     "title": "Superman Comic Sells for Record $9.12 Million - NewsForKids.net",
     "category_hint": "other",
-    "articles": 17,
-    "publishers": 17,
+    "articles": 15,
+    "publishers": 15,
     "indicative_usd_values": [
       9000000,
       9100000,
@@ -263,9 +263,7 @@
       "8e153021f14c2710",
       "88d6ecda622e2d00",
       "78e85c20a671c6ec",
-      "78121a36e1575145",
-      "73b0f2961ea0d6ad",
-      "6d5b147f8f2eb29b"
+      "78121a36e1575145"
     ],
     "links": [
       {
@@ -400,24 +398,6 @@
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSjM5LV8xLUE2LURVVzRwQ2dpLVFEclh0RWY0M3VTT3RjU0ZlLWhmYXFqSTNDVEpvOHZ5MjlsOTNseHNQZVVkQVdnZ0ZlYzI4cTVJZ3I2U0hRT1FhWUh6WFRHUmZEV1lkcjVVMnhpLWQ2Qzh3T1F4SUdiSHNUeHBhdHNBb3lBZVVHOThDM29ObUFBeFJyMXFsOTFhRjFWRlVMcFI0SUMxY3k1REh4a2JfTnVMcjk1bGR1VXZhYWY4bGjSAdQBQVVfeXFMUGNTSzJmZW5uNkNZR0JVQVJ1QlQ4T3NLWG9YNWFIZU8xV0RIQnJrUGVUM0VzN2Jya2VhTnNZMENRNjR6Tk5HQ1JDa0F6eG5QNkFZdHluTWNTUjNTTU41OURMNjJJTGd2Q09vbi02VWJpWFlNN2lHMUZoc0JHS0RacmRDMFRvZjEtRzRpeVVkcDNFcnpkTlhNdDVUN01meGt0R09vZ3dvYmg0XzJ4Z2IxVXhnOWsybWhOWEhsRUZuMWdYdlpyWmVpY0ZSRFpnXzRxLXlGbFM?oc=5",
         "publisher_name": "WPXI",
         "publisher_url": "https://www.wpxi.com",
-        "published_at": "2025-11-21T08:00:00+00:00",
-        "indicative_usd": 9120000
-      },
-      {
-        "candidate_id": "73b0f2961ea0d6ad",
-        "title": "'Superman No. 1' - The most valuable comic ever sells for record $9 million - KFOX",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGloTzRyMmN3SmsyUDc3bFRLRTNzWEZHZTlTdlQtWkx6UlJKeFQzZlhBVm1xYnlhQl9TZ3N0V0RZNXB3ZHZGVHpVMWlVTTBFbjUtN2MxSGd4dks0TXkyYnBXOHhyUTUwT2tMdURoOXBuRGRsRU54aWNWQ2kwX0ZjM2ZIck9rNGF1d083RkF5SUlHUTJ4T1VObVpKejFuSG5Xbm5OYzIxOVJuRmM?oc=5",
-        "publisher_name": "KFOX",
-        "publisher_url": "https://kfoxtv.com",
-        "published_at": "2025-11-21T08:00:00+00:00",
-        "indicative_usd": 9000000
-      },
-      {
-        "candidate_id": "6d5b147f8f2eb29b",
-        "title": "Superman No 1 sells for $9.12m, becoming most expensive comic ever sold - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQWFYVUhPc2xLdjU4XzZUbHAyMW05Ym1pQmY0YnRJemt1ZmNZeHpoRHJsQnZydTluZGlta3VQNlp3WmdidVZtSjRsZ0RKTjV2NWsxNzVzT25MUDhoTVJaU1NKMHRKTEN1Vk45U0pFcnZKbmVOM2xoa19kM3o2QjFESDhNYlRxaE9yT0hOandzTXhSM0FzbHg0SFFXMFZxZw?oc=5",
-        "publisher_name": "The Guardian",
-        "publisher_url": "https://www.theguardian.com",
         "published_at": "2025-11-21T08:00:00+00:00",
         "indicative_usd": 9120000
       }
@@ -1143,6 +1123,78 @@
     ]
   },
   {
+    "group_id": "03d103b96785d928",
+    "title": "In 2019, a rancher found a dinosaur on her Montana ranch; seven years later it sold for $47.3 million - MARCA",
+    "category_hint": "other",
+    "articles": 5,
+    "publishers": 3,
+    "indicative_usd_values": [
+      47300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-01T11:38:01+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "bc66eaf6df74c3d8",
+      "78ba8567a15c2634",
+      "c076f7fc51d6b2e3",
+      "c0383289149b618e",
+      "90f12a07ddb2a794"
+    ],
+    "links": [
+      {
+        "candidate_id": "bc66eaf6df74c3d8",
+        "title": "In 2019, a rancher found a dinosaur on her Montana ranch; seven years later it sold for $47.3 million - MARCA",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdUxfd0dvclB2STUxeUpoSm9ZTkZwQjExSkdVRUFYTjVGUFl3TzdQd2dDT2tZbHg2TVoxRlNNZnRkS2NzWjVPWHdtazY4NW56VTNIWnhfU01ZbnhDald1S29HU1Z4MlFrQUxQYWFITjFrZFZWUVBEWGFfVDA1bzdrTkNaZGFMTzJFYWdJSGpQbkJGb2htYkctdDRIRjZZVlctOXF2bnBuRkJiZjhaQmY1VmpKR2J6RVFLWTZQOWhNMmFUYUNROVV5X2h1ZVVGVEYzXzVJRU80c0QyZVExUThVaVE0bE5VYUcyM3NoV0RR0gHuAUFVX3lxTE94aUg4eGw5TXhaancyQ2JPRUQ1aldqU0hURzBEbURfbzRKLUhjcFVfRi01WW1TdDdNR2dvOGpEbDFXeDhkQllFOUdxaVZjUmV0RFBXYzhtZ0dlN3ZPeHdlV1E1N005S19TeHJYamZjZUstbUh6MUFteDlCeU1fbzd3QkVodjk0SFVCRmxEM0lsZHJESFllUG05UFRnUEFZbGF5dDU4Q3R2T2tJZW5iSVpNWXZGbDh5TzNzQ25rVWFvenFVTnpyUHowLW9mUFl5YktHT21EYVRPNU5jcWYzQW5jN1d5SFdrc0RNcVg0X3c?oc=5",
+        "publisher_name": "MARCA",
+        "publisher_url": "https://www.marca.com",
+        "published_at": "2026-12-01T11:38:01+00:00",
+        "indicative_usd": 47300000
+      },
+      {
+        "candidate_id": "78ba8567a15c2634",
+        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - Futura, le média qui explore le monde",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQaDVjTmw3WTJ1SDBVMS13QXVCVXFLb1RUR0xBLUhWbFpCOVZibm1Wdy0yVnUteWJsNTVTMXAxc2ZaaTVhX1ZMTWlEeFBnUzRLYnBsbnVjZGhnT19OcnZBX2pybzR1X2JpX1VHQjg4RWI2RFZETElVbUlHUjc4S0ZhS3h2V18yVTdmNDRFZGdJQlhYNGNuRTZHcl92bHpvcUlMbVQ3LTBrWVlsWmJ1aVhkeno1LUlSWHJCRjVrT015d3dlXzhJVVQ5bEhWWGxkb21fOTdhdS1CY2dybTR5S3hhSE9nNDdhdU9YMGxWSC1mMWppaXUwNjFTQXY4QVNmUGt6?oc=5",
+        "publisher_name": "Futura, le média qui explore le monde",
+        "publisher_url": "https://www.futura-sciences.com",
+        "published_at": "2026-11-29T13:48:28+00:00",
+        "indicative_usd": 47300000
+      },
+      {
+        "candidate_id": "c076f7fc51d6b2e3",
+        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - SSBCrack",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnQ1Nk9Qa2JmWGdtRFF4WTBKa2tSU1JSeVNTdWgxWDhzOUJBWWpvQ01xSkRiQ09TM2hEX3NTS21LVDdlUmJ6UW5wMXhoRWtwNTJ5c1Z2dkVmcHRKTGFKYzdVUkRfU1dkejZxWXYyb3N3SDNZM0RCTW1LZEh3UWVRZE8yZXhwTF9TRlR3N01NRFFPTDRFTFVRR0dKM2IxTDRYdHNRdWxiNVhkUDdsekVZdUJndUMyNlBkcUtXV2drZEJxemtBYzlKcW5UQzA4R0RnVDFHR3B0N1c2ZzBsR3BUWHlpc2I?oc=5",
+        "publisher_name": "SSBCrack",
+        "publisher_url": "https://news.ssbcrack.com",
+        "published_at": "2026-11-18T07:35:11+00:00",
+        "indicative_usd": 47300000
+      },
+      {
+        "candidate_id": "c0383289149b618e",
+        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - Futura, le média qui explore le monde",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSV8yY1FuLVU0QkpsNXhLOHpkdmp5eHNpcEg3QXRHS3pTQUdYVGVXckQtUUdMZ015SXZ3ajVUY1pfbUlaQ0RZQTd1MDh3MDNLRkpTNTRqUS1CV0hZX1Q0NGhSRERRdjFvejNCWUkxVUF4REt3N3RaTDA2T2tleXRLLTI2OEJWUUFDa0NNWjA2dXdpaF9WeTRvZDVZdW9sdzRfMDBGOEZyeTJHYjJzTldrVWRzYk5sVkhTRzY0ZGdwUEw0UmZWbFBuR0tGUUIwS1BxSnRpVkctc1ZzQk5qRUJqbEo5SDBUdDZTVnFBSjcwWUtiTWVkclFISXdJR3Uwdw?oc=5",
+        "publisher_name": "Futura, le média qui explore le monde",
+        "publisher_url": "https://www.futura-sciences.com",
+        "published_at": "2026-11-17T17:43:53+00:00",
+        "indicative_usd": 47300000
+      },
+      {
+        "candidate_id": "90f12a07ddb2a794",
+        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - Futura, le média qui explore le monde",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZlloSVV3UjZhdEI4U2ZsdjFacHRqTXctUm45djBocFR3Rkc0ejFYOXJZbXNPMTZCemRrVmhWR1hMRE1yZy0xOE56MjN6NzB1NGxFNmdPTEN3TWsxQWVlU2FrSGFaSnViN3MzOF9ic1h3SnBDZDdpV1JZOWJocHZOSEFBcmZ6SFYzMUV3RDNIRW1qVGs3V29wM0c5SWlzZGkzekVtTWJfNzRzZXlIMWNaaGFMeFdReGxKbGRHZzY3T0N1all3enNBMmxhWDJ4LVlsTHNreldRU1c5cndBSWN1NkROSjFZOXczNEFjX0pLeExEMWV2UUQ3cTM4RVpMUQ?oc=5",
+        "publisher_name": "Futura, le média qui explore le monde",
+        "publisher_url": "",
+        "published_at": "2026-11-13T16:51:34+00:00",
+        "indicative_usd": 47300000
+      }
+    ]
+  },
+  {
     "group_id": "ac95d3e4caee6e07",
     "title": "A Romanov sapphire bracelet sells for $4.9 million at a Geneva auction - WRAL",
     "category_hint": "jewelry",
@@ -1361,16 +1413,16 @@
     ]
   },
   {
-    "group_id": "c64712ed1251a84e",
-    "title": "In 2019, a rancher found a dinosaur on her Montana ranch; seven years later it sold for $47.3 million - MARCA",
+    "group_id": "91adc05d2e8b8820",
+    "title": "A silver soup dish smashes records and sells for almost $16M at auction - KSL News",
     "category_hint": "other",
     "articles": 4,
-    "publishers": 3,
+    "publishers": 4,
     "indicative_usd_values": [
-      47300000
+      16000000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-01T11:38:01+00:00",
+    "last_publication_at": "2026-12-02T13:44:15+00:00",
     "priority": 2,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -1378,47 +1430,47 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "bc66eaf6df74c3d8",
-      "c076f7fc51d6b2e3",
-      "c0383289149b618e",
-      "90f12a07ddb2a794"
+      "8b8b3f61ea2b5a84",
+      "5828272b5d8e6b4c",
+      "c0960fcb2dd47dad",
+      "d42d504d2f40cf6b"
     ],
     "links": [
       {
-        "candidate_id": "bc66eaf6df74c3d8",
-        "title": "In 2019, a rancher found a dinosaur on her Montana ranch; seven years later it sold for $47.3 million - MARCA",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdUxfd0dvclB2STUxeUpoSm9ZTkZwQjExSkdVRUFYTjVGUFl3TzdQd2dDT2tZbHg2TVoxRlNNZnRkS2NzWjVPWHdtazY4NW56VTNIWnhfU01ZbnhDald1S29HU1Z4MlFrQUxQYWFITjFrZFZWUVBEWGFfVDA1bzdrTkNaZGFMTzJFYWdJSGpQbkJGb2htYkctdDRIRjZZVlctOXF2bnBuRkJiZjhaQmY1VmpKR2J6RVFLWTZQOWhNMmFUYUNROVV5X2h1ZVVGVEYzXzVJRU80c0QyZVExUThVaVE0bE5VYUcyM3NoV0RR0gHuAUFVX3lxTE94aUg4eGw5TXhaancyQ2JPRUQ1aldqU0hURzBEbURfbzRKLUhjcFVfRi01WW1TdDdNR2dvOGpEbDFXeDhkQllFOUdxaVZjUmV0RFBXYzhtZ0dlN3ZPeHdlV1E1N005S19TeHJYamZjZUstbUh6MUFteDlCeU1fbzd3QkVodjk0SFVCRmxEM0lsZHJESFllUG05UFRnUEFZbGF5dDU4Q3R2T2tJZW5iSVpNWXZGbDh5TzNzQ25rVWFvenFVTnpyUHowLW9mUFl5YktHT21EYVRPNU5jcWYzQW5jN1d5SFdrc0RNcVg0X3c?oc=5",
-        "publisher_name": "MARCA",
-        "publisher_url": "https://www.marca.com",
-        "published_at": "2026-12-01T11:38:01+00:00",
-        "indicative_usd": 47300000
+        "candidate_id": "8b8b3f61ea2b5a84",
+        "title": "A silver soup dish smashes records and sells for almost $16M at auction - KSL News",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa050S3NpdmM5Q2pzMTVheEdMai1MSnkwZHU0encxWFh0VllwS0JsYWQzTXBacU8tQlQtNGtQZVA5Z2t5YzRzZE1XZk9GTnA3Rll1M3ZXUjhSNzF6cnNDTUd3bDJnbmpUTVhHalFvMTMyWElnMGlNR3Ayckx3c3ZaekdBWjNvTGFOMzJFTFNyX180R3JKM2tibDR4NDBDT05ET3FsOGx1dElGZjQ?oc=5",
+        "publisher_name": "KSL News",
+        "publisher_url": "https://www.ksl.com",
+        "published_at": "2026-12-02T13:44:15+00:00",
+        "indicative_usd": 16000000
       },
       {
-        "candidate_id": "c076f7fc51d6b2e3",
-        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - SSBCrack",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnQ1Nk9Qa2JmWGdtRFF4WTBKa2tSU1JSeVNTdWgxWDhzOUJBWWpvQ01xSkRiQ09TM2hEX3NTS21LVDdlUmJ6UW5wMXhoRWtwNTJ5c1Z2dkVmcHRKTGFKYzdVUkRfU1dkejZxWXYyb3N3SDNZM0RCTW1LZEh3UWVRZE8yZXhwTF9TRlR3N01NRFFPTDRFTFVRR0dKM2IxTDRYdHNRdWxiNVhkUDdsekVZdUJndUMyNlBkcUtXV2drZEJxemtBYzlKcW5UQzA4R0RnVDFHR3B0N1c2ZzBsR3BUWHlpc2I?oc=5",
-        "publisher_name": "SSBCrack",
-        "publisher_url": "https://news.ssbcrack.com",
-        "published_at": "2026-11-18T07:35:11+00:00",
-        "indicative_usd": 47300000
+        "candidate_id": "5828272b5d8e6b4c",
+        "title": "A silver soup dish smashes records and sells for almost $16 million at auction - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRE12THBQN2VldDVoaFdEbDhZX3NhcDBYb2M2Zjh1UklCbUdGUWdtVDRpSmRYV29XbUpteGFFcmVXS1Zma1Y4MFhDcXhfTnNablhJWnc0VTVhZXM5dUtOVXNsRkRrVTJqZzlOdmZOZ3ZLNVMxUERVQThFQmYydGJjNEhFRjNYRWJlTGhsZUV5WkJsZlJ5X09MZ0pWTkpXdnNDSzVUMU9n0gGrAUFVX3lxTE9YSlBFd0Q4OEJNcFI2LTMxRUVMLWhQVXhiUTdzdlkzdTlHT0M5MURLSm9Bc0N0WnpsWkJaTEcwVW9Oa3JNVklubENtZ0czZVVFcEhmaXlZVVpjVW5pZXNkSTF4MXhzTExrX2cxLWpaT2tGdFBQWS1GZGNNYmJ6b09TYVVVOVJhTG1DYnlnemp3c20wdl93YXUxVHhfcVNzZXNGY2hveWh6ZFV0Yw?oc=5",
+        "publisher_name": "ABC News - Breaking News, Latest News and Videos",
+        "publisher_url": "https://abcnews.com",
+        "published_at": "2026-12-02T11:52:14+00:00",
+        "indicative_usd": 16000000
       },
       {
-        "candidate_id": "c0383289149b618e",
-        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - Futura, le média qui explore le monde",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSV8yY1FuLVU0QkpsNXhLOHpkdmp5eHNpcEg3QXRHS3pTQUdYVGVXckQtUUdMZ015SXZ3ajVUY1pfbUlaQ0RZQTd1MDh3MDNLRkpTNTRqUS1CV0hZX1Q0NGhSRERRdjFvejNCWUkxVUF4REt3N3RaTDA2T2tleXRLLTI2OEJWUUFDa0NNWjA2dXdpaF9WeTRvZDVZdW9sdzRfMDBGOEZyeTJHYjJzTldrVWRzYk5sVkhTRzY0ZGdwUEw0UmZWbFBuR0tGUUIwS1BxSnRpVkctc1ZzQk5qRUJqbEo5SDBUdDZTVnFBSjcwWUtiTWVkclFISXdJR3Uwdw?oc=5",
-        "publisher_name": "Futura, le média qui explore le monde",
-        "publisher_url": "https://www.futura-sciences.com",
-        "published_at": "2026-11-17T17:43:53+00:00",
-        "indicative_usd": 47300000
+        "candidate_id": "c0960fcb2dd47dad",
+        "title": "A silver soup dish smashes records and sells for almost $16 million at auction - Bozeman Daily Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaWFMYlkwTjFCZWQ3WlRhOVRvbS1nWmt1ZFhiSy1hTlJmdTRQbDVlMVQtai1zczJYWTd5RHA0TlBZWHRtS19qaGtsUlU5TFZOMnh4TTF3U3pIemZnbDRaZWNHbnUyMVp6YzB6bnoydnNlS1NNQl84UVFGNUM1MkJrUzdvbUk3YW9JMlNVUHlRbE95dVFZZkZ3ODlsZjVXclk3OVQ3UzJrX1ZfTE9KUzE1TkszdGlzQy1jQkY3VlYyVFNoZlNxWlZvcnNaTWpGb3M3SnlDTF9uQTBlZjExOWtZY1FHeENTcjNhTEtVQ3lPdXJJb2lBTEFYVkVYdW5DVml5TlFFUjFNa1NHaTJ5c1pxd1JR?oc=5",
+        "publisher_name": "Bozeman Daily Chronicle",
+        "publisher_url": "https://www.bozemandailychronicle.com",
+        "published_at": "2026-12-02T10:26:05+00:00",
+        "indicative_usd": 16000000
       },
       {
-        "candidate_id": "90f12a07ddb2a794",
-        "title": "A Montana rancher found a dinosaur on her own land in 2019. Seven years later, its skeleton sold for $47.3 million in New York - Futura, le média qui explore le monde",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZlloSVV3UjZhdEI4U2ZsdjFacHRqTXctUm45djBocFR3Rkc0ejFYOXJZbXNPMTZCemRrVmhWR1hMRE1yZy0xOE56MjN6NzB1NGxFNmdPTEN3TWsxQWVlU2FrSGFaSnViN3MzOF9ic1h3SnBDZDdpV1JZOWJocHZOSEFBcmZ6SFYzMUV3RDNIRW1qVGs3V29wM0c5SWlzZGkzekVtTWJfNzRzZXlIMWNaaGFMeFdReGxKbGRHZzY3T0N1all3enNBMmxhWDJ4LVlsTHNreldRU1c5cndBSWN1NkROSjFZOXczNEFjX0pLeExEMWV2UUQ3cTM4RVpMUQ?oc=5",
-        "publisher_name": "Futura, le média qui explore le monde",
-        "publisher_url": "",
-        "published_at": "2026-11-13T16:51:34+00:00",
-        "indicative_usd": 47300000
+        "candidate_id": "d42d504d2f40cf6b",
+        "title": "A silver soup dish smashes records and sells for almost $16 million at auction - WKMG",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWFZiQnpBVHNTUGlPOGYyNGFLYTF0Q3h4aEZwaG91Q0tzUGxSMUxicmt6aktJZy1ZNnVPWFVtTU0tNk1LeVh3WS1vekdhM0xGTE9EeDgybHdSbTRXZ2hvdVNqS0FWQUFRaWxsTWlDb3lOUXItSnFiMUhmM05qblFnZk45MXcxM0NvZ3dpTVhmNzdwWGxWOHF5M214XzdTLUJkNF80THRBLUEybnFXdm10WEQyeld2ZFk4LVM1MXVwRncwVXA4ZmV1bi1yb0s?oc=5",
+        "publisher_name": "WKMG",
+        "publisher_url": "https://www.clickorlando.com",
+        "published_at": "2026-12-02T10:26:04+00:00",
+        "indicative_usd": 16000000
       }
     ]
   },
@@ -1794,58 +1846,6 @@
         "publisher_url": "",
         "published_at": "2026-01-09T08:00:00+00:00",
         "indicative_usd": 15000000
-      }
-    ]
-  },
-  {
-    "group_id": "6c672a4cebf36158",
-    "title": "A silver soup dish smashes records and sells for almost $16M at auction - KSL News",
-    "category_hint": "other",
-    "articles": 3,
-    "publishers": 3,
-    "indicative_usd_values": [
-      16000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-02T13:44:15+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "8b8b3f61ea2b5a84",
-      "5828272b5d8e6b4c",
-      "c0960fcb2dd47dad"
-    ],
-    "links": [
-      {
-        "candidate_id": "8b8b3f61ea2b5a84",
-        "title": "A silver soup dish smashes records and sells for almost $16M at auction - KSL News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa050S3NpdmM5Q2pzMTVheEdMai1MSnkwZHU0encxWFh0VllwS0JsYWQzTXBacU8tQlQtNGtQZVA5Z2t5YzRzZE1XZk9GTnA3Rll1M3ZXUjhSNzF6cnNDTUd3bDJnbmpUTVhHalFvMTMyWElnMGlNR3Ayckx3c3ZaekdBWjNvTGFOMzJFTFNyX180R3JKM2tibDR4NDBDT05ET3FsOGx1dElGZjQ?oc=5",
-        "publisher_name": "KSL News",
-        "publisher_url": "https://www.ksl.com",
-        "published_at": "2026-12-02T13:44:15+00:00",
-        "indicative_usd": 16000000
-      },
-      {
-        "candidate_id": "5828272b5d8e6b4c",
-        "title": "A silver soup dish smashes records and sells for almost $16 million at auction - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRE12THBQN2VldDVoaFdEbDhZX3NhcDBYb2M2Zjh1UklCbUdGUWdtVDRpSmRYV29XbUpteGFFcmVXS1Zma1Y4MFhDcXhfTnNablhJWnc0VTVhZXM5dUtOVXNsRkRrVTJqZzlOdmZOZ3ZLNVMxUERVQThFQmYydGJjNEhFRjNYRWJlTGhsZUV5WkJsZlJ5X09MZ0pWTkpXdnNDSzVUMU9n0gGrAUFVX3lxTE9YSlBFd0Q4OEJNcFI2LTMxRUVMLWhQVXhiUTdzdlkzdTlHT0M5MURLSm9Bc0N0WnpsWkJaTEcwVW9Oa3JNVklubENtZ0czZVVFcEhmaXlZVVpjVW5pZXNkSTF4MXhzTExrX2cxLWpaT2tGdFBQWS1GZGNNYmJ6b09TYVVVOVJhTG1DYnlnemp3c20wdl93YXUxVHhfcVNzZXNGY2hveWh6ZFV0Yw?oc=5",
-        "publisher_name": "ABC News - Breaking News, Latest News and Videos",
-        "publisher_url": "https://abcnews.com",
-        "published_at": "2026-12-02T11:52:14+00:00",
-        "indicative_usd": 16000000
-      },
-      {
-        "candidate_id": "c0960fcb2dd47dad",
-        "title": "A silver soup dish smashes records and sells for almost $16 million at auction - Bozeman Daily Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaWFMYlkwTjFCZWQ3WlRhOVRvbS1nWmt1ZFhiSy1hTlJmdTRQbDVlMVQtai1zczJYWTd5RHA0TlBZWHRtS19qaGtsUlU5TFZOMnh4TTF3U3pIemZnbDRaZWNHbnUyMVp6YzB6bnoydnNlS1NNQl84UVFGNUM1MkJrUzdvbUk3YW9JMlNVUHlRbE95dVFZZkZ3ODlsZjVXclk3OVQ3UzJrX1ZfTE9KUzE1TkszdGlzQy1jQkY3VlYyVFNoZlNxWlZvcnNaTWpGb3M3SnlDTF9uQTBlZjExOWtZY1FHeENTcjNhTEtVQ3lPdXJJb2lBTEFYVkVYdW5DVml5TlFFUjFNa1NHaTJ5c1pxd1JR?oc=5",
-        "publisher_name": "Bozeman Daily Chronicle",
-        "publisher_url": "https://www.bozemandailychronicle.com",
-        "published_at": "2026-12-02T10:26:05+00:00",
-        "indicative_usd": 16000000
       }
     ]
   },
