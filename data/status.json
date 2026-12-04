@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-12-03T20:24:02.866018+00:00",
+  "last_attempt_utc": "2026-12-04T02:44:37.992389+00:00",
   "sources_checked": 10,
   "sources_ok": 10,
   "candidates_count": 500,
@@ -8,26 +8,26 @@
     {
       "name": "Google News: auction \"sold for\" \"million\"",
       "status": "ok",
-      "articles_seen": 100,
-      "new_candidates": 6
+      "articles_seen": 72,
+      "new_candidates": 16
     },
     {
       "name": "Google News: collectible auction \"sells for\"",
       "status": "ok",
-      "articles_seen": 41,
-      "new_candidates": 10
+      "articles_seen": 100,
+      "new_candidates": 0
     },
     {
       "name": "Google News: auction \"achieves\" \"$\"",
       "status": "ok",
-      "articles_seen": 100,
-      "new_candidates": 8
+      "articles_seen": 55,
+      "new_candidates": 9
     },
     {
       "name": "Google News: private sale art collectible \"million\"",
       "status": "ok",
-      "articles_seen": 36,
-      "new_candidates": 6
+      "articles_seen": 77,
+      "new_candidates": 15
     },
     {
       "name": "Google News: vintage car auction \"sold for\"",
@@ -38,8 +38,8 @@
     {
       "name": "Google News: rare coin auction \"sold\"",
       "status": "ok",
-      "articles_seen": 41,
-      "new_candidates": 3
+      "articles_seen": 100,
+      "new_candidates": 12
     },
     {
       "name": "Google News: jewelry diamond auction \"sold for\"",
@@ -50,20 +50,20 @@
     {
       "name": "Google News: sports card collectible auction \"sold for\"",
       "status": "ok",
-      "articles_seen": 98,
-      "new_candidates": 2
+      "articles_seen": 32,
+      "new_candidates": 8
     },
     {
       "name": "Google News: comic book auction \"sold for\"",
       "status": "ok",
-      "articles_seen": 50,
-      "new_candidates": 16
+      "articles_seen": 52,
+      "new_candidates": 19
     },
     {
       "name": "Google News: watch auction \"sold for\" million",
       "status": "ok",
-      "articles_seen": 58,
-      "new_candidates": 12
+      "articles_seen": 57,
+      "new_candidates": 9
     }
   ],
   "notice": "RSS-публикации являются кандидатами, не подтверждёнными продажами."
