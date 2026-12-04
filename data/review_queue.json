@@ -1830,6 +1830,68 @@
     ]
   },
   {
+    "group_id": "0904793a14bf2b9c",
+    "title": "Sealed Copy of ‘Super Mario Bros.’ Sells for Record $3 Million at Heritage Auctions - Intelligent Collector",
+    "category_hint": "other",
+    "articles": 4,
+    "publishers": 4,
+    "indicative_usd_values": [
+      3000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-06-16T15:42:14+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "35e5ab3a61360161",
+      "ee5fed022b67ac8a",
+      "b2e56d7c39f79d7a",
+      "39ecb105e11b6905"
+    ],
+    "links": [
+      {
+        "candidate_id": "35e5ab3a61360161",
+        "title": "Sealed Copy of ‘Super Mario Bros.’ Sells for Record $3 Million at Heritage Auctions - Intelligent Collector",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW5rbXVTYXpGN2xySGtGYkN5a0NRM00zeW11eGVpMFE4eUYxeFBWd2d6UE8zNVJwVVk5Wk4zQ0llVmpILVE2TVR4eVRqTkttdGNqcnBLb3l1MjRfT2RULVNMdFRCbG4zUjV4OFlvMWpaYkZHc0t0cFZoSGVRb2puYWt5b3ZQVE5YaFc4UldrQldjQ2YySFcxRmNtaEtxcnVaZG1TNGR3M0huV0RLajJpLV9Hbw?oc=5",
+        "publisher_name": "Intelligent Collector",
+        "publisher_url": "",
+        "published_at": "2026-06-16T15:42:14+00:00",
+        "indicative_usd": 3000000
+      },
+      {
+        "candidate_id": "ee5fed022b67ac8a",
+        "title": "\"Not Touched For Nearly 40 Years\" - Rare Copy Of Super Mario Bros. Sells For $3 Million - Time Extension",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjdFWkQyTVdEMTU1U19vU2F2T0JodlI3Zmp5RHZYMnJOdlpCYTkySEZRQnJyZDYtVlI0VTRlWl9KaUFGRGV3YVFoRWUyMmpuRXdWYlV6TjBpZmZhSGlsWUh4cFVfQWtsNDExOXFPSnNscXVNdEV0Zi01NUxMejgyMGd2QWVhNmZ0VTZWTFM3b1RiRmh5SVdHdGwwMVhTd0VZTEFrRmpCVDVyYnlyenpkcE1yU2ZZVmEtYV9RYU1pVm9iZkxMYVE?oc=5",
+        "publisher_name": "Time Extension",
+        "publisher_url": "https://www.timeextension.com",
+        "published_at": "2026-06-15T07:00:00+00:00",
+        "indicative_usd": 3000000
+      },
+      {
+        "candidate_id": "b2e56d7c39f79d7a",
+        "title": "Sealed Super Mario Bros. Copy Sells For $3 Million At Auction - Tech My Money",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjV4SlZtSE9sM2xWQWJlMVNlOFp2Q0RKd1p1TjhSWHlYd0g5ZXdRQ0JORE9mQ3cwVC1sTTRma1U4eW1DR1FnYmRacjRNanVhVDZ4SEtKeWpkc2RHZXRwaXJjajZnUnNVczlNTzdUTXQ4MG50UC15TWFpMmdlbFRjN2VzOGFac3dRTC0xTk5STWFLUdIBkgFBVV95cUxNSjV4SlZtSE9sM2xWQWJlMVNlOFp2Q0RKd1p1TjhSWHlYd0g5ZXdRQ0JORE9mQ3cwVC1sTTRma1U4eW1DR1FnYmRacjRNanVhVDZ4SEtKeWpkc2RHZXRwaXJjajZnUnNVczlNTzdUTXQ4MG50UC15TWFpMmdlbFRjN2VzOGFac3dRTC0xTk5STWFLUQ?oc=5",
+        "publisher_name": "Tech My Money",
+        "publisher_url": "https://techmymoney.com",
+        "published_at": "2026-06-15T07:00:00+00:00",
+        "indicative_usd": 3000000
+      },
+      {
+        "candidate_id": "39ecb105e11b6905",
+        "title": "Rare Super Mario Bros. Copy Sells for $3 Million at Auction - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYTkxc2xDd1BwdGhrcU1oU2tLQXRiWEhQMzU0SEJzcDFVUUFaYjZBakdPQThVeDlyc001MWZsdm9mdXZ0bzR2Z0cxT0wxX2lkS2J0SGI0Q0pMRjlzNzFfWFBSeVdOQkozaUNGT3BobVB0eVJSSTRqWE9WVnVNSlhZQnQ2allnRWc?oc=5",
+        "publisher_name": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "published_at": "2026-06-15T07:00:00+00:00",
+        "indicative_usd": 3000000
+      }
+    ]
+  },
+  {
     "group_id": "92cf4e8d4f1810cb",
     "title": "Rare comic introducing Superman sells for US$15m - Taipei Times",
     "category_hint": "other",
@@ -2307,58 +2369,6 @@
         "publisher_name": "Kotaku",
         "publisher_url": "https://kotaku.com",
         "published_at": "2026-06-12T07:00:00+00:00",
-        "indicative_usd": 3000000
-      }
-    ]
-  },
-  {
-    "group_id": "47246c10430b9cd8",
-    "title": "Sealed Copy of ‘Super Mario Bros.’ Sells for Record $3 Million at Heritage Auctions - Intelligent Collector",
-    "category_hint": "other",
-    "articles": 3,
-    "publishers": 3,
-    "indicative_usd_values": [
-      3000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-06-16T15:42:14+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "35e5ab3a61360161",
-      "b2e56d7c39f79d7a",
-      "39ecb105e11b6905"
-    ],
-    "links": [
-      {
-        "candidate_id": "35e5ab3a61360161",
-        "title": "Sealed Copy of ‘Super Mario Bros.’ Sells for Record $3 Million at Heritage Auctions - Intelligent Collector",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZW5rbXVTYXpGN2xySGtGYkN5a0NRM00zeW11eGVpMFE4eUYxeFBWd2d6UE8zNVJwVVk5Wk4zQ0llVmpILVE2TVR4eVRqTkttdGNqcnBLb3l1MjRfT2RULVNMdFRCbG4zUjV4OFlvMWpaYkZHc0t0cFZoSGVRb2puYWt5b3ZQVE5YaFc4UldrQldjQ2YySFcxRmNtaEtxcnVaZG1TNGR3M0huV0RLajJpLV9Hbw?oc=5",
-        "publisher_name": "Intelligent Collector",
-        "publisher_url": "",
-        "published_at": "2026-06-16T15:42:14+00:00",
-        "indicative_usd": 3000000
-      },
-      {
-        "candidate_id": "b2e56d7c39f79d7a",
-        "title": "Sealed Super Mario Bros. Copy Sells For $3 Million At Auction - Tech My Money",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjV4SlZtSE9sM2xWQWJlMVNlOFp2Q0RKd1p1TjhSWHlYd0g5ZXdRQ0JORE9mQ3cwVC1sTTRma1U4eW1DR1FnYmRacjRNanVhVDZ4SEtKeWpkc2RHZXRwaXJjajZnUnNVczlNTzdUTXQ4MG50UC15TWFpMmdlbFRjN2VzOGFac3dRTC0xTk5STWFLUdIBkgFBVV95cUxNSjV4SlZtSE9sM2xWQWJlMVNlOFp2Q0RKd1p1TjhSWHlYd0g5ZXdRQ0JORE9mQ3cwVC1sTTRma1U4eW1DR1FnYmRacjRNanVhVDZ4SEtKeWpkc2RHZXRwaXJjajZnUnNVczlNTzdUTXQ4MG50UC15TWFpMmdlbFRjN2VzOGFac3dRTC0xTk5STWFLUQ?oc=5",
-        "publisher_name": "Tech My Money",
-        "publisher_url": "https://techmymoney.com",
-        "published_at": "2026-06-15T07:00:00+00:00",
-        "indicative_usd": 3000000
-      },
-      {
-        "candidate_id": "39ecb105e11b6905",
-        "title": "Rare Super Mario Bros. Copy Sells for $3 Million at Auction - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYTkxc2xDd1BwdGhrcU1oU2tLQXRiWEhQMzU0SEJzcDFVUUFaYjZBakdPQThVeDlyc001MWZsdm9mdXZ0bzR2Z0cxT0wxX2lkS2J0SGI0Q0pMRjlzNzFfWFBSeVdOQkozaUNGT3BobVB0eVJSSTRqWE9WVnVNSlhZQnQ2allnRWc?oc=5",
-        "publisher_name": "Yahoo",
-        "publisher_url": "https://www.yahoo.com",
-        "published_at": "2026-06-15T07:00:00+00:00",
         "indicative_usd": 3000000
       }
     ]
@@ -11702,38 +11712,6 @@
         "publisher_url": "https://www.artnews.com",
         "published_at": "2025-11-24T08:00:00+00:00",
         "indicative_usd": 88000000
-      }
-    ]
-  },
-  {
-    "group_id": "3f9ed7459826da98",
-    "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      9000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-24T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "3bed6f56728dbe6e"
-    ],
-    "links": [
-      {
-        "candidate_id": "3bed6f56728dbe6e",
-        "title": "A rare copy of ‘Superman No. 1' from 1939 sells for more than $9 million - AP News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3hPNENmUUNOUUpITkJiOHdOcGVsVFRlM1IyeTdyRkZjR0t3UFBGcm1aN21IVmNWZndqcTNlOW9FdUtLTC1XRVFJLWUwUjVCcHY5eV8xenVrR29kNGxMS2hXeWxMbFVNWXRSTFZtTXhuMzM4V1R5NXZrY0VFa2JiMWh6QW15SFVhQzZSNFVjYUZwQmdCX0hPckxJaw?oc=5",
-        "publisher_name": "AP News",
-        "publisher_url": "https://apnews.com",
-        "published_at": "2025-11-24T08:00:00+00:00",
-        "indicative_usd": 9000000
       }
     ]
   },
