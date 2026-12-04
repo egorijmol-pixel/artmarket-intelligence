@@ -508,11 +508,11 @@
     ]
   },
   {
-    "group_id": "56897da114515746",
+    "group_id": "dbc00a30d0925b0d",
     "title": "Silver soup dish smashes records and sells for almost $16 million at auction - NBC10 Philadelphia",
     "category_hint": "other",
-    "articles": 7,
-    "publishers": 7,
+    "articles": 8,
+    "publishers": 8,
     "indicative_usd_values": [
       16000000
     ],
@@ -531,6 +531,7 @@
       "c0960fcb2dd47dad",
       "45e1de7b058750a8",
       "d42d504d2f40cf6b",
+      "927d631ab18b2eed",
       "76634ed1dc39c54d"
     ],
     "links": [
@@ -585,6 +586,15 @@
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWFZiQnpBVHNTUGlPOGYyNGFLYTF0Q3h4aEZwaG91Q0tzUGxSMUxicmt6aktJZy1ZNnVPWFVtTU0tNk1LeVh3WS1vekdhM0xGTE9EeDgybHdSbTRXZ2hvdVNqS0FWQUFRaWxsTWlDb3lOUXItSnFiMUhmM05qblFnZk45MXcxM0NvZ3dpTVhmNzdwWGxWOHF5M214XzdTLUJkNF80THRBLUEybnFXdm10WEQyeld2ZFk4LVM1MXVwRncwVXA4ZmV1bi1yb0s?oc=5",
         "publisher_name": "WKMG",
         "publisher_url": "https://www.clickorlando.com",
+        "published_at": "2026-12-02T10:26:04+00:00",
+        "indicative_usd": 16000000
+      },
+      {
+        "candidate_id": "927d631ab18b2eed",
+        "title": "A silver soup dish smashes records and sells for almost $16 million at auction - WSLS",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaTBnajZna2RfVHZCLTN5Z1MtSXFyaVBTMzYwQzVGX1QzX1p5TjNQRk4tSFdmNHZuUVcxNGVhSzdQSTBRemFvakV4cjVUbk45d1JzRE5uOWpWbGZOLVhKQUJGWnMwWFZEay1oemphRDFpY0ZJTVdnOGF3ZU41MkxrdTlnWUJUM3MyWFJ5dE5RNURCRTNfM3BNNy1JZ2Fwd2lOdUtQM0hrRWwzcTg3UE1qZW9HWWJvblBQS25zbl83S1U0UQ?oc=5",
+        "publisher_name": "WSLS",
+        "publisher_url": "https://www.wsls.com",
         "published_at": "2026-12-02T10:26:04+00:00",
         "indicative_usd": 16000000
       },
@@ -1424,6 +1434,78 @@
     ]
   },
   {
+    "group_id": "61f09045526704cb",
+    "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 5 New York",
+    "category_hint": "other",
+    "articles": 5,
+    "publishers": 5,
+    "indicative_usd_values": [
+      5124000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-02-25T08:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "e6e7b49bc404effc",
+      "de452db3e9e737ba",
+      "d4a81f8e278be03b",
+      "7549df0533517d4a",
+      "02743050af909f76"
+    ],
+    "links": [
+      {
+        "candidate_id": "e6e7b49bc404effc",
+        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 5 New York",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVBBV2UxaWR1S1ZUTW5vY0tQTTFuQkZRQWp5ZFB1QWtfS2hoazRwbjFTN3JydlR3M29PQWlDaUZvZnZFLWZfekM0M1dzVXNabXB5N2tnN1lWSi1HNVJrLVUzUURxYkVJNElON3MtZ3ZDVTRUcW4tZkpoSUNvb3JoalNMMy16TEhOSDBYWVMwSGZ1bWQtQU9COTdrZDIzNzFzRURxdXlMTDFxXzdkNFF4S0NCM1o1UQ?oc=5",
+        "publisher_name": "FOX 5 New York",
+        "publisher_url": "https://www.fox5ny.com",
+        "published_at": "2026-02-25T08:00:00+00:00",
+        "indicative_usd": 5124000
+      },
+      {
+        "candidate_id": "de452db3e9e737ba",
+        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 13 Tampa Bay",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkluQzhRODJBejVDX1c4SXRtUnFNRkU1LXpBQ09jOWxqMUxQUDFIbXp2MHBnTUFrMHlRN0JDVzlXRDJQNUlPMFBwc0dJX3VaWldYcmVkSmlxcWFjYnJyODFmZ183XzFFWkFGYnp3N1pMcDRSanNJblhMcEw1S2ZDZ1lESzdwVUg0clRXQnloMDNwZFZ1ZDlUR0w1UUJfVDdteUk1bWZkajlsTFlHODIyaEZKMFJlRlFGaWc?oc=5",
+        "publisher_name": "FOX 13 Tampa Bay",
+        "publisher_url": "https://www.fox13news.com",
+        "published_at": "2026-02-25T08:00:00+00:00",
+        "indicative_usd": 5124000
+      },
+      {
+        "candidate_id": "d4a81f8e278be03b",
+        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 2 Detroit",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEVIVkVFNXlKV01JSkw3OWRrRWhrczRSVTV6STZOQ0JtZ3FkcDR3amRjTXBoZnlpbW1hZWFzS0t3d2U2bjlHdU4zT3d4UEdkX2E2dlM0Zlg3aHVHRXdwYWR6Z1BfY1MzYjhyaE5xMnBvZmV0OERET1RZOWJ6YUhlc25rOGRCQy16MUtld3cyTXF0NTNfN09FS0c4b3k1S1pNQ1JwNlhIYkRVV1FjS0trbTNEamlvVnI3Vk40LQ?oc=5",
+        "publisher_name": "FOX 2 Detroit",
+        "publisher_url": "",
+        "published_at": "2026-02-25T08:00:00+00:00",
+        "indicative_usd": 5124000
+      },
+      {
+        "candidate_id": "7549df0533517d4a",
+        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 29 Philadelphia",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFE4SXVVTjl0VDNpcm9qSEZJeUF2b0ZGY1UxcTRUTEREMFJ0c0k4RG5nanBGYnQ5NUJXaW01dmFvbjV2dTNCNHBhaWN5cnMyeXItcDJ6YmhmUkw3bFNjMkNOOEJlQndZNWhBSGRaTzktUGdUcC0wRC02Zjl6VFFoUGJNbUpGRE1FUFJrbVh5Z0twQlZEWENlRzhyM2pfNDF4Vl92bTVvRlRPVzdaRjBla3pBSXM?oc=5",
+        "publisher_name": "FOX 29 Philadelphia",
+        "publisher_url": "https://www.fox29.com",
+        "published_at": "2026-02-25T08:00:00+00:00",
+        "indicative_usd": 5124000
+      },
+      {
+        "candidate_id": "02743050af909f76",
+        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - LiveNOW from FOX",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2FRR2x1djFwVUhPU19FSlYwTEpKQXQ4TzdHZFBRdlZKbG11NVc1SmtDRFVBS1NrYU9WMlQ1d1BNTWJpMHQtTnk2c3ZyR0Z3WG5kQkJlSUtycVhIeUN5cUE1RnB2eE9iMmU0STJpT3ZOOXlrdElLQ1RWM3B4XzE2RzlsTEdLeVdYSHFUWlZreGZwRWZNczljMXhpUndzUVd1YjhEVzRUZFBrZV9ldEYzaVRSelVNWXdYdE5R?oc=5",
+        "publisher_name": "LiveNOW from FOX",
+        "publisher_url": "https://www.livenowfox.com",
+        "published_at": "2026-02-25T08:00:00+00:00",
+        "indicative_usd": 5124000
+      }
+    ]
+  },
+  {
     "group_id": "776b24574365c8dc",
     "title": "Logan Paul’s ultra-rare Pikachu Illustrator Pokémon card just sold for a jaw-dropping $16.5 million at auction - 107.5 Kool FM",
     "category_hint": "other",
@@ -1744,68 +1826,6 @@
         "publisher_url": "https://www.espn.com",
         "published_at": "2026-09-25T07:00:00+00:00",
         "indicative_usd": 8040000
-      }
-    ]
-  },
-  {
-    "group_id": "311ddc5d8d197cc1",
-    "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 13 Tampa Bay",
-    "category_hint": "other",
-    "articles": 4,
-    "publishers": 4,
-    "indicative_usd_values": [
-      5124000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-25T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "de452db3e9e737ba",
-      "d4a81f8e278be03b",
-      "7549df0533517d4a",
-      "02743050af909f76"
-    ],
-    "links": [
-      {
-        "candidate_id": "de452db3e9e737ba",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 13 Tampa Bay",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkluQzhRODJBejVDX1c4SXRtUnFNRkU1LXpBQ09jOWxqMUxQUDFIbXp2MHBnTUFrMHlRN0JDVzlXRDJQNUlPMFBwc0dJX3VaWldYcmVkSmlxcWFjYnJyODFmZ183XzFFWkFGYnp3N1pMcDRSanNJblhMcEw1S2ZDZ1lESzdwVUg0clRXQnloMDNwZFZ1ZDlUR0w1UUJfVDdteUk1bWZkajlsTFlHODIyaEZKMFJlRlFGaWc?oc=5",
-        "publisher_name": "FOX 13 Tampa Bay",
-        "publisher_url": "https://www.fox13news.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      },
-      {
-        "candidate_id": "d4a81f8e278be03b",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 2 Detroit",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEVIVkVFNXlKV01JSkw3OWRrRWhrczRSVTV6STZOQ0JtZ3FkcDR3amRjTXBoZnlpbW1hZWFzS0t3d2U2bjlHdU4zT3d4UEdkX2E2dlM0Zlg3aHVHRXdwYWR6Z1BfY1MzYjhyaE5xMnBvZmV0OERET1RZOWJ6YUhlc25rOGRCQy16MUtld3cyTXF0NTNfN09FS0c4b3k1S1pNQ1JwNlhIYkRVV1FjS0trbTNEamlvVnI3Vk40LQ?oc=5",
-        "publisher_name": "FOX 2 Detroit",
-        "publisher_url": "",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      },
-      {
-        "candidate_id": "7549df0533517d4a",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 29 Philadelphia",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFE4SXVVTjl0VDNpcm9qSEZJeUF2b0ZGY1UxcTRUTEREMFJ0c0k4RG5nanBGYnQ5NUJXaW01dmFvbjV2dTNCNHBhaWN5cnMyeXItcDJ6YmhmUkw3bFNjMkNOOEJlQndZNWhBSGRaTzktUGdUcC0wRC02Zjl6VFFoUGJNbUpGRE1FUFJrbVh5Z0twQlZEWENlRzhyM2pfNDF4Vl92bTVvRlRPVzdaRjBla3pBSXM?oc=5",
-        "publisher_name": "FOX 29 Philadelphia",
-        "publisher_url": "https://www.fox29.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      },
-      {
-        "candidate_id": "02743050af909f76",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - LiveNOW from FOX",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2FRR2x1djFwVUhPU19FSlYwTEpKQXQ4TzdHZFBRdlZKbG11NVc1SmtDRFVBS1NrYU9WMlQ1d1BNTWJpMHQtTnk2c3ZyR0Z3WG5kQkJlSUtycVhIeUN5cUE1RnB2eE9iMmU0STJpT3ZOOXlrdElLQ1RWM3B4XzE2RzlsTEdLeVdYSHFUWlZreGZwRWZNczljMXhpUndzUVd1YjhEVzRUZFBrZV9ldEYzaVRSelVNWXdYdE5R?oc=5",
-        "publisher_name": "LiveNOW from FOX",
-        "publisher_url": "https://www.livenowfox.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
       }
     ]
   },
@@ -11713,70 +11733,6 @@
         "publisher_name": "AP News",
         "publisher_url": "https://apnews.com",
         "published_at": "2025-11-24T08:00:00+00:00",
-        "indicative_usd": 9000000
-      }
-    ]
-  },
-  {
-    "group_id": "5032fffba6700524",
-    "title": "Copy of first Superman comic sells for $14m after being found in attic - ABC News & Headlines – Australian Broadcasting Corporation",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      14000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-24T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "3a27b1aeee598f26"
-    ],
-    "links": [
-      {
-        "candidate_id": "3a27b1aeee598f26",
-        "title": "Copy of first Superman comic sells for $14m after being found in attic - ABC News & Headlines – Australian Broadcasting Corporation",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm1NQkcxMmlYLWhPYmwtRzNUTHNWbUZheEl4M1c3N0xuclVQUnlDbGU1eHFkZ0oxYUpMY0R4Q2hHcGJ1ZkJsTjVuZVozWEpMOU9DNTIwQm5rc1g2S3ZlcXRtZ2U3UW5RM3FLMXRZdkd3eUdGbmFKVWY4QTAyT0dLX19qRFBxRDlvekgwQ2psZlpYWEJobDdnUExyeVlyX09jNWlV?oc=5",
-        "publisher_name": "ABC News & Headlines – Australian Broadcasting Corporation",
-        "publisher_url": "https://www.abc.net.au",
-        "published_at": "2025-11-24T08:00:00+00:00",
-        "indicative_usd": 14000000
-      }
-    ]
-  },
-  {
-    "group_id": "f0ce8c7a5136eee1",
-    "title": "This ’30s Comic Book Just Sold for $9 MILLION at Auction—It Was Found in an Attic! - Country Living Magazine",
-    "category_hint": "books",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      9000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-11-23T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "db9e4236881bef35"
-    ],
-    "links": [
-      {
-        "candidate_id": "db9e4236881bef35",
-        "title": "This ’30s Comic Book Just Sold for $9 MILLION at Auction—It Was Found in an Attic! - Country Living Magazine",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVpPWjFMbU9MQXdhY2tuMmNkUmNXY1FWR3JyVTVhSFEwcDBKbTZQNWpRN0xZVy1rREFRSDRVcWprRTYzNHMtWE9EYTh0TGVBY3VnbWJYZFNIRU93T3p2NnpjYjNNSXVCWjUxc1N1UUJHQ2JnR2tjTmZ2c0V2dElJejI3XzJKd0l2MWgtazFZdG96WW56enNsdzQxOA?oc=5",
-        "publisher_name": "Country Living Magazine",
-        "publisher_url": "https://www.countryliving.com",
-        "published_at": "2025-11-23T08:00:00+00:00",
         "indicative_usd": 9000000
       }
     ]

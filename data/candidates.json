@@ -196,6 +196,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "927d631ab18b2eed",
+    "title": "A silver soup dish smashes records and sells for almost $16 million at auction - WSLS",
+    "summary": "A silver soup dish smashes records and sells for almost $16 million at auction    WSLS",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaTBnajZna2RfVHZCLTN5Z1MtSXFyaVBTMzYwQzVGX1QzX1p5TjNQRk4tSFdmNHZuUVcxNGVhSzdQSTBRemFvakV4cjVUbk45d1JzRE5uOWpWbGZOLVhKQUJGWnMwWFZEay1oemphRDFpY0ZJTVdnOGF3ZU41MkxrdTlnWUJUM3MyWFJ5dE5RNURCRTNfM3BNNy1JZ2Fwd2lOdUtQM0hrRWwzcTg3UE1qZW9HWWJvblBQS25zbl83S1U0UQ?oc=5",
+    "published_at": "2026-12-02T10:26:04+00:00",
+    "indicative_usd": 16000000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "WSLS",
+    "publisher_url": "https://www.wsls.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "76634ed1dc39c54d",
     "title": "A silver soup dish smashes records and sells for almost $16 million at auction - AP News",
     "summary": "A silver soup dish smashes records and sells for almost $16 million at auction    AP News",
@@ -5952,6 +5966,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "e6e7b49bc404effc",
+    "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 5 New York",
+    "summary": "Rare Honus Wagner card sells for whopping $5.124 million during auction    FOX 5 New York",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVBBV2UxaWR1S1ZUTW5vY0tQTTFuQkZRQWp5ZFB1QWtfS2hoazRwbjFTN3JydlR3M29PQWlDaUZvZnZFLWZfekM0M1dzVXNabXB5N2tnN1lWSi1HNVJrLVUzUURxYkVJNElON3MtZ3ZDVTRUcW4tZkpoSUNvb3JoalNMMy16TEhOSDBYWVMwSGZ1bWQtQU9COTdrZDIzNzFzRURxdXlMTDFxXzdkNFF4S0NCM1o1UQ?oc=5",
+    "published_at": "2026-02-25T08:00:00+00:00",
+    "indicative_usd": 5124000,
+    "category_hint": "other",
+    "source_name": "Google News: collectible auction \"sells for\"",
+    "publisher_name": "FOX 5 New York",
+    "publisher_url": "https://www.fox5ny.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "de452db3e9e737ba",
     "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 13 Tampa Bay",
     "summary": "Rare Honus Wagner card sells for whopping $5.124 million during auction    FOX 13 Tampa Bay",
@@ -6854,34 +6882,6 @@
     "source_name": "Google News: comic book auction \"sold for\"",
     "publisher_name": "AP News",
     "publisher_url": "https://apnews.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "3a27b1aeee598f26",
-    "title": "Copy of first Superman comic sells for $14m after being found in attic - ABC News & Headlines – Australian Broadcasting Corporation",
-    "summary": "Copy of first Superman comic sells for $14m after being found in attic    ABC News & Headlines – Australian Broadcasting Corporation",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm1NQkcxMmlYLWhPYmwtRzNUTHNWbUZheEl4M1c3N0xuclVQUnlDbGU1eHFkZ0oxYUpMY0R4Q2hHcGJ1ZkJsTjVuZVozWEpMOU9DNTIwQm5rc1g2S3ZlcXRtZ2U3UW5RM3FLMXRZdkd3eUdGbmFKVWY4QTAyT0dLX19qRFBxRDlvekgwQ2psZlpYWEJobDdnUExyeVlyX09jNWlV?oc=5",
-    "published_at": "2025-11-24T08:00:00+00:00",
-    "indicative_usd": 14000000,
-    "category_hint": "other",
-    "source_name": "Google News: comic book auction \"sold for\"",
-    "publisher_name": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "publisher_url": "https://www.abc.net.au",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "db9e4236881bef35",
-    "title": "This ’30s Comic Book Just Sold for $9 MILLION at Auction—It Was Found in an Attic! - Country Living Magazine",
-    "summary": "This ’30s Comic Book Just Sold for $9 MILLION at Auction—It Was Found in an Attic!    Country Living Magazine",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVpPWjFMbU9MQXdhY2tuMmNkUmNXY1FWR3JyVTVhSFEwcDBKbTZQNWpRN0xZVy1rREFRSDRVcWprRTYzNHMtWE9EYTh0TGVBY3VnbWJYZFNIRU93T3p2NnpjYjNNSXVCWjUxc1N1UUJHQ2JnR2tjTmZ2c0V2dElJejI3XzJKd0l2MWgtazFZdG96WW56enNsdzQxOA?oc=5",
-    "published_at": "2025-11-23T08:00:00+00:00",
-    "indicative_usd": 9000000,
-    "category_hint": "books",
-    "source_name": "Google News: comic book auction \"sold for\"",
-    "publisher_name": "Country Living Magazine",
-    "publisher_url": "https://www.countryliving.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
