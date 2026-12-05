@@ -1,10 +1,10 @@
 {
-  "checked_utc": "2026-12-05T01:52:34.491099+00:00",
+  "checked_utc": "2026-12-05T07:40:42.009089+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
   "sources_ok": 8,
-  "new_rss_candidates": 67,
-  "total_rss_review_leads": 93,
+  "new_rss_candidates": 68,
+  "total_rss_review_leads": 94,
   "confirmed_sales_added": 0,
   "minimum_sale_price_usd": 300000,
   "phillips_excluded_from_new_collection": true,
@@ -19,7 +19,7 @@
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 16,
+      "new_candidates": 17,
       "previously_known": 3
     },
     {
@@ -27,7 +27,7 @@
       "status": "ok",
       "rss_articles_seen": 100,
       "new_candidates": 28,
-      "previously_known": 9
+      "previously_known": 10
     },
     {
       "source": "Stack's Bowers",
@@ -55,7 +55,7 @@
       "status": "ok",
       "rss_articles_seen": 100,
       "new_candidates": 6,
-      "previously_known": 0
+      "previously_known": 1
     },
     {
       "source": "Bonhams",
