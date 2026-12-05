@@ -4157,6 +4157,38 @@
     ]
   },
   {
+    "group_id": "3d470f9974b6a596",
+    "title": "A Collector Paid $50,000 for a Mickey Mantle Card in 1991. It Sold for $12.6 Million. Here Is the Tax Rate on a Gain Like That, and What It Does to a Medicare Premium. - 24/7 Wall St.",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      12600000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-05T09:38:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "dfc62cef6e39d699"
+    ],
+    "links": [
+      {
+        "candidate_id": "dfc62cef6e39d699",
+        "title": "A Collector Paid $50,000 for a Mickey Mantle Card in 1991. It Sold for $12.6 Million. Here Is the Tax Rate on a Gain Like That, and What It Does to a Medicare Premium. - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNU2t5ZFlGREcyZnlnVms2ZXpDUWJWQ2JoZmY2UXc3X3FnWWtfbXd1eUtDMmk0YWswVjY4Z0N5R3dPNGplTmpzZm5pT04wWl9rVnRodDVPNkJBU1JYaU5iZE5CazRqc0YyYjk0bDJtQW5KQWNKeTBOTFNzUnkxTEcyakNKZUZtVEJEOVZPTEhUMWc2cUJ5a19mX2tBOS1vV09KNVhFNHB0NzR0SkhhNGhyVldCZHJOVmVocW5wZ2E5ellqeENsSGF1c29PRzhSRXF0ZWkwVE9kX19ZaS0wYU5IcDJDMWloNWwtOFRSZFhXc21qVXdQeEZfN2hGT0drRUo0by1uYnd0UHNfRzRrY2FNUjZkZE93QnRib256RVVNYk5WZXJlWWhaRVg0NTJvRl8tUmhlb0tR?oc=5",
+        "publisher_name": "24/7 Wall St.",
+        "publisher_url": "https://247wallst.com",
+        "published_at": "2026-12-05T09:38:00+00:00",
+        "indicative_usd": 12600000
+      }
+    ]
+  },
+  {
     "group_id": "f11922f1a57ec464",
     "title": "This Rare, 65-Year-Old Watch Just Sold for an Incredible $5.18 Million - Parade Magazine",
     "category_hint": "watch",
@@ -11722,38 +11754,6 @@
         "publisher_url": "https://newsforkids.net",
         "published_at": "2025-12-04T08:00:00+00:00",
         "indicative_usd": 9120000
-      }
-    ]
-  },
-  {
-    "group_id": "15f11fdc866e4ab4",
-    "title": "Fabergé’s 'The Winter Egg' Achieves Record $30M+ - nationaljeweler.com",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      30000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-12-03T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "64df5f27c9f303df"
-    ],
-    "links": [
-      {
-        "candidate_id": "64df5f27c9f303df",
-        "title": "Fabergé’s 'The Winter Egg' Achieves Record $30M+ - nationaljeweler.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYms3SXlYOWtTSHZuTG5MSVB2WndCS3FBVTMwUHd4SGhkaDhTemszQjRpaEphbU9QWktLZmJHY0tRcTFDbjFNZkJPeEx6NEdoTXNNbDEtLWk5Um1fbUZMZGVIYzFILXlsV2RfZF9UdU9VSGdUaXdWY1pHM1FSaEtuekJ6eHczNFVXclVfM1Z1Ylc?oc=5",
-        "publisher_name": "nationaljeweler.com",
-        "publisher_url": "https://nationaljeweler.com",
-        "published_at": "2025-12-03T08:00:00+00:00",
-        "indicative_usd": 30000000
       }
     ]
   },
