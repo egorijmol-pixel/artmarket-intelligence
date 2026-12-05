@@ -248,6 +248,30 @@
     ]
   },
   {
+    "id": "8733147d4706890eccc8",
+    "house": "RM Sotheby's",
+    "country": "Global",
+    "domain": "rmsothebys.com",
+    "source_type": "house",
+    "category": "cars",
+    "title": "First Ferrari EV Sells for $40 Million, Becoming the Most Expensive New Car Ever Sold At Auction - RM Sotheby's",
+    "publication_at": "2026-08-17T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaXdoanRjZ2toNlc1LUdUaEx5QVJnd2pJVW5paFZGbWZCZU4wQlBaSm1PT0ZzZEJRR1BfUkt3WTctWGp5TE4ybWRuSUtqaV9jbXdiR1VPRXdza2ZxeGdlaU1kNkF0VzI2UjhGMlBVSEU5NkN5UFNmZjNTQXBHOWt6RHlWVW5ZNTE2UzMwbGJCRmkzbVdaeWs4X3R5YnNJaUFJMGxvc21hbVRNZy11LVAzYnAyMDVScGIyNzUyLUZYdEdpRDJqMkRIbHZn?oc=5",
+    "publisher_website": "https://rmsothebys.com",
+    "native_amount": 40000000,
+    "native_currency": "USD",
+    "raw_price": "$40 Million",
+    "indicative_usd": 40000000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "cd9ec5c3add6c58677d1",
     "house": "Dorotheum",
     "country": "AT",
