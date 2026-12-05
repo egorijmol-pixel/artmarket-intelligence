@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-04T23:31:28.130594+00:00",
+  "checked_utc": "2026-12-05T02:04:50.794536+00:00",
   "threshold_usd": 300000,
   "verified_added": 0,
   "scope": "Christie's and Stack's Bowers official full-text releases only",
@@ -12,7 +12,7 @@
       "items": 0,
       "articles_fetched": 0,
       "added": 0,
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "house": "Stack's Bowers",
