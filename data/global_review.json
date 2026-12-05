@@ -1071,6 +1071,31 @@
     ]
   },
   {
+    "id": "1313c3e875539f002d2a",
+    "house": "Artinvestment",
+    "country": "RU",
+    "domain": "artinvestment.ru",
+    "source_type": "platform",
+    "category": "art",
+    "title": "Картина Марии Васильевой продана на торгах в Париже за €680 тысяч - ARTinvestment.RU",
+    "publication_at": "2021-04-14T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NMGplaWNlWlY5bHpqNnA4OWF1NU9sMkFUb2hiY20tdnNMSE8wWGI0eWN2RXZkWl9mWndnNm0zb3NkS05XbWl1Q1dSOU0ycUhWY1ZIZVVCZEFFTS00cVYzNUNLNm1DdGhaRktBZldHb21aUTg5ZVl5ZXJuZTI?oc=5",
+    "publisher_website": "https://artinvestment.ru",
+    "native_amount": 680,
+    "native_currency": "EUR",
+    "raw_price": "€680",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "465b379a805a7d0ef9f9",
     "house": "Christie's",
     "country": "Global",
