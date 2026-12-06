@@ -374,10 +374,10 @@
     ]
   },
   {
-    "group_id": "79d3530aa3993d21",
+    "group_id": "5eb68c516b800388",
     "title": "Darth Vader’s lightsaber sold for $4.8 million, setting a \"Star Wars\" record - Українські Національні Новини (УНН)",
     "category_hint": "other",
-    "articles": 11,
+    "articles": 12,
     "publishers": 11,
     "indicative_usd_values": [
       4800000,
@@ -400,6 +400,7 @@
       "9de8779b7f640ae6",
       "88194b6a88c13084",
       "d8c036185422dace",
+      "d5d7f5859c327d61",
       "4cb96db62600277f",
       "482591e7aecb8ee2",
       "7579904b8e29cc66",
@@ -467,6 +468,15 @@
         "publisher_name": "LIGA.net",
         "publisher_url": "",
         "published_at": "2026-11-13T08:02:31+00:00",
+        "indicative_usd": 5000000
+      },
+      {
+        "candidate_id": "d5d7f5859c327d61",
+        "title": "Darth Vader's lightsaber reclaims Star Wars auction record at nearly $5 million - DW.com",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdTFkd0lRLU04NlVXM1doZGRHSFdyT2VhbV9nTEViX1hRZGNXcGhsc0N4ZFNqRF9zLXVoYkRSaVRYanIxaHpGU0pZdnFLQW9QdFFxcXk2b1MzemhzRXUybGhNcjI4c2dlQWdaR3RoRmlTLW5HSFp4N0FYRVRRUS1jRjdsMUEyeWRNWUpzbllVcTV6UmhmeUlYVGk5WVpCekxpRHZzYVpxc2ZpSUdCZkEzYlNjaG9lWlBnclE4VU83TjNjWFE5cmZPNm5Gc0xZTU5kSzFpS01aZzUtRGRVMU9qTmgwX0hQMkxNamRHT3pTZXJ1RzN2WWl6elh3?oc=5",
+        "publisher_name": "DW.com",
+        "publisher_url": "https://www.dw.com",
+        "published_at": "2026-11-13T08:00:00+00:00",
         "indicative_usd": 5000000
       },
       {
@@ -4291,6 +4301,38 @@
         "publisher_url": "https://parade.com",
         "published_at": "2026-12-05T02:25:00+00:00",
         "indicative_usd": 5180000
+      }
+    ]
+  },
+  {
+    "group_id": "7d31e420f8c716b7",
+    "title": "In 1999, Michael Jordan's 1982 North Carolina jersey sold at auction for $63,500; 22 years later, it set a record at $1.38 million - Yahoo Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1380000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-04T21:20:09+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "ebb5661d64f0b4df"
+    ],
+    "links": [
+      {
+        "candidate_id": "ebb5661d64f0b4df",
+        "title": "In 1999, Michael Jordan's 1982 North Carolina jersey sold at auction for $63,500; 22 years later, it set a record at $1.38 million - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUdTNHY1SkJXQVNkTXFPSWhndFFSUVVqRC0wV1d1NHRRamRhQlZyY3VpU09kX0F6VkhqWC1uNVpQYkZFU2MwSk9ZTkdwWGNDaEFsYVdiVTFEaFo3YVFHX1B0bnRhTDlZMWJPNEV2UFRJUlpFWWt4bDFmT3VtN1d6SGdkVjVnLWh5Rk84VktZTnFVdWpXcFA2bw?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-04T21:20:09+00:00",
+        "indicative_usd": 1380000
       }
     ]
   },
@@ -11668,70 +11710,6 @@
         "publisher_url": "",
         "published_at": "2025-12-11T08:00:00+00:00",
         "indicative_usd": 31400000
-      }
-    ]
-  },
-  {
-    "group_id": "183e230c48494e67",
-    "title": "Christie’s Magnificent Jewels Achieves $46.5 Million - Christie's Press",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      46500000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-12-10T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "0f78bf0a95bb7049"
-    ],
-    "links": [
-      {
-        "candidate_id": "0f78bf0a95bb7049",
-        "title": "Christie’s Magnificent Jewels Achieves $46.5 Million - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGpBbTJ3ZEJmZF93czYxOW1JS3Z2SHVhVTRoVHlYOEkyOHJINVMyRlFxemVsV2prak5sakdBX1YyZU1nUWtwY1JoT3pZb1VXZ1RMVXp6aEJEQWJmODdQZ01OR1VIUEhaYzdyV05CdVdYNUdhRWlHd3R6TmF5eDdzN1Rxdw?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "https://press.christies.com",
-        "published_at": "2025-12-10T08:00:00+00:00",
-        "indicative_usd": 46500000
-      }
-    ]
-  },
-  {
-    "group_id": "912562c955f7ba8a",
-    "title": "‘Desert Rose’ Diamond Sells for $8.8M in Abu Dhabi - nationaljeweler.com",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      8800000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-12-09T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "65c59487b413c05d"
-    ],
-    "links": [
-      {
-        "candidate_id": "65c59487b413c05d",
-        "title": "‘Desert Rose’ Diamond Sells for $8.8M in Abu Dhabi - nationaljeweler.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNE9aLVBLQ0tYa3p3R2V4YUJCVFRfSkRsckxQUEpmX3MyNXZJQlpHVk1Yc1NjZVU3Qno4NXRaV3FtVTBFbC1hanQ5bEJoWG54ejBlaTFZTHVkM2VDUGNQMW9BWGphQmxtRFlEQ04ta0o3SmMyVmdPWmNNczJUejJQemtSMnNzY0puR2l3S05CRlJSdWdo?oc=5",
-        "publisher_name": "nationaljeweler.com",
-        "publisher_url": "https://nationaljeweler.com",
-        "published_at": "2025-12-09T08:00:00+00:00",
-        "indicative_usd": 8800000
       }
     ]
   },

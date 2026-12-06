@@ -98,6 +98,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "ebb5661d64f0b4df",
+    "title": "In 1999, Michael Jordan's 1982 North Carolina jersey sold at auction for $63,500; 22 years later, it set a record at $1.38 million - Yahoo Sports",
+    "summary": "In 1999, Michael Jordan's 1982 North Carolina jersey sold at auction for $63,500; 22 years later, it set a record at $1.38 million    Yahoo Sports",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUdTNHY1SkJXQVNkTXFPSWhndFFSUVVqRC0wV1d1NHRRamRhQlZyY3VpU09kX0F6VkhqWC1uNVpQYkZFU2MwSk9ZTkdwWGNDaEFsYVdiVTFEaFo3YVFHX1B0bnRhTDlZMWJPNEV2UFRJUlpFWWt4bDFmT3VtN1d6SGdkVjVnLWh5Rk84VktZTnFVdWpXcFA2bw?oc=5",
+    "published_at": "2026-12-04T21:20:09+00:00",
+    "indicative_usd": 1380000,
+    "category_hint": "other",
+    "source_name": "Google News: sports card collectible auction \"sold for\"",
+    "publisher_name": "Yahoo Sports",
+    "publisher_url": "https://sports.yahoo.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "3ae91b9621e40989",
     "title": "Luxury Sydney apartment fetches over $17 million at auction - Domain",
     "summary": "Luxury Sydney apartment fetches over $17 million at auction    Domain",
@@ -2566,6 +2580,20 @@
     "source_name": "Google News: collectible auction \"sells for\"",
     "publisher_name": "Reuters Connect",
     "publisher_url": "https://www.reutersconnect.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
+    "id": "d5d7f5859c327d61",
+    "title": "Darth Vader's lightsaber reclaims Star Wars auction record at nearly $5 million - DW.com",
+    "summary": "Darth Vader's lightsaber reclaims Star Wars auction record at nearly $5 million    DW.com",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdTFkd0lRLU04NlVXM1doZGRHSFdyT2VhbV9nTEViX1hRZGNXcGhsc0N4ZFNqRF9zLXVoYkRSaVRYanIxaHpGU0pZdnFLQW9QdFFxcXk2b1MzemhzRXUybGhNcjI4c2dlQWdaR3RoRmlTLW5HSFp4N0FYRVRRUS1jRjdsMUEyeWRNWUpzbllVcTV6UmhmeUlYVGk5WVpCekxpRHZzYVpxc2ZpSUdCZkEzYlNjaG9lWlBnclE4VU83TjNjWFE5cmZPNm5Gc0xZTU5kSzFpS01aZzUtRGRVMU9qTmgwX0hQMkxNamRHT3pTZXJ1RzN2WWl6elh3?oc=5",
+    "published_at": "2026-11-13T08:00:00+00:00",
+    "indicative_usd": 5000000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "DW.com",
+    "publisher_url": "https://www.dw.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
@@ -6854,34 +6882,6 @@
     "indicative_usd": 31400000,
     "category_hint": "other",
     "source_name": "Google News: auction \"sold for\" \"million\"",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "0f78bf0a95bb7049",
-    "title": "Christie’s Magnificent Jewels Achieves $46.5 Million - Christie's Press",
-    "summary": "Christie’s Magnificent Jewels Achieves $46.5 Million    Christie's Press",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGpBbTJ3ZEJmZF93czYxOW1JS3Z2SHVhVTRoVHlYOEkyOHJINVMyRlFxemVsV2prak5sakdBX1YyZU1nUWtwY1JoT3pZb1VXZ1RMVXp6aEJEQWJmODdQZ01OR1VIUEhaYzdyV05CdVdYNUdhRWlHd3R6TmF5eDdzN1Rxdw?oc=5",
-    "published_at": "2025-12-10T08:00:00+00:00",
-    "indicative_usd": 46500000,
-    "category_hint": "jewelry",
-    "source_name": "Google News: auction \"achieves\" \"$\"",
-    "publisher_name": "Christie's Press",
-    "publisher_url": "https://press.christies.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "65c59487b413c05d",
-    "title": "‘Desert Rose’ Diamond Sells for $8.8M in Abu Dhabi - nationaljeweler.com",
-    "summary": "‘Desert Rose’ Diamond Sells for $8.8M in Abu Dhabi    nationaljeweler.com",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNE9aLVBLQ0tYa3p3R2V4YUJCVFRfSkRsckxQUEpmX3MyNXZJQlpHVk1Yc1NjZVU3Qno4NXRaV3FtVTBFbC1hanQ5bEJoWG54ejBlaTFZTHVkM2VDUGNQMW9BWGphQmxtRFlEQ04ta0o3SmMyVmdPWmNNczJUejJQemtSMnNzY0puR2l3S05CRlJSdWdo?oc=5",
-    "published_at": "2025-12-09T08:00:00+00:00",
-    "indicative_usd": 8800000,
-    "category_hint": "jewelry",
-    "source_name": "Google News: jewelry diamond auction \"sold for\"",
-    "publisher_name": "nationaljeweler.com",
-    "publisher_url": "https://nationaljeweler.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
