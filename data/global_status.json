@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-06T03:31:47.265010+00:00",
+  "checked_utc": "2026-12-06T05:32:24.786071+00:00",
   "registry_sources": 156,
   "auctions_and_houses": 142,
   "discovery_platforms": 14,
@@ -44,7 +44,7 @@
   "candidate_queue_size": 55,
   "verified_sales_added": 0,
   "minimum_usd": 300000,
-  "next_cursor": 26,
+  "next_cursor": 39,
   "scan_cycles_completed": 17,
   "discovery_method": "official publisher-site filtered Google News RSS",
   "restrictions": [
@@ -55,105 +55,105 @@
   ],
   "checks": [
     {
-      "house": "Piasa",
-      "country": "FR",
-      "domain": "piasa.fr",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Aguttes",
-      "country": "FR",
-      "domain": "aguttes.com",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Osenat",
-      "country": "FR",
-      "domain": "osenat.com",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Millon",
-      "country": "FR",
-      "domain": "millon.com",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Ader",
-      "country": "FR",
-      "domain": "ader-paris.fr",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Rossini",
-      "country": "FR",
-      "domain": "rossini.fr",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Drouot",
-      "country": "FR",
-      "domain": "drouot.com",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Interencheres",
-      "country": "FR",
-      "domain": "interencheres.com",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Hôtel des Ventes de Monte-Carlo",
-      "country": "MC",
-      "domain": "hvmc.com",
-      "status": "ok",
-      "rss_items": 80,
-      "new_leads": 0
-    },
-    {
-      "house": "Lempertz",
+      "house": "Neumeister",
       "country": "DE",
-      "domain": "lempertz.com",
+      "domain": "neumeister.com",
+      "status": "ok",
+      "rss_items": 10,
+      "new_leads": 0
+    },
+    {
+      "house": "Hampel",
+      "country": "DE",
+      "domain": "hampel-auctions.com",
       "status": "ok",
       "rss_items": 80,
       "new_leads": 0
     },
     {
-      "house": "Grisebach",
+      "house": "Nagel Auktionen",
       "country": "DE",
-      "domain": "grisebach.com",
+      "domain": "nagel-auctions.de",
+      "status": "ok",
+      "rss_items": 0,
+      "new_leads": 0
+    },
+    {
+      "house": "Quittenbaum",
+      "country": "DE",
+      "domain": "quittenbaum.de",
       "status": "ok",
       "rss_items": 80,
       "new_leads": 0
     },
     {
-      "house": "Ketterer Kunst",
+      "house": "Bassenge",
       "country": "DE",
-      "domain": "kettererkunst.com",
+      "domain": "bassenge.com",
       "status": "ok",
-      "rss_items": 63,
+      "rss_items": 80,
       "new_leads": 0
     },
     {
-      "house": "Van Ham",
+      "house": "Karl & Faber",
       "country": "DE",
-      "domain": "van-ham.com",
+      "domain": "karlundfaber.de",
+      "status": "ok",
+      "rss_items": 80,
+      "new_leads": 0
+    },
+    {
+      "house": "Henry's Auktionshaus",
+      "country": "DE",
+      "domain": "henrys.de",
+      "status": "ok",
+      "rss_items": 80,
+      "new_leads": 0
+    },
+    {
+      "house": "Dorotheum",
+      "country": "AT",
+      "domain": "dorotheum.com",
+      "status": "ok",
+      "rss_items": 80,
+      "new_leads": 0
+    },
+    {
+      "house": "Im Kinsky",
+      "country": "AT",
+      "domain": "imkinsky.com",
+      "status": "ok",
+      "rss_items": 80,
+      "new_leads": 0
+    },
+    {
+      "house": "WestLicht",
+      "country": "AT",
+      "domain": "westlicht-auction.com",
+      "status": "ok",
+      "rss_items": 0,
+      "new_leads": 0
+    },
+    {
+      "house": "Numismatik Naumann",
+      "country": "AT",
+      "domain": "numismatik-naumann.at",
+      "status": "ok",
+      "rss_items": 80,
+      "new_leads": 0
+    },
+    {
+      "house": "Koller",
+      "country": "CH",
+      "domain": "kollerauktionen.ch",
+      "status": "ok",
+      "rss_items": 80,
+      "new_leads": 0
+    },
+    {
+      "house": "Piguet",
+      "country": "CH",
+      "domain": "piguet.com",
       "status": "ok",
       "rss_items": 80,
       "new_leads": 0
