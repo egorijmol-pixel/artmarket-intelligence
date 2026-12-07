@@ -1,5 +1,19 @@
 [
   {
+    "id": "c002f93e993ac27a",
+    "title": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump - SMH.com.au",
+    "summary": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump    SMH.com.au",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcy1vMFc5SmxxOXVVN19abzJ4TkRiS3oxWHhULTFjbWRWa0J4bEFtTXpPSG9kNlI0MXhCaEd3c2wybWs0R1hMT1dvbnVMZy12M0huUEZxNlZ2MXFCNURyeU1mWm1OamxrUGQxU3phYUtRNl9OUG5QNl9ZU1VhWFh0YXZmZ1UySVZZZzByY1ZZdU1kanYtY2hyLTZ6UEtadm1udGxMY09aMVBOTDVXOGZGd1hJY1J4X0V2dDJUWi0xaDBDOE11OHkybEdKbDhCc1VGc1U0Vg?oc=5",
+    "published_at": "2026-12-07T01:01:00+00:00",
+    "indicative_usd": 1600000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "SMH.com.au",
+    "publisher_url": "https://www.smh.com.au",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "d95db665e5fe1808",
     "title": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record - Forbes Australia",
     "summary": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record    Forbes Australia",
@@ -6872,19 +6886,5 @@
     "publisher_url": "https://press.christies.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "0802aa08e89953c5",
-    "title": "Gooding Christie’s Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 - Christie's Press",
-    "summary": "Gooding Christie’s Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 Christie's Press",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejc4TXdLSFNvUFN2WkpIcnBqdGo3MFNCaDh1ZHdrNE5NTElFSjFremU5MHdaMUZ2ZDVLako3SHp2cmpWNHNFRTdpWjFQMVp0N0tMUmFNZXB2RndEdkx3cFViVXhvdU9zc3A0YkhqTDAzR0xGTTREMXdKSlFhTk1YRFUyUEYtRWJ1azNVaExISXZwdU85dXc?oc=5",
-    "published_at": "2025-12-17T08:00:00+00:00",
-    "indicative_usd": 234000000,
-    "category_hint": "other",
-    "source_name": "Google News (official publisher): Christie's",
-    "publisher_name": "Christie's Press",
-    "publisher_url": "https://press.christies.com",
-    "status": "candidate",
-    "note": "Заголовок источника, проверка полного текста, суммы за лот и даты торгов ещё требуется."
   }
 ]
