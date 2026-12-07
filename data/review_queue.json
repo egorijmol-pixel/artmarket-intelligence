@@ -1880,68 +1880,6 @@
     ]
   },
   {
-    "group_id": "92cf4e8d4f1810cb",
-    "title": "Rare comic introducing Superman sells for US$15m - Taipei Times",
-    "category_hint": "other",
-    "articles": 4,
-    "publishers": 4,
-    "indicative_usd_values": [
-      15000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-01-11T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "2f24e0222350048b",
-      "e87284b70de5f71e",
-      "e0357472e6121ab1",
-      "d956f417e762e978"
-    ],
-    "links": [
-      {
-        "candidate_id": "2f24e0222350048b",
-        "title": "Rare comic introducing Superman sells for US$15m - Taipei Times",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52YzZ0X1BvSTV4UEZTUFVpYjBpdWVTY1RXOGU1S2hRNHpUc3JfMTFaUGR2NE83S0pWMlZYMnRuOWJwUnpvd2Z2dW1iNTRzcFZidnRySU9qY3poQThlT09hTVdyQUdPLXpETGpwTjNTaWJDVElKWEVnSQ?oc=5",
-        "publisher_name": "Taipei Times",
-        "publisher_url": "https://www.taipeitimes.com",
-        "published_at": "2026-01-11T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "e87284b70de5f71e",
-        "title": "Rare copy of the comic book that introduced the world to Superman sells for $15 million - NBC New York",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFVGN0tfTmJlVXRoa2FHMUVhWmxnNFRuNzB3TkI0X2tZa2dEZEtTZFkyWXBwVDlEUVpRMFN5Nzh1U3k2WmxEYzVMRDltYjhfUm00ZFRsRFRSckRhbDF1RUdScXh5VU5wWjVSYWI0SDRlREMyNFB4VWtMa3d6VktsN0pCeUMzSVg1RGdpZE9QbUJDNGhnaW12REY1UV9rZGVDNTF0WjNzVFV5bmM1MVhMWWZyUWtCaVpoVmJscGRB0gHGAUFVX3lxTFBpcW11WkRoSnhvTlBSLWFtUDVKd3pwQ1A3ZWdiU0U2Mlp4bncxLWJ6WE5lelY1cnFRN3g1UHBoS0JfT1RYR0t0WFZOMFg4X0w5a1EwaS14M0FzeVg4ckJlZXlmZEF4ZVdFTTU1am0ydGhpS1YzNGdsOGFheDhZQ0laV1VjakJiQ3p5VkFNenZFS2w5WWtjMk9DVl9NM2MtbGpaZFdrcHF1U1VUUENnTk1oZmUtd3MzeTV0S3N1SEptcmlya2ZhQQ?oc=5",
-        "publisher_name": "NBC New York",
-        "publisher_url": "https://www.nbcnewyork.com",
-        "published_at": "2026-01-09T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "e0357472e6121ab1",
-        "title": "Rare copy of the comic book that introduced the world to Superman sells for $15 million - AP News",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUFdSVk5GbXphYzJDYV94VTMycjJucXRaMW5zajhfSllpZWhkSm1TaGMtTUVQWVpKSFpxaGJJNDh3cjFmRHEtYk55bktMUHhkN2ZMaHFkaEJvWGdZN1ZPWENPZlFvdmloNTEzUEZNOVdUUDRmN09jcFJ2OTAxaWplUzJ2TEJBMTc4aThiUm9Bd3IydXZ0bGk0cUQ1QVE0MldHQUFNTHpRSFdJZw?oc=5",
-        "publisher_name": "AP News",
-        "publisher_url": "https://apnews.com",
-        "published_at": "2026-01-09T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "d956f417e762e978",
-        "title": "Rare Comic Introducing Superman Sells Privately for $15 Million - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR1hWUGtXaXZvR2JHR1Q2SFgzaDBDNzN3U0pzQ2F6UERSTmdGaUdaZ1VBRkkzN2tVdHdFN0wyNHNIcnZwR3ZQMGRfczJiSzR6eWZ5UTd1Q0hpU0Zna3N1alR6T3JKSVFPbnNGWmdzc3JtS0pIT3BIc05BekNlMlRiLQ?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "",
-        "published_at": "2026-01-09T08:00:00+00:00",
-        "indicative_usd": 15000000
-      }
-    ]
-  },
-  {
     "group_id": "e2125a2fd4597ae9",
     "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
     "category_hint": "watch",
@@ -2569,6 +2507,48 @@
         "publisher_url": "https://www.independent.co.uk",
         "published_at": "2026-05-13T07:00:00+00:00",
         "indicative_usd": 17000000
+      }
+    ]
+  },
+  {
+    "group_id": "ccbe680c7289d450",
+    "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - WUSA9",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      13300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-07T19:20:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "59ef8ca0df99c5a7",
+      "4bccfdb868a46485"
+    ],
+    "links": [
+      {
+        "candidate_id": "59ef8ca0df99c5a7",
+        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - WUSA9",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWXpvYW5QTWlCTW5wU0hyMFlBM3NTWWdsc0ZRUHJ2bkhxb0pRTnBubE1HZkhkU2tjaTFOOTN5QUI1WktTZkMyVDFxdzQ0Rjhiclg1c1Bvd01WbzZGLUV3YzlZa3VzaU53X09WTU9PNHAtYTFBTnlMaEVxUmI2VjE5RGF2VWhEanBwYVpxSEoxQU92bGk1QXFrNVI3UFF2RnRCUlQtdTcyQnpDcXd6NVZGXzNkb25CdjVzdEJZMExKS1A3ZjdBSFdWUjFkZ0FpMEEwaUNLaTZzZXNjZlFTMm9iWDRBSndtbHVl?oc=5",
+        "publisher_name": "WUSA9",
+        "publisher_url": "https://www.wusa9.com",
+        "published_at": "2026-12-07T19:20:00+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "4bccfdb868a46485",
+        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzhmQ3pHYVNEUHh5ZW8xVWp2bWhpVW5nbkJFWUJjLVRlb3BBNTVOc0dFRUpDN2FkX3k1d3VhT3laS25IZXZsd2RUX1VORzBUbm9iOS1FR09XZVEyTU02NmhPaUllNEF4VnFLQzRnUmZPZzZicHZSdU5ZeGc2LXVoZWhMbkFfeW1od3YycXZXQQ?oc=5",
+        "publisher_name": "CNN",
+        "publisher_url": "https://www.cnn.com",
+        "published_at": "2026-12-07T16:26:22+00:00",
+        "indicative_usd": 13300000
       }
     ]
   },
@@ -3923,48 +3903,6 @@
     ]
   },
   {
-    "group_id": "585c46dc07eecd76",
-    "title": "See the Record-Breaking Bluefin Tuna the Size of a Grizzly Bear That Sold for $3.2 Million at a Tokyo Fish Market - Smithsonian Magazine",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      3200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-01-12T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "eb00408b0f0f4f34",
-      "5b33945238948e93"
-    ],
-    "links": [
-      {
-        "candidate_id": "eb00408b0f0f4f34",
-        "title": "See the Record-Breaking Bluefin Tuna the Size of a Grizzly Bear That Sold for $3.2 Million at a Tokyo Fish Market - Smithsonian Magazine",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLU9xOUVZOTBEbEV2eVJiTjRBSjN5cl8tcElqTDd3TnkxTEdkbzRkM1d3NHlLT0dtSmY2NzFLQnJLcmRIaW5TMEJwYzBTdVRCMGhabzU5aThzb1FBd1Q1UUR0SFY0dHNOZm1ZUnJLNlJxSDh5N2Z2NjlJVGRvLUhCY3g4NURhV0E4WlM0X0MwRzJqX2VMQmgyb0hSZFQ1Z2JQd2ZoamhVU0tNUGMwSTNINFdTTDJUQTVsMVM1MG12ZktuYWtxNWJXZlgtaHJTVHM5SGdQbUJqSnhwbVRZeTI3VTNjMm51UWhUNFQyajhLZEhfTzBsaHFaag?oc=5",
-        "publisher_name": "Smithsonian Magazine",
-        "publisher_url": "https://www.smithsonianmag.com",
-        "published_at": "2026-01-12T08:00:00+00:00",
-        "indicative_usd": 3200000
-      },
-      {
-        "candidate_id": "5b33945238948e93",
-        "title": "Bluefin tuna sells for record $3.2 million at year-opening auction at Tokyo fish market - AP News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEk5TUZIMkRKUHVLcFB1b0RtYml3R1F3djRkVzktNmZlWnN1eUZBZjdpSjNKLUtKVzV0c0cwZUtIZUVvT3NmQ2k2NTdHZmhKTVBGSmIxTHc4TGJjb21fMll3RHFuRmxYN19qSFl2UUNYT2VMYllHQVFIa1NfNV84aGo4YWRVbEVPbGdkaEpwV3oxdnROWTd4OS1iY2c5Zw?oc=5",
-        "publisher_name": "AP News",
-        "publisher_url": "",
-        "published_at": "2026-01-05T08:00:00+00:00",
-        "indicative_usd": 3200000
-      }
-    ]
-  },
-  {
     "group_id": "31ce74b86de7de8d",
     "title": "Superman No.1 comic once stolen from Nicolas Cage sells for $22m - SMH.com.au",
     "category_hint": "other",
@@ -4005,6 +3943,48 @@
         "publisher_url": "https://www.stuff.co.nz",
         "published_at": "2026-01-11T08:00:00+00:00",
         "indicative_usd": 26000000
+      }
+    ]
+  },
+  {
+    "group_id": "0d957b230944c012",
+    "title": "Rare comic introducing Superman sells for US$15m - Taipei Times",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      15000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-01-11T08:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "2f24e0222350048b",
+      "e87284b70de5f71e"
+    ],
+    "links": [
+      {
+        "candidate_id": "2f24e0222350048b",
+        "title": "Rare comic introducing Superman sells for US$15m - Taipei Times",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52YzZ0X1BvSTV4UEZTUFVpYjBpdWVTY1RXOGU1S2hRNHpUc3JfMTFaUGR2NE83S0pWMlZYMnRuOWJwUnpvd2Z2dW1iNTRzcFZidnRySU9qY3poQThlT09hTVdyQUdPLXpETGpwTjNTaWJDVElKWEVnSQ?oc=5",
+        "publisher_name": "Taipei Times",
+        "publisher_url": "https://www.taipeitimes.com",
+        "published_at": "2026-01-11T08:00:00+00:00",
+        "indicative_usd": 15000000
+      },
+      {
+        "candidate_id": "e87284b70de5f71e",
+        "title": "Rare copy of the comic book that introduced the world to Superman sells for $15 million - NBC New York",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFVGN0tfTmJlVXRoa2FHMUVhWmxnNFRuNzB3TkI0X2tZa2dEZEtTZFkyWXBwVDlEUVpRMFN5Nzh1U3k2WmxEYzVMRDltYjhfUm00ZFRsRFRSckRhbDF1RUdScXh5VU5wWjVSYWI0SDRlREMyNFB4VWtMa3d6VktsN0pCeUMzSVg1RGdpZE9QbUJDNGhnaW12REY1UV9rZGVDNTF0WjNzVFV5bmM1MVhMWWZyUWtCaVpoVmJscGRB0gHGAUFVX3lxTFBpcW11WkRoSnhvTlBSLWFtUDVKd3pwQ1A3ZWdiU0U2Mlp4bncxLWJ6WE5lelY1cnFRN3g1UHBoS0JfT1RYR0t0WFZOMFg4X0w5a1EwaS14M0FzeVg4ckJlZXlmZEF4ZVdFTTU1am0ydGhpS1YzNGdsOGFheDhZQ0laV1VjakJiQ3p5VkFNenZFS2w5WWtjMk9DVl9NM2MtbGpaZFdrcHF1U1VUUENnTk1oZmUtd3MzeTV0S3N1SEptcmlya2ZhQQ?oc=5",
+        "publisher_name": "NBC New York",
+        "publisher_url": "https://www.nbcnewyork.com",
+        "published_at": "2026-01-09T08:00:00+00:00",
+        "indicative_usd": 15000000
       }
     ]
   },
@@ -4257,6 +4237,70 @@
         "publisher_url": "https://press.christies.com",
         "published_at": "2026-02-04T08:00:00+00:00",
         "indicative_usd": 54130050
+      }
+    ]
+  },
+  {
+    "group_id": "0ce3ed1f338d4f15",
+    "title": "In 2019, LeBron James' high school 'Chosen One' jersey sold for $187,500; five years later, it fetched a record $1.3 million at auction - Yahoo Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-07T11:58:32+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "a8fab7f852c68900"
+    ],
+    "links": [
+      {
+        "candidate_id": "a8fab7f852c68900",
+        "title": "In 2019, LeBron James' high school 'Chosen One' jersey sold for $187,500; five years later, it fetched a record $1.3 million at auction - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS05zWlBCNUg3TERmQ1h3dXQ0V0RPajFzUkVZU2hLWHFWSXh1M2JrbDY4Z21pdXlxT1ZyTGc3SWpLV3c3SHNueDNwcXJteUp4alg2TU4tbVpOdFFhN05ZTjJsZnNWRWw5aWNTUHFuWTBnanV1S1BtRVgzS19JdExJWG0yS0FuUkJJNkI1T014eGRQZnlfMHc?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-07T11:58:32+00:00",
+        "indicative_usd": 1300000
+      }
+    ]
+  },
+  {
+    "group_id": "251465e9d05794e9",
+    "title": "This Forgotten Item From a Former Yankee Sold for Nearly $1 Million - Yahoo Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-06T20:03:18+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "72b9a28a64b5faed"
+    ],
+    "links": [
+      {
+        "candidate_id": "72b9a28a64b5faed",
+        "title": "This Forgotten Item From a Former Yankee Sold for Nearly $1 Million - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMU42eXNSU25semNFTFFFbHlUd3FTUnhJdkRfaW1PQmVuMnZhZkRGTi02TlpUa2dScHFqcnJnaTE4RHBLUktZXzlHNGVLbUYzWl9ORmwtYjluVml3NU1RSDlMUGlSUEtRZkZhWHNNTWhwTW1PQlVNYndvb25HWDV5QzBaNXFlZjFiaE1oNHM5cjlGaF9GNEFWU3EwZw?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-06T20:03:18+00:00",
+        "indicative_usd": 1000000
       }
     ]
   },
@@ -11637,16 +11681,16 @@
     ]
   },
   {
-    "group_id": "52889f8517c266d6",
-    "title": "Kobe-MJ dual Logoman card fetches $3.17 million at auction - ESPN",
+    "group_id": "e71671c348ea73c9",
+    "title": "See the Record-Breaking Bluefin Tuna the Size of a Grizzly Bear That Sold for $3.2 Million at a Tokyo Fish Market - Smithsonian Magazine",
     "category_hint": "other",
     "articles": 1,
     "publishers": 1,
     "indicative_usd_values": [
-      3170000
+      3200000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-12-20T08:00:00+00:00",
+    "last_publication_at": "2026-01-12T08:00:00+00:00",
     "priority": 1,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -11654,17 +11698,50 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "e09aa662dd853271"
+      "eb00408b0f0f4f34"
     ],
     "links": [
       {
-        "candidate_id": "e09aa662dd853271",
-        "title": "Kobe-MJ dual Logoman card fetches $3.17 million at auction - ESPN",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanAtREYxRUFVNkdVZmZjaXdQNXF3ZmJIaXhqQXoxTlhVZGNLWGZES290WG0xTVpkdExGRDAtODlCSjdXdERySlc4b3l2b3k2VmFnSTB4R0pvcFZQbnpob3hkTElZU3lfcmVJMFRNeVE1Z2ZJOGtfMExnWmRtRVRhUm10ZmU3Q2ZUNF9JMDNWNWxOSWhyeG1FMFY0MDBvVjg?oc=5",
-        "publisher_name": "ESPN",
-        "publisher_url": "https://www.espn.com",
-        "published_at": "2025-12-20T08:00:00+00:00",
-        "indicative_usd": 3170000
+        "candidate_id": "eb00408b0f0f4f34",
+        "title": "See the Record-Breaking Bluefin Tuna the Size of a Grizzly Bear That Sold for $3.2 Million at a Tokyo Fish Market - Smithsonian Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPLU9xOUVZOTBEbEV2eVJiTjRBSjN5cl8tcElqTDd3TnkxTEdkbzRkM1d3NHlLT0dtSmY2NzFLQnJLcmRIaW5TMEJwYzBTdVRCMGhabzU5aThzb1FBd1Q1UUR0SFY0dHNOZm1ZUnJLNlJxSDh5N2Z2NjlJVGRvLUhCY3g4NURhV0E4WlM0X0MwRzJqX2VMQmgyb0hSZFQ1Z2JQd2ZoamhVU0tNUGMwSTNINFdTTDJUQTVsMVM1MG12ZktuYWtxNWJXZlgtaHJTVHM5SGdQbUJqSnhwbVRZeTI3VTNjMm51UWhUNFQyajhLZEhfTzBsaHFaag?oc=5",
+        "publisher_name": "Smithsonian Magazine",
+        "publisher_url": "https://www.smithsonianmag.com",
+        "published_at": "2026-01-12T08:00:00+00:00",
+        "indicative_usd": 3200000
+      }
+    ]
+  },
+  {
+    "group_id": "c08484c9806a3468",
+    "title": "Christie’s New York Achieves Highest-Ever Watch Auction Total: Record $29.3 Million - Christie's Press",
+    "category_hint": "watch",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      29300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-04T08:00:00+00:00",
+    "priority": 0,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника",
+      "Возможный общий итог аукциона, не цена одного предмета"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "195a648a8a5bd87b"
+    ],
+    "links": [
+      {
+        "candidate_id": "195a648a8a5bd87b",
+        "title": "Christie’s New York Achieves Highest-Ever Watch Auction Total: Record $29.3 Million - Christie's Press",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3dhV1hzRnMycW5xenpNMkozbEowazBzU1o1UWFOem5oU0xiWG01c0RGOG8tdDE0SlY2N2NZSlJnOWhEeDFPbmlMb25jUWlDamZpY19NYnMxcmZvUUpVMXpKckYzaHZ2S3kydnFuNldGTDV1Z1BBbXRKN0IwUUlWN2liaWdVRU10bDNCd1htVDNWR1d3eXhJQTZfZGRBYnoxTnNPRjlteGx4Y05O?oc=5",
+        "publisher_name": "Christie's Press",
+        "publisher_url": "https://press.christies.com",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 29300000
       }
     ]
   },
@@ -11698,39 +11775,6 @@
         "publisher_url": "https://rapaport.com",
         "published_at": "2026-11-10T13:49:06+00:00",
         "indicative_usd": 58700000
-      }
-    ]
-  },
-  {
-    "group_id": "5aaf45e8eb3e7754",
-    "title": "RM Sotheby’s Achieves Over $1 Billion in Total Sales, Cementing a Record-Setting Year at the Forefront of the Global Collector Car Market - Motor Sports Newswire",
-    "category_hint": "cars",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1000000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-12-24T08:00:00+00:00",
-    "priority": 0,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Возможный общий итог аукциона, не цена одного предмета"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "8c30fb79d0b531d2"
-    ],
-    "links": [
-      {
-        "candidate_id": "8c30fb79d0b531d2",
-        "title": "RM Sotheby’s Achieves Over $1 Billion in Total Sales, Cementing a Record-Setting Year at the Forefront of the Global Collector Car Market - Motor Sports Newswire",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOLXNTMERrYmR4TldJazd3N01DRko5UE5pTWdnTE9nS1FXdzNscnhMRGxEd2dSLWN0Q1RyM0VTbW5vMm5pQ1RaX2NWLTZYbTk2bGo3VlBYb2ZobGotYmdtWmgxbTl2d1hLc2l3aUxTYjUzUmZ5MS14TjdwbGF4YmNybEhXd002SG04emdvcFB0eF9pNVZGMUdkdFpYYzRJY2ZLT0xLSXR1VEhTczdEdzJPaTB6WjhITkpQa2tJLTk4RTRvSnZPc2dVaWhhM3Fjb3JiOGRwWGRDdVJKNDRvWVhiZUxYbEZvS095ODhoWWdlM0pRNEhZVUo1MDdmSTZDOXFLeV91SEtBazl0Zw?oc=5",
-        "publisher_name": "Motor Sports Newswire",
-        "publisher_url": "https://motorsportsnewswire.com",
-        "published_at": "2025-12-24T08:00:00+00:00",
-        "indicative_usd": 1000000000
       }
     ]
   }
