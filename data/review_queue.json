@@ -2563,6 +2563,48 @@
     ]
   },
   {
+    "group_id": "e62c13df8d981b64",
+    "title": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump - شبكة تواصل الإخبارية",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      1600000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-07T01:01:44+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "66535bf2073b7ff3",
+      "c002f93e993ac27a"
+    ],
+    "links": [
+      {
+        "candidate_id": "66535bf2073b7ff3",
+        "title": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump - شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kRDZ3cElSLU1DRTQ4WU9LZmstSHBfWlpsQXV6dHhmNW9DNUsxYzRfdlJuSUdRek1aMTJ4NGZJbnJqUUxsdHZlcTZYb0I1S2p2Z0Fz?oc=5",
+        "publisher_name": "شبكة تواصل الإخبارية",
+        "publisher_url": "https://twaslnews1.twaslnews.com",
+        "published_at": "2026-12-07T01:01:44+00:00",
+        "indicative_usd": 1600000
+      },
+      {
+        "candidate_id": "c002f93e993ac27a",
+        "title": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump - SMH.com.au",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcy1vMFc5SmxxOXVVN19abzJ4TkRiS3oxWHhULTFjbWRWa0J4bEFtTXpPSG9kNlI0MXhCaEd3c2wybWs0R1hMT1dvbnVMZy12M0huUEZxNlZ2MXFCNURyeU1mWm1OamxrUGQxU3phYUtRNl9OUG5QNl9ZU1VhWFh0YXZmZ1UySVZZZzByY1ZZdU1kanYtY2hyLTZ6UEtadm1udGxMY09aMVBOTDVXOGZGd1hJY1J4X0V2dDJUWi0xaDBDOE11OHkybEdKbDhCc1VGc1U0Vg?oc=5",
+        "publisher_name": "SMH.com.au",
+        "publisher_url": "https://www.smh.com.au",
+        "published_at": "2026-12-07T01:01:00+00:00",
+        "indicative_usd": 1600000
+      }
+    ]
+  },
+  {
     "group_id": "78be1ce43154d87c",
     "title": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record - Forbes Australia",
     "category_hint": "watch",
@@ -4205,80 +4247,6 @@
         "publisher_url": "https://press.christies.com",
         "published_at": "2026-02-04T08:00:00+00:00",
         "indicative_usd": 54130050
-      }
-    ]
-  },
-  {
-    "group_id": "63132baf5da63f1e",
-    "title": "Gooding Christie's Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 - Christie's Press",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 1,
-    "indicative_usd_values": [
-      234000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2025-12-17T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "b0de1d1169f18a7c",
-      "66ed95070fab5996"
-    ],
-    "links": [
-      {
-        "candidate_id": "b0de1d1169f18a7c",
-        "title": "Gooding Christie's Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcERoQjcyaWJKNW10MEkzQ1JKemlRTFdCeUhYaFpuVy1sd1RXV0pMbl9lOWhwVVVRaEFGaTRDcUw5Q2VEQXA0dEU0VUJzSGRFVlFXcGxXV2Z4SHpjOFZYZ0ZaNVRGRDJCcGFfcEdCYUJIdlJOaVN4QWJUX24xVUc1dFpSM0JOMHF4ZlV1SDkySm40WDAxOW54T29KR3l6UllEMW9HbUp5SExqRWlYSE5HTHZiYWdGS3hRbUx0R2RsNE92cHlnYWZTMWpDekZ0b3VpTU50ZmpQSlc?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "https://press.christies.com",
-        "published_at": "2025-12-17T08:00:00+00:00",
-        "indicative_usd": 234000000
-      },
-      {
-        "candidate_id": "66ed95070fab5996",
-        "title": "Gooding Christie's Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTTRTVldrVkdiOEttdDVxVGdWUWVvUmxjelNDb2dEZnNRV3M1VFJtUXpSZnFSUFBIS0dTclVtS3AzNTdFZzZ0NnFGb3lxWlF0aDRURXpPdEpjVEI2MDRTblR3d0R2aEV6ZWpOcjdvT3BIWVVLV1JhRk5mQWp3aHVqNnlSLVNic0Fac3JwQ3I0M0I4MEh3M0VJRy14OURybnBWWWM1a3JQSk5RN2lkdlFFTTA4Zm5jRzVCb2lwaTNHWEJlSTRIOXowQnRNVmdiSk1Ga0Y4aVJkaVd2dw?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "https://press.christies.com",
-        "published_at": "2025-12-17T08:00:00+00:00",
-        "indicative_usd": 234000000
-      }
-    ]
-  },
-  {
-    "group_id": "07b59df7ae3f9a5c",
-    "title": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump - SMH.com.au",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1600000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-07T01:01:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c002f93e993ac27a"
-    ],
-    "links": [
-      {
-        "candidate_id": "c002f93e993ac27a",
-        "title": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump - SMH.com.au",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcy1vMFc5SmxxOXVVN19abzJ4TkRiS3oxWHhULTFjbWRWa0J4bEFtTXpPSG9kNlI0MXhCaEd3c2wybWs0R1hMT1dvbnVMZy12M0huUEZxNlZ2MXFCNURyeU1mWm1OamxrUGQxU3phYUtRNl9OUG5QNl9ZU1VhWFh0YXZmZ1UySVZZZzByY1ZZdU1kanYtY2hyLTZ6UEtadm1udGxMY09aMVBOTDVXOGZGd1hJY1J4X0V2dDJUWi0xaDBDOE11OHkybEdKbDhCc1VGc1U0Vg?oc=5",
-        "publisher_name": "SMH.com.au",
-        "publisher_url": "https://www.smh.com.au",
-        "published_at": "2026-12-07T01:01:00+00:00",
-        "indicative_usd": 1600000
       }
     ]
   },
@@ -11687,6 +11655,38 @@
         "publisher_url": "https://sports.yahoo.com",
         "published_at": "2025-12-19T08:00:00+00:00",
         "indicative_usd": 3000000
+      }
+    ]
+  },
+  {
+    "group_id": "a5917ad8a9ba7482",
+    "title": "Gooding Christie's Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 - Christie's Press",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      234000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2025-12-17T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "b0de1d1169f18a7c"
+    ],
+    "links": [
+      {
+        "candidate_id": "b0de1d1169f18a7c",
+        "title": "Gooding Christie's Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 - Christie's Press",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcERoQjcyaWJKNW10MEkzQ1JKemlRTFdCeUhYaFpuVy1sd1RXV0pMbl9lOWhwVVVRaEFGaTRDcUw5Q2VEQXA0dEU0VUJzSGRFVlFXcGxXV2Z4SHpjOFZYZ0ZaNVRGRDJCcGFfcEdCYUJIdlJOaVN4QWJUX24xVUc1dFpSM0JOMHF4ZlV1SDkySm40WDAxOW54T29KR3l6UllEMW9HbUp5SExqRWlYSE5HTHZiYWdGS3hRbUx0R2RsNE92cHlnYWZTMWpDekZ0b3VpTU50ZmpQSlc?oc=5",
+        "publisher_name": "Christie's Press",
+        "publisher_url": "https://press.christies.com",
+        "published_at": "2025-12-17T08:00:00+00:00",
+        "indicative_usd": 234000000
       }
     ]
   },

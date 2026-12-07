@@ -1,5 +1,19 @@
 [
   {
+    "id": "66535bf2073b7ff3",
+    "title": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump - شبكة تواصل الإخبارية",
+    "summary": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump    شبكة تواصل الإخبارية",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kRDZ3cElSLU1DRTQ4WU9LZmstSHBfWlpsQXV6dHhmNW9DNUsxYzRfdlJuSUdRek1aMTJ4NGZJbnJqUUxsdHZlcTZYb0I1S2p2Z0Fz?oc=5",
+    "published_at": "2026-12-07T01:01:44+00:00",
+    "indicative_usd": 1600000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "شبكة تواصل الإخبارية",
+    "publisher_url": "https://twaslnews1.twaslnews.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "c002f93e993ac27a",
     "title": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump - SMH.com.au",
     "summary": "Alderley Queenslander sells for $1.6m, defying Brisbane’s 20% auction slump    SMH.com.au",
@@ -6872,19 +6886,5 @@
     "publisher_url": "https://press.christies.com",
     "status": "candidate",
     "note": "Заголовок источника, проверка полного текста, суммы за лот и даты торгов ещё требуется."
-  },
-  {
-    "id": "66ed95070fab5996",
-    "title": "Gooding Christie's Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025 - Christie's Press",
-    "summary": "Gooding Christie's Records Highest-Grossing Year to Date with Over $234 Million Realized from Auction Sales in 2025    Christie's Press",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTTRTVldrVkdiOEttdDVxVGdWUWVvUmxjelNDb2dEZnNRV3M1VFJtUXpSZnFSUFBIS0dTclVtS3AzNTdFZzZ0NnFGb3lxWlF0aDRURXpPdEpjVEI2MDRTblR3d0R2aEV6ZWpOcjdvT3BIWVVLV1JhRk5mQWp3aHVqNnlSLVNic0Fac3JwQ3I0M0I4MEh3M0VJRy14OURybnBWWWM1a3JQSk5RN2lkdlFFTTA4Zm5jRzVCb2lwaTNHWEJlSTRIOXowQnRNVmdiSk1Ga0Y4aVJkaVd2dw?oc=5",
-    "published_at": "2025-12-17T08:00:00+00:00",
-    "indicative_usd": 234000000,
-    "category_hint": "other",
-    "source_name": "Google News: vintage car auction \"sold for\"",
-    "publisher_name": "Christie's Press",
-    "publisher_url": "https://press.christies.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
 ]
