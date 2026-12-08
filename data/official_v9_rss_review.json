@@ -122,30 +122,6 @@
     ]
   },
   {
-    "id": "3cf5747bd0b40152",
-    "house": "Christie's",
-    "title": "Michelangelo study for the Sistine Chapel sells for $27.2M - Christie’s",
-    "indicative_usd": 27200000,
-    "publication_at": "2025-11-20T08:00:00+00:00",
-    "google_news_article": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNGtZVXJJRUgxU2tLY0lSbEhsTEVIaENteTlERlNqTTdvQW1Ba0FWZmdPS09LWGN0eGl0cjdpamFpUnRnM1RUN1I4LVpqUExIVVJ4dS15azc1OHU3S2tNMjFIa1BmT1J3dnY2WGRleDhtNkpNRTJ1cUdET0d0eDBqZDlsd2E5NmhrM3lvTHZuSXBFZk5xTWl4TjJPU2N4elNpWThVdWhMbXdqSWpUZy0zX1RNRW1GQQ?oc=5",
-    "publisher_name": "Christie’s",
-    "publisher_website": "https://www.christies.com",
-    "corroborating_news": [
-      {
-        "publisher": "Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3dxVjBLbFNvTGUwNmpuanJwc2FnUUZNLW00MTNfZ2RUVTV6bTBPSkI0dVVpTHR6TXdUM0FvOXpKdV9hSFZiVHQxYUNRYlUtd19kNHRUTjBvcEV5TXo1WkNfT3pvQ25JdWxEMExOdU5zeHo3YjIzRWRkaS0ydXF1dUM0UWlRbFRVazE1V3MzaXFFRm5ucUlvd09hR2lkTTJSTGJ5alJnT3pIX19UUFJXdkdtZjQzaDRkdU5CZFAzc3lVYW5IYXhRZlIwRHl2eTBVYl9QZGZrRloyWmYyUzlmUA?oc=5",
-        "indicative_usd": 27200000
-      }
-    ],
-    "review_status": "needs_primary_source_full_text",
-    "is_verified_sale": false,
-    "checks_needed": [
-      "Открыть оригинальную публикацию и проверить цену отдельного лота",
-      "Установить дату самой продажи, не публикации",
-      "Проверить, не является ли сумма итогом аукциона или оценкой"
-    ]
-  },
-  {
     "id": "ed88adc1893a3b67",
     "house": "Heritage Auctions",
     "title": "Michael Jordan/Kobe Bryant Logoman Card Brings Record $12,932,000, Leads Heritage’s Summer... - Heritage Auctions",
@@ -447,6 +423,24 @@
     "google_news_article": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaTFjaVhFMUVsdWZWUWkzT0xZeDFFbURYc0dkaXhCNlNYTHNxRkZIbFZJZkVsQVlDSkJ1ZFJpd2RQSVg0ckpGTkctQnZySkZuWVlzRGJqWjhydmhiYk03QnZDUVRpdjU4dGEwVmNROG5WUDZQemdPVjVESlVFMFV1amhoVEVSNFdiSlE2TjBQcENUSTA5cU00ZmVFSGdxN20zc2twZTBIbGxuSXJQaDJNdnlXdzUycmdwSE1ob2RjdlhEdnhES3lwczA1NEh2dkVZXzJ5Z3V5WWRlSFUxMEM4?oc=5",
     "publisher_name": "Heritage Auctions",
     "publisher_website": "https://jewelry.ha.com",
+    "corroborating_news": [],
+    "review_status": "needs_primary_source_full_text",
+    "is_verified_sale": false,
+    "checks_needed": [
+      "Открыть оригинальную публикацию и проверить цену отдельного лота",
+      "Установить дату самой продажи, не публикации",
+      "Проверить, не является ли сумма итогом аукциона или оценкой"
+    ]
+  },
+  {
+    "id": "3cf5747bd0b40152",
+    "house": "Christie's",
+    "title": "Michelangelo study for the Sistine Chapel sells for $27.2M - Christie’s",
+    "indicative_usd": 27200000,
+    "publication_at": "2025-11-20T08:00:00+00:00",
+    "google_news_article": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNGtZVXJJRUgxU2tLY0lSbEhsTEVIaENteTlERlNqTTdvQW1Ba0FWZmdPS09LWGN0eGl0cjdpamFpUnRnM1RUN1I4LVpqUExIVVJ4dS15azc1OHU3S2tNMjFIa1BmT1J3dnY2WGRleDhtNkpNRTJ1cUdET0d0eDBqZDlsd2E5NmhrM3lvTHZuSXBFZk5xTWl4TjJPU2N4elNpWThVdWhMbXdqSWpUZy0zX1RNRW1GQQ?oc=5",
+    "publisher_name": "Christie’s",
+    "publisher_website": "https://www.christies.com",
     "corroborating_news": [],
     "review_status": "needs_primary_source_full_text",
     "is_verified_sale": false,
@@ -1395,11 +1389,11 @@
   {
     "id": "6b9a838be6e73eba",
     "house": "Sotheby's",
-    "title": "Monet's \"Meules\" Sells for Astonishing $110.7 Million, a New Artist Record - Sothebys.com",
+    "title": "Monet's \"Meules\" Sells for Astonishing $110.7 Million, a New Artist Record - Sotheby's",
     "indicative_usd": 110700000,
     "publication_at": "2019-05-14T07:00:00+00:00",
     "google_news_article": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWm5abjhnVXpUYmN2S0JlM3VSemlEYXVnSzdycEFYZFpwbzhPTlN3R0h1LUt1ajYtdGpZX1pTSmxqdC1veW05bnZDR3BwZ2hTX2ZDUVVUWjZ4UE40ODQwcU4yTVhjamhxWXY1VHAzMnoxSk9NX1BZUUFPVjFBblNRWUxrS2ozelVhNURIS25ObG1JS2NjQ25DbjJDXy05RDRvLWthQlF2MEpDQQ?oc=5",
-    "publisher_name": "Sothebys.com",
+    "publisher_name": "Sotheby's",
     "publisher_website": "https://www.sothebys.com",
     "corroborating_news": [],
     "review_status": "needs_primary_source_full_text",
