@@ -897,98 +897,6 @@
     ]
   },
   {
-    "group_id": "903e94d746702656",
-    "title": "Cage's Stolen Superman Comic Fetches $15M Record - 조선일보",
-    "category_hint": "other",
-    "articles": 7,
-    "publishers": 7,
-    "indicative_usd_values": [
-      15000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-01-12T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "021cabced8965c27",
-      "508493c80834d348",
-      "f7d563ee708b920b",
-      "ac51cb0bad7ad9d5",
-      "44b670e09eac4df7",
-      "f83a274cc88cf8ee",
-      "e4ceabdd58ffdf82"
-    ],
-    "links": [
-      {
-        "candidate_id": "021cabced8965c27",
-        "title": "Cage's Stolen Superman Comic Fetches $15M Record - 조선일보",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnBuMDhMNjdoWDFhYk9IWVNsS1NQU0NfRlUxbUR2WXpqejU5a1pfaE5WVGpxeHV6TG5PVmUyT0NyWnpXZnNEc280ZE9YMFV1cDI0b1hQZmFzV0w0eWlnMC1OSDZHWTNBd0hBYjV6ZmhkenpSMEJQQzV5MUtEOTBPYmlpWEg?oc=5",
-        "publisher_name": "조선일보",
-        "publisher_url": "https://www.chosun.com",
-        "published_at": "2026-01-12T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "508493c80834d348",
-        "title": "Nicolas Cage’s Historic Superman Comic Sells for $15 Million - InsideHook",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQblB5S3BIY0h1YlppUzltR1NiZ3p3cU1FOUVIQkFyZk4xZUFjR3ZtRy1jWWI0a3lFcG9oa2QybGkxUzZKTThnU3JmM0xwb3RWZWpVNndPVjItSnFFQ2wwbTR6cnBBRWFzam9UeEZXUHFQdWg0c0xVUFdDd1UybEpvVmtmZHNXYWc?oc=5",
-        "publisher_name": "InsideHook",
-        "publisher_url": "https://www.insidehook.com",
-        "published_at": "2026-01-11T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "f7d563ee708b920b",
-        "title": "Superman comic once stolen from Nicolas Cage sells for record $15M - LiveNOW from FOX",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ29odEctLWVFZnlBOGxtQnZ5UVEzcTZvYm9VS0tMRE5NSWdDcTktRFpyNEc0T0NNdTZSal9QejJ0UlJXMTlNNUs1R04ybUMwcDFZZU45UnF4WGZ2cXFIRURONGNrOV80Wnp0UFYzTUp3by1yQ2FHOU5GcElzcGhwb21nVzFVUGpuNERB?oc=5",
-        "publisher_name": "LiveNOW from FOX",
-        "publisher_url": "https://www.livenowfox.com",
-        "published_at": "2026-01-10T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "ac51cb0bad7ad9d5",
-        "title": "Superman comic once stolen from Nicolas Cage sells for record $15M - FOX 13 Tampa Bay",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN01BTmdVcjhtdzVLZWVKMGRiNGI4eHl3bEpNMERYNjJxZEtCYklvVmhFOVFQMWhxVEZBcUs2aER6LWVNMTlmODBfWlpUUk80QzU3QUVoVlRleGFUWVRqUlYxLTNNSEM5TjFRczhzaGJrNU0yQjMzNi1ERFZMWEJjNE5hNnFGcU5abWc?oc=5",
-        "publisher_name": "FOX 13 Tampa Bay",
-        "publisher_url": "https://www.fox13news.com",
-        "published_at": "2026-01-10T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "44b670e09eac4df7",
-        "title": "Rare first Superman comic once stolen from Nicolas Cage sells for $15m - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54WTdNTXJjdURiTzU5TzZPZEJCdjM2YW1sT2tIajFjb016ZUtIY3ItdkdacGtUQm00R0F6djBPd0pVWEVMc05CZ0t6ckZZclZ2YUIwN2VmelRpQQ?oc=5",
-        "publisher_name": "BBC",
-        "publisher_url": "https://www.bbc.com",
-        "published_at": "2026-01-10T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "f83a274cc88cf8ee",
-        "title": "This rare Superman comic was once stolen from Nicolas Cage. It just sold for $15 million - CBC",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWF9pNjNwSU01S00tQkN5SU9jRWxXbkFRb082THpiOXRSN3hxLTlSSXEzNkpHNWVVdy1feVdfbjBzRng5QmFzWTBOS1VwMWJVTDNDZUp1Y0JaMFdENXlHQ3h1NmpLdzVPckxkRjZoeHRYQVh2MzBRZ0diRjlVM2ZqLQ?oc=5",
-        "publisher_name": "CBC",
-        "publisher_url": "https://www.cbc.ca",
-        "published_at": "2026-01-09T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "e4ceabdd58ffdf82",
-        "title": "Rare Superman comic once stolen from Nicolas Cage sells at auction for record $15 million - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXhiamljR1M3OW5tQ25fZV9XNVVCQTJuSHh4ZWtfQy1WYXNHT3pIZFc5NVR2Q1ZHQzNTZ1RKb1dwT0wzc0lRNWdCcXk2ZEpmcHdnT0drMXFpM1VFRWlCU001TTlLZHRGamc2SzlFZXI0TnAzXzJTeU5rUFN1OFJkUzlDdmlqZVg1MERSVkJ6UGRiUndHcWJtVklIZlM?oc=5",
-        "publisher_name": "CBS News",
-        "publisher_url": "https://www.cbsnews.com",
-        "published_at": "2026-01-09T08:00:00+00:00",
-        "indicative_usd": 15000000
-      }
-    ]
-  },
-  {
     "group_id": "cb017add030497b5",
     "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KCRA",
     "category_hint": "art",
@@ -1067,6 +975,78 @@
         "publisher_url": "https://apnews.com",
         "published_at": "2026-11-17T08:00:00+00:00",
         "indicative_usd": 4800000
+      }
+    ]
+  },
+  {
+    "group_id": "0cbd7a77eed5d67f",
+    "title": "Michael Jackson’s Jacket From “Thriller” Music Video Sold For $13.3 Million - mxdwn Music",
+    "category_hint": "other",
+    "articles": 5,
+    "publishers": 5,
+    "indicative_usd_values": [
+      13300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-08T00:34:30+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "d43e29937ce01c09",
+      "da214af66721987e",
+      "b46eb9642c5f682b",
+      "59ef8ca0df99c5a7",
+      "04536cc900bb72b6"
+    ],
+    "links": [
+      {
+        "candidate_id": "d43e29937ce01c09",
+        "title": "Michael Jackson’s Jacket From “Thriller” Music Video Sold For $13.3 Million - mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHZfYm9QeklqQ3oweGNHb1VRR0Fmckd2eUN6UTZxQjhVd21YMDI3S3dNa1RNU3otNXpqVkFPOWs3bWt1aHpPaTkwMHcwQVdyc2dIai1uR3R0UUtPUC1lLW15TnhtaXV3N3JzakRXTW1tT0RlQlR5MGZadWNsS2ZYbzVUa0lIdXNvb2tlekJoNTkycTF3Y21hMGc3X3d4bTBKNG42WVZEVWdUTDZwbjNYUFl30gG3AUFVX3lxTFA4NXhxTzdLTDRKbFVBcUdmbnI5eks0ZUFkdjF4U01WbndHUVJiNWlzV0otYTVsZlBEeEFib2Z4eVlyeGtJNmhpU1VSWWpOUlpEclVKMno2MnFTYm9UTkFDWlZXSUdEOWptMTVtZWlnSUlwX3ZjdXZpczhNc3p5UW9nTVdxMXRZZ0V3bW45MldYTzdWaEFrN1dSQ2toeFBsdzBzdWpuQ2RjVTRPYkZqeU1SY19UUkF1MA?oc=5",
+        "publisher_name": "mxdwn Music",
+        "publisher_url": "https://music.mxdwn.com",
+        "published_at": "2026-12-08T00:34:30+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "da214af66721987e",
+        "title": "Michael Jackson’s ‘Thriller’ jacket sells for record-breaking $13.3 million at auction - Entertainment Weekly",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd0I0TEpXM21SWHBTTHIxaG1zazh5V0N0UGhjMkVxUy1DdHZVN194RDlEX2NSaHFxdzJXWWxoWXo3Sk15TlZBTmViV3d4MHdwU0NLbVRNdFp5WTZPTktxZG05MWlPalVHRkgwRzV4N19qR3gwVU04UF9hd3Fpd0J0d2doZ2FpZWVGem83MFN0eV9fbUxXNWJETW9iaVpPdw?oc=5",
+        "publisher_name": "Entertainment Weekly",
+        "publisher_url": "https://ew.com",
+        "published_at": "2026-12-07T23:18:17+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "b46eb9642c5f682b",
+        "title": "Michael Jackson’s ‘Thriller’ Music Video Jacket Sells for $13.3 Million at Auction (Exclusive Details) - People.com",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUDVJazVkZVBJTW9xdUxfMkNTUWFNNjNXMGlIb1hCWXlQQlVXa2lIMkhUZ2tFTmlPQ2Y0Ty14SW1zTEhiRktWcXVjN0dMRTJPM1prbDdpUTFUR2o4VW1xRWdvQ1hSWTN5QU5DcU4tQmYxbWNWdnV0TnBlaHdMWVFqTTFRMFdEeTE3dzM2eFZSMGlCYWhDb2VFWktlWjFIb0RIN3FJSG83SXNreEpMd1hyYzlQWlZFaGM?oc=5",
+        "publisher_name": "People.com",
+        "publisher_url": "https://people.com",
+        "published_at": "2026-12-07T21:51:04+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "59ef8ca0df99c5a7",
+        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - WUSA9",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWXpvYW5QTWlCTW5wU0hyMFlBM3NTWWdsc0ZRUHJ2bkhxb0pRTnBubE1HZkhkU2tjaTFOOTN5QUI1WktTZkMyVDFxdzQ0Rjhiclg1c1Bvd01WbzZGLUV3YzlZa3VzaU53X09WTU9PNHAtYTFBTnlMaEVxUmI2VjE5RGF2VWhEanBwYVpxSEoxQU92bGk1QXFrNVI3UFF2RnRCUlQtdTcyQnpDcXd6NVZGXzNkb25CdjVzdEJZMExKS1A3ZjdBSFdWUjFkZ0FpMEEwaUNLaTZzZXNjZlFTMm9iWDRBSndtbHVl?oc=5",
+        "publisher_name": "WUSA9",
+        "publisher_url": "https://www.wusa9.com",
+        "published_at": "2026-12-07T19:20:00+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "04536cc900bb72b6",
+        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - KGW",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGpjMUpLSk1iQmdJX3VUbHBHYktOTF9EUmZtNnNTejFOSkY2bG9abXRPUllTS2dXdUc2MEZ6OFhTMVV6S1VtMDJ6aWluejRCMHd5aUhOMTBfWVVuV1lpREVDOHJMOWJtVlE4MXFQdlhaVjZLNlZiUGxSRXYxdFZUbi1wOWF4cFI2d2ozX214MUxEYmVjS29RN1NaNndyLXFRODBWVWF4XzFGOVpNOHZ1UjJ4b0hvSUt0VGZXMTRyVHdXSnRrZlJkcC1ZdkUwTUVET04wYk9BcDljSjZrTHgxZ1FqV1lwZw?oc=5",
+        "publisher_name": "KGW",
+        "publisher_url": "https://www.kgw.com",
+        "published_at": "2026-12-07T19:20:00+00:00",
+        "indicative_usd": 13300000
       }
     ]
   },
@@ -2511,16 +2491,16 @@
     ]
   },
   {
-    "group_id": "ccbe680c7289d450",
-    "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - WUSA9",
+    "group_id": "2ef6cb1bc84990d4",
+    "title": "In 2019, LeBron James' high school 'Chosen One' jersey sold for $187,500; five years later, it fetched a record $1.3 million at auction - Yahoo Sports",
     "category_hint": "other",
     "articles": 2,
     "publishers": 2,
     "indicative_usd_values": [
-      13300000
+      1300000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-07T19:20:00+00:00",
+    "last_publication_at": "2026-12-07T11:58:32+00:00",
     "priority": 2,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -2528,27 +2508,27 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "59ef8ca0df99c5a7",
-      "4bccfdb868a46485"
+      "a8fab7f852c68900",
+      "9e25797faeae5e9d"
     ],
     "links": [
       {
-        "candidate_id": "59ef8ca0df99c5a7",
-        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - WUSA9",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWXpvYW5QTWlCTW5wU0hyMFlBM3NTWWdsc0ZRUHJ2bkhxb0pRTnBubE1HZkhkU2tjaTFOOTN5QUI1WktTZkMyVDFxdzQ0Rjhiclg1c1Bvd01WbzZGLUV3YzlZa3VzaU53X09WTU9PNHAtYTFBTnlMaEVxUmI2VjE5RGF2VWhEanBwYVpxSEoxQU92bGk1QXFrNVI3UFF2RnRCUlQtdTcyQnpDcXd6NVZGXzNkb25CdjVzdEJZMExKS1A3ZjdBSFdWUjFkZ0FpMEEwaUNLaTZzZXNjZlFTMm9iWDRBSndtbHVl?oc=5",
-        "publisher_name": "WUSA9",
-        "publisher_url": "https://www.wusa9.com",
-        "published_at": "2026-12-07T19:20:00+00:00",
-        "indicative_usd": 13300000
+        "candidate_id": "a8fab7f852c68900",
+        "title": "In 2019, LeBron James' high school 'Chosen One' jersey sold for $187,500; five years later, it fetched a record $1.3 million at auction - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS05zWlBCNUg3TERmQ1h3dXQ0V0RPajFzUkVZU2hLWHFWSXh1M2JrbDY4Z21pdXlxT1ZyTGc3SWpLV3c3SHNueDNwcXJteUp4alg2TU4tbVpOdFFhN05ZTjJsZnNWRWw5aWNTUHFuWTBnanV1S1BtRVgzS19JdExJWG0yS0FuUkJJNkI1T014eGRQZnlfMHc?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-07T11:58:32+00:00",
+        "indicative_usd": 1300000
       },
       {
-        "candidate_id": "4bccfdb868a46485",
-        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzhmQ3pHYVNEUHh5ZW8xVWp2bWhpVW5nbkJFWUJjLVRlb3BBNTVOc0dFRUpDN2FkX3k1d3VhT3laS25IZXZsd2RUX1VORzBUbm9iOS1FR09XZVEyTU02NmhPaUllNEF4VnFLQzRnUmZPZzZicHZSdU5ZeGc2LXVoZWhMbkFfeW1od3YycXZXQQ?oc=5",
-        "publisher_name": "CNN",
-        "publisher_url": "https://www.cnn.com",
-        "published_at": "2026-12-07T16:26:22+00:00",
-        "indicative_usd": 13300000
+        "candidate_id": "9e25797faeae5e9d",
+        "title": "In 2019, LeBron James' high school 'Chosen One' jersey sold for $187,500; five years later, it fetched a record $1.3 million at auction - Athlon Sports",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcGxtNHAySHhFcDVZLWlyM3hCX25LWUtFSERjRXRLZUFsZ1FZRHJCYWxiY2VXV2EyZFFfQUFlNUtCX2tIakdCd1ljaUFEZTUxZzdtcGFxUk5WUEI4aVlxaVhaT3RCRnNaU21HTXpseHg4RURzbGsyay1qS3hrMk12TlBHQjVoSm1EWENyVGFtNk5YYnZTdGlVUkJCem5ueFdfSmNOU0xaOTdQNzR1SW5DWUg2SG1ZMURBQkcwV3JhbVJJUkZpdDdwNzR4dnN2WEExeG00ODhYcXU?oc=5",
+        "publisher_name": "Athlon Sports",
+        "publisher_url": "https://athlonsports.com",
+        "published_at": "2026-12-07T11:58:32+00:00",
+        "indicative_usd": 1300000
       }
     ]
   },
@@ -3903,92 +3883,6 @@
     ]
   },
   {
-    "group_id": "31ce74b86de7de8d",
-    "title": "Superman No.1 comic once stolen from Nicolas Cage sells for $22m - SMH.com.au",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      22000000,
-      26000000
-    ],
-    "amount_variation_pct": 15.4,
-    "last_publication_at": "2026-01-11T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Различающиеся суммы из публикаций — проверить округление и комиссию"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "5e033b333b60b875",
-      "19e12526a651ff24"
-    ],
-    "links": [
-      {
-        "candidate_id": "5e033b333b60b875",
-        "title": "Superman No.1 comic once stolen from Nicolas Cage sells for $22m - SMH.com.au",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlBGVWRaRDI0RjJjS2NsNXljTXpjV2xyZzFuSEg3aVpoTGY1TkZjR0pMeXQ5RExsd1lkUkpQd21TcE5ueWFPTGpheGNMRE9zSEtpMURYaDRKMFUtU2JKWjc3WFBFeXBqX19lQ0dkWkdEalhwbXhRanhjcGZxX1VJYjBGLWhLLUFWMUNxa1pzbHpTcDJFeVl3anN0bWdRMTNFMmc1T0RacXhjMFJqTFZVV0c5cVVzMGRJbFFQcTBQNGdCeGVsTUE?oc=5",
-        "publisher_name": "SMH.com.au",
-        "publisher_url": "https://www.smh.com.au",
-        "published_at": "2026-01-11T08:00:00+00:00",
-        "indicative_usd": 22000000
-      },
-      {
-        "candidate_id": "19e12526a651ff24",
-        "title": "Superman’s first comic, once stolen from Nicolas Cage, sells for $26m - Stuff",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUduZnNfZ0NnR1d4a0dpNFJ4SkMxSkJEQlU4UW0xN3UtZ1VLTEQ4WWVfYWY4d1RjX1QzX0x1X21vcEJRYmZtNWFUT0RvcU5NTFpKbVRIX19OUkluVVNtTnM5eHJuN1pIOTVMVnpHa1U3a3NCanBRYThONVRkMWdTcTE1Q0FDb0liaDRiaWRwbFQta3BVQjJNcVhZMDNUa0FlME1B?oc=5",
-        "publisher_name": "Stuff",
-        "publisher_url": "https://www.stuff.co.nz",
-        "published_at": "2026-01-11T08:00:00+00:00",
-        "indicative_usd": 26000000
-      }
-    ]
-  },
-  {
-    "group_id": "0d957b230944c012",
-    "title": "Rare comic introducing Superman sells for US$15m - Taipei Times",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      15000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-01-11T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "2f24e0222350048b",
-      "e87284b70de5f71e"
-    ],
-    "links": [
-      {
-        "candidate_id": "2f24e0222350048b",
-        "title": "Rare comic introducing Superman sells for US$15m - Taipei Times",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52YzZ0X1BvSTV4UEZTUFVpYjBpdWVTY1RXOGU1S2hRNHpUc3JfMTFaUGR2NE83S0pWMlZYMnRuOWJwUnpvd2Z2dW1iNTRzcFZidnRySU9qY3poQThlT09hTVdyQUdPLXpETGpwTjNTaWJDVElKWEVnSQ?oc=5",
-        "publisher_name": "Taipei Times",
-        "publisher_url": "https://www.taipeitimes.com",
-        "published_at": "2026-01-11T08:00:00+00:00",
-        "indicative_usd": 15000000
-      },
-      {
-        "candidate_id": "e87284b70de5f71e",
-        "title": "Rare copy of the comic book that introduced the world to Superman sells for $15 million - NBC New York",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFVGN0tfTmJlVXRoa2FHMUVhWmxnNFRuNzB3TkI0X2tZa2dEZEtTZFkyWXBwVDlEUVpRMFN5Nzh1U3k2WmxEYzVMRDltYjhfUm00ZFRsRFRSckRhbDF1RUdScXh5VU5wWjVSYWI0SDRlREMyNFB4VWtMa3d6VktsN0pCeUMzSVg1RGdpZE9QbUJDNGhnaW12REY1UV9rZGVDNTF0WjNzVFV5bmM1MVhMWWZyUWtCaVpoVmJscGRB0gHGAUFVX3lxTFBpcW11WkRoSnhvTlBSLWFtUDVKd3pwQ1A3ZWdiU0U2Mlp4bncxLWJ6WE5lelY1cnFRN3g1UHBoS0JfT1RYR0t0WFZOMFg4X0w5a1EwaS14M0FzeVg4ckJlZXlmZEF4ZVdFTTU1am0ydGhpS1YzNGdsOGFheDhZQ0laV1VjakJiQ3p5VkFNenZFS2w5WWtjMk9DVl9NM2MtbGpaZFdrcHF1U1VUUENnTk1oZmUtd3MzeTV0S3N1SEptcmlya2ZhQQ?oc=5",
-        "publisher_name": "NBC New York",
-        "publisher_url": "https://www.nbcnewyork.com",
-        "published_at": "2026-01-09T08:00:00+00:00",
-        "indicative_usd": 15000000
-      }
-    ]
-  },
-  {
     "group_id": "4f489c5c8d830247",
     "title": "Phillips Sell $77m Watches, Sets Asia Auction Record - IDEX Online",
     "category_hint": "watch",
@@ -4241,16 +4135,16 @@
     ]
   },
   {
-    "group_id": "0ce3ed1f338d4f15",
-    "title": "In 2019, LeBron James' high school 'Chosen One' jersey sold for $187,500; five years later, it fetched a record $1.3 million at auction - Yahoo Sports",
+    "group_id": "5cf6df8bd417a61e",
+    "title": "Michael Jackson’s ‘Thriller’ jacket sells for $13.3 million at Abu Dhabi auction - Peoples Gazette Nigeria",
     "category_hint": "other",
     "articles": 1,
     "publishers": 1,
     "indicative_usd_values": [
-      1300000
+      13300000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-07T11:58:32+00:00",
+    "last_publication_at": "2026-12-07T21:32:02+00:00",
     "priority": 1,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -4258,17 +4152,145 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "a8fab7f852c68900"
+      "9e8cda59107ad571"
     ],
     "links": [
       {
-        "candidate_id": "a8fab7f852c68900",
-        "title": "In 2019, LeBron James' high school 'Chosen One' jersey sold for $187,500; five years later, it fetched a record $1.3 million at auction - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS05zWlBCNUg3TERmQ1h3dXQ0V0RPajFzUkVZU2hLWHFWSXh1M2JrbDY4Z21pdXlxT1ZyTGc3SWpLV3c3SHNueDNwcXJteUp4alg2TU4tbVpOdFFhN05ZTjJsZnNWRWw5aWNTUHFuWTBnanV1S1BtRVgzS19JdExJWG0yS0FuUkJJNkI1T014eGRQZnlfMHc?oc=5",
-        "publisher_name": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "published_at": "2026-12-07T11:58:32+00:00",
-        "indicative_usd": 1300000
+        "candidate_id": "9e8cda59107ad571",
+        "title": "Michael Jackson’s ‘Thriller’ jacket sells for $13.3 million at Abu Dhabi auction - Peoples Gazette Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1gwTTNtNm1naVpURG9iUW0zTGxiNmN1MnhIaGx3RVBvRjQ2bGQzMDcyUGR4dDRzRlEtS0lmS3FvRktVMDNuTjF0ZFhiM2dWajFsQ0l2YVBKU0YxdzhscWpCSEpzNDVjd2hyVHB0cGZqb0tPTjlWZG9pYkZJb2FuTEZGdjhzZ2ozXzBDTEtMQ1VXaDI1UlluY0ZrZU5lemF6R0E?oc=5",
+        "publisher_name": "Peoples Gazette Nigeria",
+        "publisher_url": "https://gazettengr.com",
+        "published_at": "2026-12-07T21:32:02+00:00",
+        "indicative_usd": 13300000
+      }
+    ]
+  },
+  {
+    "group_id": "e4eb59a870b1925a",
+    "title": "Michael Jackson’s Thriller jacket sold for $13.3 million — Rolling Stone - UA.NEWS",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      13300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-07T21:29:13+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "dfc682b6e10a4fac"
+    ],
+    "links": [
+      {
+        "candidate_id": "dfc682b6e10a4fac",
+        "title": "Michael Jackson’s Thriller jacket sold for $13.3 million — Rolling Stone - UA.NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFwakdzRzBOSDZZVkZFOXZCOGl6dWk2NTZ6SFRpXzN6YU40YUZVNGhKM3NSaGJMbS00dlExaHFMdGNEOU9EQ0FtcWU3ZVVsLTFCVTBUS2p6cmx1UTVZMnRtMmhfdjVSdjUyVnU5RDllTUw3cnNmVGtsRV9JZEJORFJMendGLTR5U0Z0ZmlfaFZENXQtT2ZKbk50U2RBSHZlTWV1T0pYOFFkQmc?oc=5",
+        "publisher_name": "UA.NEWS",
+        "publisher_url": "https://ua.news",
+        "published_at": "2026-12-07T21:29:13+00:00",
+        "indicative_usd": 13300000
+      }
+    ]
+  },
+  {
+    "group_id": "c94570b5914ad06a",
+    "title": "Phillips Sets U.S. Watch Auction Record With $110 Million Sale - www.jckonline.com",
+    "category_hint": "watch",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      110000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-07T20:35:05+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "284fdf173c6f9b7a"
+    ],
+    "links": [
+      {
+        "candidate_id": "284fdf173c6f9b7a",
+        "title": "Phillips Sets U.S. Watch Auction Record With $110 Million Sale - www.jckonline.com",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGNwV2ZZQXFadUQ3MFhlUC02WFlmREdRdUFwQWVOLVMtZGJBNGxpQVNoNTY2VWVxbFJXT201VEd0Q0xuV3h2YkpqWFhWYlhEMUd1QVJhWjFETEdqemVGa2ZRMlktSHFldDU5TlRnUWZNRkNFc0Q0N1ZKM1VSYlJFekxjMA?oc=5",
+        "publisher_name": "www.jckonline.com",
+        "publisher_url": "https://www.jckonline.com",
+        "published_at": "2026-12-07T20:35:05+00:00",
+        "indicative_usd": 110000000
+      }
+    ]
+  },
+  {
+    "group_id": "665c86f11fd05a40",
+    "title": "Michael Jackson’s ‘Thriller’ Jacket Just Sold For $13.3 Million—And Broke A World Record - Forbes",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      13300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-07T19:21:59+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "3b1801882c75b269"
+    ],
+    "links": [
+      {
+        "candidate_id": "3b1801882c75b269",
+        "title": "Michael Jackson’s ‘Thriller’ Jacket Just Sold For $13.3 Million—And Broke A World Record - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOakRsMjBwWjQzQnpGdFA4Y0J3VkdxZ3hCcjN6d2NHaVd4elZnMy11M1lqOWtjSEt1QVBEUG5OQVR0NTZHZFR6ZHFVSnJNaExNUWtYY2xUUG1yQ2d1cmJYQ2ptdzV5ak9xYmhnOTBYaUpPakY4WDB3OFg1aGZLN21SRVVCR0haTDJ1VDBlZXhxTG0xbC1faDB0dFJ5WDFpdjFiQmFwOEVXOEl0YkhnSjlJY21nNERjQ3hjcU04a0xFcEdGdWZ0LWczOFFnN20tUUlldkJEYQ?oc=5",
+        "publisher_name": "Forbes",
+        "publisher_url": "https://www.forbes.com",
+        "published_at": "2026-12-07T19:21:59+00:00",
+        "indicative_usd": 13300000
+      }
+    ]
+  },
+  {
+    "group_id": "03d69d3b50f41dc5",
+    "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      13300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-07T16:26:22+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "4bccfdb868a46485"
+    ],
+    "links": [
+      {
+        "candidate_id": "4bccfdb868a46485",
+        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzhmQ3pHYVNEUHh5ZW8xVWp2bWhpVW5nbkJFWUJjLVRlb3BBNTVOc0dFRUpDN2FkX3k1d3VhT3laS25IZXZsd2RUX1VORzBUbm9iOS1FR09XZVEyTU02NmhPaUllNEF4VnFLQzRnUmZPZzZicHZSdU5ZeGc2LXVoZWhMbkFfeW1od3YycXZXQQ?oc=5",
+        "publisher_name": "CNN",
+        "publisher_url": "https://www.cnn.com",
+        "published_at": "2026-12-07T16:26:22+00:00",
+        "indicative_usd": 13300000
       }
     ]
   },
@@ -4333,6 +4355,38 @@
         "publisher_url": "https://sports.yahoo.com",
         "published_at": "2026-12-06T00:10:00+00:00",
         "indicative_usd": 900000
+      }
+    ]
+  },
+  {
+    "group_id": "3b13f5720a2b7173",
+    "title": "In 2024, Freddie Freeman hit a walk-off grand slam in Game 1 of the World Series; seven weeks later, the ball sold for $1.56 million at auction - Athlon Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1560000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-05T23:55:54+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "30cad1ac8bf350f4"
+    ],
+    "links": [
+      {
+        "candidate_id": "30cad1ac8bf350f4",
+        "title": "In 2024, Freddie Freeman hit a walk-off grand slam in Game 1 of the World Series; seven weeks later, the ball sold for $1.56 million at auction - Athlon Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdG9NRjVuMEhsNUFaYnRPaklfb3BMaTRiNWQyTVhlN2tJbkkxRzFqamVfeEdyRGRoUUl6Rm5xbm5CMTlLWDBsd1dTOGstRjMzVEl6dWRsVThBVmNiSjdTYnNrVjc3ZDF6VXltbHRSNlFoSjY2R3lXODUwYkhEWGc0c1h1NzBUeGlHa2JlZjhMc3VEUTYwRWZGd1doMHZydjNfb2Rr?oc=5",
+        "publisher_name": "Athlon Sports",
+        "publisher_url": "https://athlonsports.com",
+        "published_at": "2026-12-05T23:55:54+00:00",
+        "indicative_usd": 1560000
       }
     ]
   },
@@ -11709,6 +11763,38 @@
         "publisher_url": "https://www.smithsonianmag.com",
         "published_at": "2026-01-12T08:00:00+00:00",
         "indicative_usd": 3200000
+      }
+    ]
+  },
+  {
+    "group_id": "14a15828a896b99f",
+    "title": "Cage's Stolen Superman Comic Fetches $15M Record - 조선일보",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      15000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-01-12T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "021cabced8965c27"
+    ],
+    "links": [
+      {
+        "candidate_id": "021cabced8965c27",
+        "title": "Cage's Stolen Superman Comic Fetches $15M Record - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnBuMDhMNjdoWDFhYk9IWVNsS1NQU0NfRlUxbUR2WXpqejU5a1pfaE5WVGpxeHV6TG5PVmUyT0NyWnpXZnNEc280ZE9YMFV1cDI0b1hQZmFzV0w0eWlnMC1OSDZHWTNBd0hBYjV6ZmhkenpSMEJQQzV5MUtEOTBPYmlpWEg?oc=5",
+        "publisher_name": "조선일보",
+        "publisher_url": "https://www.chosun.com",
+        "published_at": "2026-01-12T08:00:00+00:00",
+        "indicative_usd": 15000000
       }
     ]
   },
