@@ -518,6 +518,109 @@
     ]
   },
   {
+    "group_id": "fa3961325c8eb40a",
+    "title": "Michael Jackson's iconic 'Thriller' jacket sells for record-breaking $13.3 million - Pulse Ghana",
+    "category_hint": "other",
+    "articles": 8,
+    "publishers": 8,
+    "indicative_usd_values": [
+      13000000,
+      13300000
+    ],
+    "amount_variation_pct": 2.3,
+    "last_publication_at": "2026-12-08T11:56:46+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "286ba61e142c2077",
+      "abf0b546a48a5710",
+      "1069b9237df94e18",
+      "da214af66721987e",
+      "59ef8ca0df99c5a7",
+      "374325485351bbe3",
+      "04536cc900bb72b6",
+      "4bccfdb868a46485"
+    ],
+    "links": [
+      {
+        "candidate_id": "286ba61e142c2077",
+        "title": "Michael Jackson's iconic 'Thriller' jacket sells for record-breaking $13.3 million - Pulse Ghana",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjgzSTg1VURSU20xS2h2MVIxY3BBdU9KNmRIV2RCWkhEUkVOSmRUYW8tZjJDX3BXLXc3Mjhxdnh3cXIybGZrM19GRkxFa2p5X3hiUU9EclZINjNmd1I4bVFCVjNUWFZhZTJ4N1NIem1BZEwxa1VuOHhzdWt3Y21lbFR2RVF4Z1NfRFM3ZXFHTHhjbnV1SkJzOVBHSnZ5NlFLQmZrZVhhZDYwSjB3?oc=5",
+        "publisher_name": "Pulse Ghana",
+        "publisher_url": "https://www.pulse.com.gh",
+        "published_at": "2026-12-08T11:56:46+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "abf0b546a48a5710",
+        "title": "Michael Jackson’s iconic red ‘Thriller’ jacket sold for $13.3 million at Abu Dhabi auction - ThePrint",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajJITnI0eHBNT0NvUE5STnZQUExMYy1XWG95S3JSWjh0NTNNcU12SEVuc2FoN0w4MGc1ZmVNSV9wYkpGVUFvRmVRSzRhWUpRS3VhRXFmSXBRX2VfTV9lek16S0plbnk5N2p0V1NyMGs1Y3Vjb2Rva0tkdGFEN3pZcUpoREF6S29NcHBUWDdScDFtelBVUWJJNzVTcnJfck5laTJNbmlzR3VWc0xvS1NV0gG0AUFVX3lxTE5RUFM2bjctdVpGS3hzR00tT25HYmRvOFRLYm5GUDlIY19TV0hSRm8tM3BFNmp3V0lTdzBXUXM2SEZnaDlHM2VGQ1dnd1NEamJpelR1U1dPSzlEeXo5anJWaWFsMmsxZDRVdDBDWUdFdUFYZjZrMTJuRFZFNzRSUm81N0JXSTIxdWE4OEU0dkJVTE1NbWtxZUR0b01RRVpQa3RXVktZUklYbHVwMklBQ3U4QkM5ZA?oc=5",
+        "publisher_name": "ThePrint",
+        "publisher_url": "https://theprint.in",
+        "published_at": "2026-12-08T07:08:51+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "1069b9237df94e18",
+        "title": "Michael Jackson’s ‘Thriller’ Jacket Sells for More Than $13 Million - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Y1hiZ3RQcHgzVWFfem5LNnFZMXR0cmtlanhNYXFtMnkySEpGOWlFRkY0U19sU3pySk9UZlVMeFFTdzBKY2RfeE8tWWtnSzA3QzRYdWdrUE5zVUFJTE5tS0pHWkJGc096dzBTemdNLWcwTkpvTFFackZKMkNaN3M?oc=5",
+        "publisher_name": "The New York Times",
+        "publisher_url": "https://www.nytimes.com",
+        "published_at": "2026-12-08T01:52:40+00:00",
+        "indicative_usd": 13000000
+      },
+      {
+        "candidate_id": "da214af66721987e",
+        "title": "Michael Jackson’s ‘Thriller’ jacket sells for record-breaking $13.3 million at auction - Entertainment Weekly",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd0I0TEpXM21SWHBTTHIxaG1zazh5V0N0UGhjMkVxUy1DdHZVN194RDlEX2NSaHFxdzJXWWxoWXo3Sk15TlZBTmViV3d4MHdwU0NLbVRNdFp5WTZPTktxZG05MWlPalVHRkgwRzV4N19qR3gwVU04UF9hd3Fpd0J0d2doZ2FpZWVGem83MFN0eV9fbUxXNWJETW9iaVpPdw?oc=5",
+        "publisher_name": "Entertainment Weekly",
+        "publisher_url": "https://ew.com",
+        "published_at": "2026-12-07T23:18:17+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "59ef8ca0df99c5a7",
+        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - WUSA9",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWXpvYW5QTWlCTW5wU0hyMFlBM3NTWWdsc0ZRUHJ2bkhxb0pRTnBubE1HZkhkU2tjaTFOOTN5QUI1WktTZkMyVDFxdzQ0Rjhiclg1c1Bvd01WbzZGLUV3YzlZa3VzaU53X09WTU9PNHAtYTFBTnlMaEVxUmI2VjE5RGF2VWhEanBwYVpxSEoxQU92bGk1QXFrNVI3UFF2RnRCUlQtdTcyQnpDcXd6NVZGXzNkb25CdjVzdEJZMExKS1A3ZjdBSFdWUjFkZ0FpMEEwaUNLaTZzZXNjZlFTMm9iWDRBSndtbHVl?oc=5",
+        "publisher_name": "WUSA9",
+        "publisher_url": "https://www.wusa9.com",
+        "published_at": "2026-12-07T19:20:00+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "374325485351bbe3",
+        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - WHAS11",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX1RPYlBHVzY5dVB4N3JhSjRWWHd5NWdLZlNvZVQ1YUtfSWcxa3NzZFZBaFEyd1dNMHRuNWNoendqMVFoZ3ltY2hGNVJCNVgtV2t4RjZaVFlHTXNiX2VOSncyNmpkdFZRWnkzdmsyRUMtVXJBWkd1Ql9wbUg2QUQ5UWM2TFRQUmZMWmNRbmMzdkU0VE1sbjRXaExNVU03SVBhdU5FSFhUYVhiZlRZSjMyQlE1czlZYUZUOWcySXlGRkF0RWFlTkc4SWVyeFdnc1BIRGNkTUpkM2NvQ0pxVEI2cWgtLXhlQXBScXc?oc=5",
+        "publisher_name": "WHAS11",
+        "publisher_url": "https://www.whas11.com",
+        "published_at": "2026-12-07T19:20:00+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "04536cc900bb72b6",
+        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - KGW",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGpjMUpLSk1iQmdJX3VUbHBHYktOTF9EUmZtNnNTejFOSkY2bG9abXRPUllTS2dXdUc2MEZ6OFhTMVV6S1VtMDJ6aWluejRCMHd5aUhOMTBfWVVuV1lpREVDOHJMOWJtVlE4MXFQdlhaVjZLNlZiUGxSRXYxdFZUbi1wOWF4cFI2d2ozX214MUxEYmVjS29RN1NaNndyLXFRODBWVWF4XzFGOVpNOHZ1UjJ4b0hvSUt0VGZXMTRyVHdXSnRrZlJkcC1ZdkUwTUVET04wYk9BcDljSjZrTHgxZ1FqV1lwZw?oc=5",
+        "publisher_name": "KGW",
+        "publisher_url": "https://www.kgw.com",
+        "published_at": "2026-12-07T19:20:00+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "4bccfdb868a46485",
+        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzhmQ3pHYVNEUHh5ZW8xVWp2bWhpVW5nbkJFWUJjLVRlb3BBNTVOc0dFRUpDN2FkX3k1d3VhT3laS25IZXZsd2RUX1VORzBUbm9iOS1FR09XZVEyTU02NmhPaUllNEF4VnFLQzRnUmZPZzZicHZSdU5ZeGc2LXVoZWhMbkFfeW1od3YycXZXQQ?oc=5",
+        "publisher_name": "CNN",
+        "publisher_url": "https://www.cnn.com",
+        "published_at": "2026-12-07T16:26:22+00:00",
+        "indicative_usd": 13300000
+      }
+    ]
+  },
+  {
     "group_id": "dbc00a30d0925b0d",
     "title": "Silver soup dish smashes records and sells for almost $16 million at auction - NBC10 Philadelphia",
     "category_hint": "other",
@@ -893,88 +996,6 @@
         "publisher_url": "https://www.cbsnews.com",
         "published_at": "2026-07-14T07:00:00+00:00",
         "indicative_usd": 50100000
-      }
-    ]
-  },
-  {
-    "group_id": "67290ac437fa9baf",
-    "title": "Michael Jackson’s Jacket From “Thriller” Music Video Sold For $13.3 Million - mxdwn Music",
-    "category_hint": "other",
-    "articles": 6,
-    "publishers": 6,
-    "indicative_usd_values": [
-      13300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-08T00:34:30+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "d43e29937ce01c09",
-      "da214af66721987e",
-      "b46eb9642c5f682b",
-      "59ef8ca0df99c5a7",
-      "374325485351bbe3",
-      "04536cc900bb72b6"
-    ],
-    "links": [
-      {
-        "candidate_id": "d43e29937ce01c09",
-        "title": "Michael Jackson’s Jacket From “Thriller” Music Video Sold For $13.3 Million - mxdwn Music",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHZfYm9QeklqQ3oweGNHb1VRR0Fmckd2eUN6UTZxQjhVd21YMDI3S3dNa1RNU3otNXpqVkFPOWs3bWt1aHpPaTkwMHcwQVdyc2dIai1uR3R0UUtPUC1lLW15TnhtaXV3N3JzakRXTW1tT0RlQlR5MGZadWNsS2ZYbzVUa0lIdXNvb2tlekJoNTkycTF3Y21hMGc3X3d4bTBKNG42WVZEVWdUTDZwbjNYUFl30gG3AUFVX3lxTFA4NXhxTzdLTDRKbFVBcUdmbnI5eks0ZUFkdjF4U01WbndHUVJiNWlzV0otYTVsZlBEeEFib2Z4eVlyeGtJNmhpU1VSWWpOUlpEclVKMno2MnFTYm9UTkFDWlZXSUdEOWptMTVtZWlnSUlwX3ZjdXZpczhNc3p5UW9nTVdxMXRZZ0V3bW45MldYTzdWaEFrN1dSQ2toeFBsdzBzdWpuQ2RjVTRPYkZqeU1SY19UUkF1MA?oc=5",
-        "publisher_name": "mxdwn Music",
-        "publisher_url": "https://music.mxdwn.com",
-        "published_at": "2026-12-08T00:34:30+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "da214af66721987e",
-        "title": "Michael Jackson’s ‘Thriller’ jacket sells for record-breaking $13.3 million at auction - Entertainment Weekly",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd0I0TEpXM21SWHBTTHIxaG1zazh5V0N0UGhjMkVxUy1DdHZVN194RDlEX2NSaHFxdzJXWWxoWXo3Sk15TlZBTmViV3d4MHdwU0NLbVRNdFp5WTZPTktxZG05MWlPalVHRkgwRzV4N19qR3gwVU04UF9hd3Fpd0J0d2doZ2FpZWVGem83MFN0eV9fbUxXNWJETW9iaVpPdw?oc=5",
-        "publisher_name": "Entertainment Weekly",
-        "publisher_url": "https://ew.com",
-        "published_at": "2026-12-07T23:18:17+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "b46eb9642c5f682b",
-        "title": "Michael Jackson’s ‘Thriller’ Music Video Jacket Sells for $13.3 Million at Auction (Exclusive Details) - People.com",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUDVJazVkZVBJTW9xdUxfMkNTUWFNNjNXMGlIb1hCWXlQQlVXa2lIMkhUZ2tFTmlPQ2Y0Ty14SW1zTEhiRktWcXVjN0dMRTJPM1prbDdpUTFUR2o4VW1xRWdvQ1hSWTN5QU5DcU4tQmYxbWNWdnV0TnBlaHdMWVFqTTFRMFdEeTE3dzM2eFZSMGlCYWhDb2VFWktlWjFIb0RIN3FJSG83SXNreEpMd1hyYzlQWlZFaGM?oc=5",
-        "publisher_name": "People.com",
-        "publisher_url": "https://people.com",
-        "published_at": "2026-12-07T21:51:04+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "59ef8ca0df99c5a7",
-        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - WUSA9",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWXpvYW5QTWlCTW5wU0hyMFlBM3NTWWdsc0ZRUHJ2bkhxb0pRTnBubE1HZkhkU2tjaTFOOTN5QUI1WktTZkMyVDFxdzQ0Rjhiclg1c1Bvd01WbzZGLUV3YzlZa3VzaU53X09WTU9PNHAtYTFBTnlMaEVxUmI2VjE5RGF2VWhEanBwYVpxSEoxQU92bGk1QXFrNVI3UFF2RnRCUlQtdTcyQnpDcXd6NVZGXzNkb25CdjVzdEJZMExKS1A3ZjdBSFdWUjFkZ0FpMEEwaUNLaTZzZXNjZlFTMm9iWDRBSndtbHVl?oc=5",
-        "publisher_name": "WUSA9",
-        "publisher_url": "https://www.wusa9.com",
-        "published_at": "2026-12-07T19:20:00+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "374325485351bbe3",
-        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - WHAS11",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX1RPYlBHVzY5dVB4N3JhSjRWWHd5NWdLZlNvZVQ1YUtfSWcxa3NzZFZBaFEyd1dNMHRuNWNoendqMVFoZ3ltY2hGNVJCNVgtV2t4RjZaVFlHTXNiX2VOSncyNmpkdFZRWnkzdmsyRUMtVXJBWkd1Ql9wbUg2QUQ5UWM2TFRQUmZMWmNRbmMzdkU0VE1sbjRXaExNVU03SVBhdU5FSFhUYVhiZlRZSjMyQlE1czlZYUZUOWcySXlGRkF0RWFlTkc4SWVyeFdnc1BIRGNkTUpkM2NvQ0pxVEI2cWgtLXhlQXBScXc?oc=5",
-        "publisher_name": "WHAS11",
-        "publisher_url": "https://www.whas11.com",
-        "published_at": "2026-12-07T19:20:00+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "04536cc900bb72b6",
-        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - KGW",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGpjMUpLSk1iQmdJX3VUbHBHYktOTF9EUmZtNnNTejFOSkY2bG9abXRPUllTS2dXdUc2MEZ6OFhTMVV6S1VtMDJ6aWluejRCMHd5aUhOMTBfWVVuV1lpREVDOHJMOWJtVlE4MXFQdlhaVjZLNlZiUGxSRXYxdFZUbi1wOWF4cFI2d2ozX214MUxEYmVjS29RN1NaNndyLXFRODBWVWF4XzFGOVpNOHZ1UjJ4b0hvSUt0VGZXMTRyVHdXSnRrZlJkcC1ZdkUwTUVET04wYk9BcDljSjZrTHgxZ1FqV1lwZw?oc=5",
-        "publisher_name": "KGW",
-        "publisher_url": "https://www.kgw.com",
-        "published_at": "2026-12-07T19:20:00+00:00",
-        "indicative_usd": 13300000
       }
     ]
   },
@@ -1422,79 +1443,6 @@
     ]
   },
   {
-    "group_id": "776b24574365c8dc",
-    "title": "Logan Paul’s ultra-rare Pikachu Illustrator Pokémon card just sold for a jaw-dropping $16.5 million at auction - 107.5 Kool FM",
-    "category_hint": "other",
-    "articles": 5,
-    "publishers": 5,
-    "indicative_usd_values": [
-      16490000,
-      16500000
-    ],
-    "amount_variation_pct": 0.1,
-    "last_publication_at": "2026-02-18T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "492993966cc406a8",
-      "e4f4006733a04d02",
-      "6156864411b8eb8f",
-      "3fe9fa5fbc56d4a2",
-      "efb6daa08b18f905"
-    ],
-    "links": [
-      {
-        "candidate_id": "492993966cc406a8",
-        "title": "Logan Paul’s ultra-rare Pikachu Illustrator Pokémon card just sold for a jaw-dropping $16.5 million at auction - 107.5 Kool FM",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtVW1rZE1oUVB3TmRuN3FLanZ1ZXF3VktVUXNOOU1kc0R5X0Nad1pEQTFWaHo5N0ZDWTlEeFI0cUV6LTRFUUlMSlNoLWxmY2FwWnJacnN0d3lJc1A2YktwVWJBY0gyMjU3cXZZdUVwQ3dVQVBBRDVN?oc=5",
-        "publisher_name": "107.5 Kool FM",
-        "publisher_url": "https://1075koolfm.com",
-        "published_at": "2026-02-18T08:00:00+00:00",
-        "indicative_usd": 16500000
-      },
-      {
-        "candidate_id": "e4f4006733a04d02",
-        "title": "Logan Paul’s Pikachu Illustrator Sells for Record $16.49 Million - Antique Trader",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQemQzMHc4bmJLYUp4STM1eEllWkdydnVWaGFrX1piejdZdk1PMWhLckhZM3hvZFo3ck5QaVAzZmZmRVhyOTM1WU1MdzFlWk9SSTZGWjN6V054RVF2Z3pzS1kwa3RRYnpWbXBBUWJHMlptWWxRNlExXzBvNE9MNzM4alA4ZXlOTGo0Ukk5aTh3eFBDUkE0aWdF?oc=5",
-        "publisher_name": "Antique Trader",
-        "publisher_url": "https://www.antiquetrader.com",
-        "published_at": "2026-02-17T08:00:00+00:00",
-        "indicative_usd": 16490000
-      },
-      {
-        "candidate_id": "6156864411b8eb8f",
-        "title": "Logan Paul’s rare Pokemon card sells for record $16.49M at N.J. auction house - NJ.com",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHF2VFpxc285QlJmdUhqckhtaGoyTEZEN0tjYzZSTjMyOVBURzI0UENkWFU5eFlDN0dHek56ZDFmTVJkNVh5d2docm4yT2tlVGU5TVBpZHVpd2pwcGFUTWpfQmkxbDJVU3JJd1NWbWVBeTdYb1FIVzBUTVBqbVpxV0U1YkRBdjltQ0NVX1dwWG94bzdCZEVqZURodUVYU05HNnZvbk1QRHg2VzE5ZTlqYQ?oc=5",
-        "publisher_name": "NJ.com",
-        "publisher_url": "",
-        "published_at": "2026-02-17T08:00:00+00:00",
-        "indicative_usd": 16490000
-      },
-      {
-        "candidate_id": "3fe9fa5fbc56d4a2",
-        "title": "Logan Paul’s rare Pokemon card sells for record $16.49M at N.J. auction house - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNazkzcWhpcmw2dThIZU1nekljS19uMFlMNUNPblFNWlcyYm1DUUpSZkZjcGJWbUZNY3I4bmlfRUJtcW9sc3ZxOWU0ZjJkdFZqWENIQjRZa1cycDBvdnhZeVh1SGdfcmRwYmJJRm01RmRTS2FvNmxTOUh6ZXNsRU0yeEpoX200ckpPTE5KR2QwY1RTdFpnSTNBVUM3enlMZGs?oc=5",
-        "publisher_name": "Yahoo",
-        "publisher_url": "https://www.yahoo.com",
-        "published_at": "2026-02-17T08:00:00+00:00",
-        "indicative_usd": 16490000
-      },
-      {
-        "candidate_id": "efb6daa08b18f905",
-        "title": "Logan Paul’s Pikachu Illustrator Pokémon card sells for record $16.5M at auction - AP News",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2l1SnhtVkVFTHdvekFrMXJzM0pBZkh2ZEhiSmdUVTU3d2hFSG12UE5MQ1liRFJGZGF3RGx4ZURZTktuWFROcjNhMmh5TkVpaFJpNTRNeWY1anhEX2k1SF9aSXBoNkhBM0dpY1JtVVdha3VMcklzaHBBelVvSzhCY2taUmxrSjhYemh1TUJsengwOVBpeUQ1Yw?oc=5",
-        "publisher_name": "AP News",
-        "publisher_url": "",
-        "published_at": "2026-02-16T08:00:00+00:00",
-        "indicative_usd": 16500000
-      }
-    ]
-  },
-  {
     "group_id": "7b8acf46dad6a0f0",
     "title": "Van Gogh painting sells for record $190.4 million after Nazi-era restitution dispute resolved - The Jerusalem Post",
     "category_hint": "art",
@@ -1866,6 +1814,69 @@
         "publisher_url": "https://www.yahoo.com",
         "published_at": "2026-06-15T07:00:00+00:00",
         "indicative_usd": 3000000
+      }
+    ]
+  },
+  {
+    "group_id": "2bdfbe554018d997",
+    "title": "Logan Paul’s ultra-rare Pikachu Illustrator Pokémon card just sold for a jaw-dropping $16.5 million at auction - 107.5 Kool FM",
+    "category_hint": "other",
+    "articles": 4,
+    "publishers": 4,
+    "indicative_usd_values": [
+      16490000,
+      16500000
+    ],
+    "amount_variation_pct": 0.1,
+    "last_publication_at": "2026-02-18T08:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "492993966cc406a8",
+      "e4f4006733a04d02",
+      "6156864411b8eb8f",
+      "3fe9fa5fbc56d4a2"
+    ],
+    "links": [
+      {
+        "candidate_id": "492993966cc406a8",
+        "title": "Logan Paul’s ultra-rare Pikachu Illustrator Pokémon card just sold for a jaw-dropping $16.5 million at auction - 107.5 Kool FM",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtVW1rZE1oUVB3TmRuN3FLanZ1ZXF3VktVUXNOOU1kc0R5X0Nad1pEQTFWaHo5N0ZDWTlEeFI0cUV6LTRFUUlMSlNoLWxmY2FwWnJacnN0d3lJc1A2YktwVWJBY0gyMjU3cXZZdUVwQ3dVQVBBRDVN?oc=5",
+        "publisher_name": "107.5 Kool FM",
+        "publisher_url": "https://1075koolfm.com",
+        "published_at": "2026-02-18T08:00:00+00:00",
+        "indicative_usd": 16500000
+      },
+      {
+        "candidate_id": "e4f4006733a04d02",
+        "title": "Logan Paul’s Pikachu Illustrator Sells for Record $16.49 Million - Antique Trader",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQemQzMHc4bmJLYUp4STM1eEllWkdydnVWaGFrX1piejdZdk1PMWhLckhZM3hvZFo3ck5QaVAzZmZmRVhyOTM1WU1MdzFlWk9SSTZGWjN6V054RVF2Z3pzS1kwa3RRYnpWbXBBUWJHMlptWWxRNlExXzBvNE9MNzM4alA4ZXlOTGo0Ukk5aTh3eFBDUkE0aWdF?oc=5",
+        "publisher_name": "Antique Trader",
+        "publisher_url": "https://www.antiquetrader.com",
+        "published_at": "2026-02-17T08:00:00+00:00",
+        "indicative_usd": 16490000
+      },
+      {
+        "candidate_id": "6156864411b8eb8f",
+        "title": "Logan Paul’s rare Pokemon card sells for record $16.49M at N.J. auction house - NJ.com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHF2VFpxc285QlJmdUhqckhtaGoyTEZEN0tjYzZSTjMyOVBURzI0UENkWFU5eFlDN0dHek56ZDFmTVJkNVh5d2docm4yT2tlVGU5TVBpZHVpd2pwcGFUTWpfQmkxbDJVU3JJd1NWbWVBeTdYb1FIVzBUTVBqbVpxV0U1YkRBdjltQ0NVX1dwWG94bzdCZEVqZURodUVYU05HNnZvbk1QRHg2VzE5ZTlqYQ?oc=5",
+        "publisher_name": "NJ.com",
+        "publisher_url": "",
+        "published_at": "2026-02-17T08:00:00+00:00",
+        "indicative_usd": 16490000
+      },
+      {
+        "candidate_id": "3fe9fa5fbc56d4a2",
+        "title": "Logan Paul’s rare Pokemon card sells for record $16.49M at N.J. auction house - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNazkzcWhpcmw2dThIZU1nekljS19uMFlMNUNPblFNWlcyYm1DUUpSZkZjcGJWbUZNY3I4bmlfRUJtcW9sc3ZxOWU0ZjJkdFZqWENIQjRZa1cycDBvdnhZeVh1SGdfcmRwYmJJRm01RmRTS2FvNmxTOUh6ZXNsRU0yeEpoX200ckpPTE5KR2QwY1RTdFpnSTNBVUM3enlMZGs?oc=5",
+        "publisher_name": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "published_at": "2026-02-17T08:00:00+00:00",
+        "indicative_usd": 16490000
       }
     ]
   },
@@ -2342,6 +2353,58 @@
     ]
   },
   {
+    "group_id": "5bea2b1a181b7c3f",
+    "title": "Luce, the first fully electric car produced by Ferrari, sold for a record $40 million in a charity sale on Saturday, setting a record for the most expensive new vehicle sold at an auction. - Facebook",
+    "category_hint": "cars",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      40000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-08-18T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "645a41c8612c91ea",
+      "f43a5ee14df7d4b3",
+      "64dab67d3061b300"
+    ],
+    "links": [
+      {
+        "candidate_id": "645a41c8612c91ea",
+        "title": "Luce, the first fully electric car produced by Ferrari, sold for a record $40 million in a charity sale on Saturday, setting a record for the most expensive new vehicle sold at an auction. - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUm0zNXJBN1NMalFnSGplYkhHVno3WEU2UUQxczlZODNqbWhtX1lTN1d0WlkwdURsRVh2aXp4YzdlRUFVOEZUWnZzNWVEMElibGpmU2Qxc3JiMm9sVWdPdWFmd3pUSDVQX2JHREU4eGs0dDh1SU9LTmdoS09zVmFHdzBiTmo3S3ZaOHZjMjJfNC10dFFXYXlZVE9FS3BEQ0NSU3RQZUFvc2swM0FaZG9CUzZ2MjdabUF1aXZWdy1WWVBSOG1adkg4Y2hVZUNLeF9Fdkt3WUFJanFOUQ?oc=5",
+        "publisher_name": "Facebook",
+        "publisher_url": "https://www.facebook.com",
+        "published_at": "2026-08-18T07:00:00+00:00",
+        "indicative_usd": 40000000
+      },
+      {
+        "candidate_id": "f43a5ee14df7d4b3",
+        "title": "Ferrari’s first electric car fetches record $40 million at Monterey auction - SiliconValley.com",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsRkxMWVloV1U5WDRlSUNmTDdQd1BOdDNaZUR6dXpxNXRocHZmWWFteGFNbE9ubnBCOVg3S084aUpqYkp0N2tCUW5PSWt1VGZPakZGX21pNHNSS0ZEZ0szcmE5ZDZjdjU3MGdRQ0Z3UVJ1LWct0gF6QVVfeXFMTlRLNDFSbjFjQlVOdXVTdi05Ri16VHM1aVhxSllhZ2I0VUYyaDZtTjZ3RFhhdk1mQnNFTGFoM3BNTU9nQ1p3cmdrcXNJcTFBR2FjY1pqOWc5YzRlQURuRDRPN1A5U0ZPbjgtejFQMmxBcTVCRjlsb2czdmc?oc=5",
+        "publisher_name": "SiliconValley.com",
+        "publisher_url": "https://www.siliconvalley.com",
+        "published_at": "2026-08-17T07:00:00+00:00",
+        "indicative_usd": 40000000
+      },
+      {
+        "candidate_id": "64dab67d3061b300",
+        "title": "Ferrari's first ever electric car sold for record $40m at auction - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPcWk5RWNDTzZic25ROWplSHJYSV9EOG1KZHZ0WXQxT3d0SUNjT2h4ZjhJRkh0a2JJTk5FTkFrLVhkNENzbHdJMHRIUEVLaV90aF9VV2dDRno3UQ?oc=5",
+        "publisher_name": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "published_at": "2026-08-17T07:00:00+00:00",
+        "indicative_usd": 40000000
+      }
+    ]
+  },
+  {
     "group_id": "62b1b1e65a98ae1d",
     "title": "Highest-Graded Super Mario Bros. Sells for Record $3 Million at Heritage’s June 12–13 Video Games... - Heritage Auctions",
     "category_hint": "other",
@@ -2497,6 +2560,90 @@
         "publisher_url": "https://www.independent.co.uk",
         "published_at": "2026-05-13T07:00:00+00:00",
         "indicative_usd": 17000000
+      }
+    ]
+  },
+  {
+    "group_id": "6e0ac220530d9c96",
+    "title": "Michael Jackson’s Jacket From “Thriller” Music Video Sold For $13.3 Million - mxdwn Music",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      13300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-08T00:34:30+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "d43e29937ce01c09",
+      "b46eb9642c5f682b"
+    ],
+    "links": [
+      {
+        "candidate_id": "d43e29937ce01c09",
+        "title": "Michael Jackson’s Jacket From “Thriller” Music Video Sold For $13.3 Million - mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHZfYm9QeklqQ3oweGNHb1VRR0Fmckd2eUN6UTZxQjhVd21YMDI3S3dNa1RNU3otNXpqVkFPOWs3bWt1aHpPaTkwMHcwQVdyc2dIai1uR3R0UUtPUC1lLW15TnhtaXV3N3JzakRXTW1tT0RlQlR5MGZadWNsS2ZYbzVUa0lIdXNvb2tlekJoNTkycTF3Y21hMGc3X3d4bTBKNG42WVZEVWdUTDZwbjNYUFl30gG3AUFVX3lxTFA4NXhxTzdLTDRKbFVBcUdmbnI5eks0ZUFkdjF4U01WbndHUVJiNWlzV0otYTVsZlBEeEFib2Z4eVlyeGtJNmhpU1VSWWpOUlpEclVKMno2MnFTYm9UTkFDWlZXSUdEOWptMTVtZWlnSUlwX3ZjdXZpczhNc3p5UW9nTVdxMXRZZ0V3bW45MldYTzdWaEFrN1dSQ2toeFBsdzBzdWpuQ2RjVTRPYkZqeU1SY19UUkF1MA?oc=5",
+        "publisher_name": "mxdwn Music",
+        "publisher_url": "https://music.mxdwn.com",
+        "published_at": "2026-12-08T00:34:30+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "b46eb9642c5f682b",
+        "title": "Michael Jackson’s ‘Thriller’ Music Video Jacket Sells for $13.3 Million at Auction (Exclusive Details) - People.com",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUDVJazVkZVBJTW9xdUxfMkNTUWFNNjNXMGlIb1hCWXlQQlVXa2lIMkhUZ2tFTmlPQ2Y0Ty14SW1zTEhiRktWcXVjN0dMRTJPM1prbDdpUTFUR2o4VW1xRWdvQ1hSWTN5QU5DcU4tQmYxbWNWdnV0TnBlaHdMWVFqTTFRMFdEeTE3dzM2eFZSMGlCYWhDb2VFWktlWjFIb0RIN3FJSG83SXNreEpMd1hyYzlQWlZFaGM?oc=5",
+        "publisher_name": "People.com",
+        "publisher_url": "https://people.com",
+        "published_at": "2026-12-07T21:51:04+00:00",
+        "indicative_usd": 13300000
+      }
+    ]
+  },
+  {
+    "group_id": "1abd3bae77cd78fc",
+    "title": "Phillips Sets U.S. Watch Auction Record With $110 Million Sale - www.jckonline.com",
+    "category_hint": "watch",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      110000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-07T20:35:05+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "284fdf173c6f9b7a",
+      "829165329c2baf7d"
+    ],
+    "links": [
+      {
+        "candidate_id": "284fdf173c6f9b7a",
+        "title": "Phillips Sets U.S. Watch Auction Record With $110 Million Sale - www.jckonline.com",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGNwV2ZZQXFadUQ3MFhlUC02WFlmREdRdUFwQWVOLVMtZGJBNGxpQVNoNTY2VWVxbFJXT201VEd0Q0xuV3h2YkpqWFhWYlhEMUd1QVJhWjFETEdqemVGa2ZRMlktSHFldDU5TlRnUWZNRkNFc0Q0N1ZKM1VSYlJFekxjMA?oc=5",
+        "publisher_name": "www.jckonline.com",
+        "publisher_url": "https://www.jckonline.com",
+        "published_at": "2026-12-07T20:35:05+00:00",
+        "indicative_usd": 110000000
+      },
+      {
+        "candidate_id": "829165329c2baf7d",
+        "title": "Phillips sets US watch auction record with $110m sale - Yahoo Life UK",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NSG1DRTgzWkdlX1pTMURvZFc5bnNubndhWjNWMVBURTdndV9DTGoyUzNIVl9taGh5a0lwNFMzeXZRZUhQVkVGZE02dUhVaHdBWWxrR1VIVUdSelNvV3VMVXlTR1VIVE1WWUVNRndfNm1Kc2NZTHlXdzM1Q2I?oc=5",
+        "publisher_name": "Yahoo Life UK",
+        "publisher_url": "https://uk.style.yahoo.com",
+        "published_at": "2026-12-07T18:36:30+00:00",
+        "indicative_usd": 110000000
       }
     ]
   },
@@ -3301,48 +3448,6 @@
     ]
   },
   {
-    "group_id": "ac21ad64b4e020c4",
-    "title": "Luce, the first fully electric car produced by Ferrari, sold for a record $40 million in a charity sale on Saturday, setting a record for the most expensive new vehicle sold at an auction. - Facebook",
-    "category_hint": "cars",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      40000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-18T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "645a41c8612c91ea",
-      "64dab67d3061b300"
-    ],
-    "links": [
-      {
-        "candidate_id": "645a41c8612c91ea",
-        "title": "Luce, the first fully electric car produced by Ferrari, sold for a record $40 million in a charity sale on Saturday, setting a record for the most expensive new vehicle sold at an auction. - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUm0zNXJBN1NMalFnSGplYkhHVno3WEU2UUQxczlZODNqbWhtX1lTN1d0WlkwdURsRVh2aXp4YzdlRUFVOEZUWnZzNWVEMElibGpmU2Qxc3JiMm9sVWdPdWFmd3pUSDVQX2JHREU4eGs0dDh1SU9LTmdoS09zVmFHdzBiTmo3S3ZaOHZjMjJfNC10dFFXYXlZVE9FS3BEQ0NSU3RQZUFvc2swM0FaZG9CUzZ2MjdabUF1aXZWdy1WWVBSOG1adkg4Y2hVZUNLeF9Fdkt3WUFJanFOUQ?oc=5",
-        "publisher_name": "Facebook",
-        "publisher_url": "https://www.facebook.com",
-        "published_at": "2026-08-18T07:00:00+00:00",
-        "indicative_usd": 40000000
-      },
-      {
-        "candidate_id": "64dab67d3061b300",
-        "title": "Ferrari's first ever electric car sold for record $40m at auction - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPcWk5RWNDTzZic25ROWplSHJYSV9EOG1KZHZ0WXQxT3d0SUNjT2h4ZjhJRkh0a2JJTk5FTkFrLVhkNENzbHdJMHRIUEVLaV90aF9VV2dDRno3UQ?oc=5",
-        "publisher_name": "BBC",
-        "publisher_url": "https://www.bbc.com",
-        "published_at": "2026-08-17T07:00:00+00:00",
-        "indicative_usd": 40000000
-      }
-    ]
-  },
-  {
     "group_id": "97631a02ec59e631",
     "title": "Brunson’s NBA Finals Jersey Sells for $1 Million at Sotheby’s - Bloomberg.com",
     "category_hint": "other",
@@ -4103,16 +4208,16 @@
     ]
   },
   {
-    "group_id": "d69504d6be5a0c57",
-    "title": "Old Masters achieves highest total for a sale in New York in more than a decade, Totaling $54,130,050 - Christie's Press",
+    "group_id": "2929ad9bf590c863",
+    "title": "Rare Ford GT Carbon Series Sells for Nearly $1 Million After Bidding Starts at a Penny - Yahoo Autos",
     "category_hint": "other",
-    "articles": 2,
+    "articles": 1,
     "publishers": 1,
     "indicative_usd_values": [
-      54130050
+      1000000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-04T08:00:00+00:00",
+    "last_publication_at": "2026-12-08T13:00:03+00:00",
     "priority": 1,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -4120,27 +4225,17 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "d0c622f7848becf9",
-      "5aceac698f80ce25"
+      "b6db2a7811f2a0a0"
     ],
     "links": [
       {
-        "candidate_id": "d0c622f7848becf9",
-        "title": "Old Masters achieves highest total for a sale in New York in more than a decade, Totaling $54,130,050 - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYmYtOUJwamV3ekwyUEZQLVcxOFJoeVlTYlpRalhoeEJYZzRwQUNveWVPdEo1MEVSNW12TEYxam85WHMxODZCUzlkb3QtNXphdlpkT0dBb3hPTmVQU1dlcEt2VWh0cHpkOU1UbGVmdGdIYU5MUTRGai1EQzBSQnlvbnBXdTVWVVUtRXZMNklMeUpYY21la0tfLVZKdWRqcGFVZEpiUjRFeWt6ajZ3am5GcjlkRFdqSXNMMVNMZTNFRFhPdk90?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "https://press.christies.com",
-        "published_at": "2026-02-04T08:00:00+00:00",
-        "indicative_usd": 54130050
-      },
-      {
-        "candidate_id": "5aceac698f80ce25",
-        "title": "Old Masters achieves highest total for a sale in New York in more than a decade, Totaling $54,130,050 - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdUFNVEVaNjlGUEpfZlpNcUpINjZhXzJNYmNJcGN6ckxWNW9CR2o3T01nb1BqcHdnRHZqMjVSV0Z1Y2NZR1BlYzNRZktuN3FpTHlyc0lkQnlpQlI2NDlNaTYtOHFqYkZXejh6X21GYXVzVzh4NlpPS3BwaDh3R0pLMlYxMU82Q2pYd3ZpenFWRWZUR3A3ZE91WTdUQ1FFUndtUl9OM3RaQm4tQkZlejZzTnFwcmJEVmw3UjB2UVlhenF2dW8?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "https://press.christies.com",
-        "published_at": "2026-02-04T08:00:00+00:00",
-        "indicative_usd": 54130050
+        "candidate_id": "b6db2a7811f2a0a0",
+        "title": "Rare Ford GT Carbon Series Sells for Nearly $1 Million After Bidding Starts at a Penny - Yahoo Autos",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUEtcW9QdTNUNXN2SzJPdDI0TW1BYXJmV1hhRENlTko2THVpT3ZMSXZrSllpTE1Ib1dmNng2SlZGUE5JcF96bGVZYWxWWFRvZGpaMEFuYldldllpLUtNRUlFSUZSdHdQTVVLajVQS0VZbWF4dWNfS1pUTzhGX3BaMDBQMmhSSWhLV2FTbVNTLU82TWM0TWliZkV1OWw?oc=5",
+        "publisher_name": "Yahoo Autos",
+        "publisher_url": "https://autos.yahoo.com",
+        "published_at": "2026-12-08T13:00:03+00:00",
+        "indicative_usd": 1000000
       }
     ]
   },
@@ -4241,38 +4336,6 @@
     ]
   },
   {
-    "group_id": "c94570b5914ad06a",
-    "title": "Phillips Sets U.S. Watch Auction Record With $110 Million Sale - www.jckonline.com",
-    "category_hint": "watch",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      110000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-07T20:35:05+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "284fdf173c6f9b7a"
-    ],
-    "links": [
-      {
-        "candidate_id": "284fdf173c6f9b7a",
-        "title": "Phillips Sets U.S. Watch Auction Record With $110 Million Sale - www.jckonline.com",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGNwV2ZZQXFadUQ3MFhlUC02WFlmREdRdUFwQWVOLVMtZGJBNGxpQVNoNTY2VWVxbFJXT201VEd0Q0xuV3h2YkpqWFhWYlhEMUd1QVJhWjFETEdqemVGa2ZRMlktSHFldDU5TlRnUWZNRkNFc0Q0N1ZKM1VSYlJFekxjMA?oc=5",
-        "publisher_name": "www.jckonline.com",
-        "publisher_url": "https://www.jckonline.com",
-        "published_at": "2026-12-07T20:35:05+00:00",
-        "indicative_usd": 110000000
-      }
-    ]
-  },
-  {
     "group_id": "665c86f11fd05a40",
     "title": "Michael Jackson’s ‘Thriller’ Jacket Just Sold For $13.3 Million—And Broke A World Record - Forbes",
     "category_hint": "other",
@@ -4333,38 +4396,6 @@
         "publisher_url": "https://www.artnews.com",
         "published_at": "2026-12-07T19:15:00+00:00",
         "indicative_usd": 110100000
-      }
-    ]
-  },
-  {
-    "group_id": "03d69d3b50f41dc5",
-    "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      13300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-07T16:26:22+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "4bccfdb868a46485"
-    ],
-    "links": [
-      {
-        "candidate_id": "4bccfdb868a46485",
-        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzhmQ3pHYVNEUHh5ZW8xVWp2bWhpVW5nbkJFWUJjLVRlb3BBNTVOc0dFRUpDN2FkX3k1d3VhT3laS25IZXZsd2RUX1VORzBUbm9iOS1FR09XZVEyTU02NmhPaUllNEF4VnFLQzRnUmZPZzZicHZSdU5ZeGc2LXVoZWhMbkFfeW1od3YycXZXQQ?oc=5",
-        "publisher_name": "CNN",
-        "publisher_url": "https://www.cnn.com",
-        "published_at": "2026-12-07T16:26:22+00:00",
-        "indicative_usd": 13300000
       }
     ]
   },
@@ -7573,6 +7604,38 @@
     ]
   },
   {
+    "group_id": "58e688ff6a75efdb",
+    "title": "1792 ‘half disme’ coin sells for $2.928 million at auction - WSB-TV",
+    "category_hint": "coins",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      2928000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-13T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "0e5f8cd919858ebe"
+    ],
+    "links": [
+      {
+        "candidate_id": "0e5f8cd919858ebe",
+        "title": "1792 ‘half disme’ coin sells for $2.928 million at auction - WSB-TV",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV2FQVzhqZlpHWUd5c0ltakR1S1lZQnpiYUFzQy1HSGdUWVZZa1gwZkRMNDFJdTJLS2lJTVpRRWhNMHV3Skd1ZkkwR29OZHFDTGVlaEg3bk5UZldTZldadFpEdEZpNkhtbWJMcTF5RzhCTFRKaVE2MG9ZVV9XbjB1RTItSHBfb2E2cHRLdlJRbzBxSFBTY0gwUUEtZWxIYktFcjRpaXRlNDV4c0FMTU45WNIBxAFBVV95cUxPYllhNktoSExESE1fdFNuOXNnUEhTOVpHT0tUMWpHN0QwLXNEME9waHhRZng4dWpIM2dWbVNOTkVfV3RlcXpMMTZNb0RHdE9DMW9pR2dKOHVMOGpsemdndnQzZGE0SWN6dk5qQk9BcWk3TnZkYTlhVVJid2xHdTZWNThNRzI2Q1VTdmk4Q1E1SjlMTmlWa0dBdDhwWUpfeVE2MlJnbDFMZ1lZM2ZRLVhlSjY1TTZUSlR2aDcyUHBSWk56RHJG?oc=5",
+        "publisher_name": "WSB-TV",
+        "publisher_url": "https://www.wsbtv.com",
+        "published_at": "2026-10-13T07:00:00+00:00",
+        "indicative_usd": 2928000
+      }
+    ]
+  },
+  {
     "group_id": "d53e64dcef261c1a",
     "title": "Historic 1792 Half Disme Brings Record $2.93 Million, Leads Heritage’s GACC Numismatic Auctions Above $19 Million - Heritage Auctions",
     "category_hint": "coins",
@@ -9428,6 +9491,38 @@
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OdU5sR3RBcHJPT0R2WHRYMV82OUk3LTQzVmZmd1dERnY2UUFkQWFxb2pjMElNRjFmYjl2WDhvazVXOUNlRE5xT3QwTTdBQmMxbVNqTUZkbTFieFhBWVFMZGxsNi1jeENrZU9QSjJxaHo3SU0?oc=5",
         "publisher_name": "South Dakota News Watch",
         "publisher_url": "https://www.sdnewswatch.org",
+        "published_at": "2026-07-14T07:00:00+00:00",
+        "indicative_usd": 50000000
+      }
+    ]
+  },
+  {
+    "group_id": "dda3d488a8b372ed",
+    "title": "T. rex 'Gus' sold at auction for record $50 million - upi",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      50000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-07-14T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "dd2a8a1e9e07f35e"
+    ],
+    "links": [
+      {
+        "candidate_id": "dd2a8a1e9e07f35e",
+        "title": "T. rex 'Gus' sold at auction for record $50 million - upi",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT2F0M1ZxNEhabkRWM1doYWVMTk84b3l3UGF4UmlRWjB3YUxlYmxxNEJtVlloQ1J4ZG0wZWtsU0ZSOVRzaUpnLUptVk9LV3dnNlF2cjRhbjRyOVdwa3FLTkF3X2s2emx5UHpFcVl1OEVZLWZ1clExT3o2NWRJYWxhR3ZQR3JPdU1xNGRiVWFlQnR2SWZfVURIVNIBngFBVV95cUxPZlh6WHA5TllpMTZ0YUxoLWVqUlJ4end6Vk5KYTZEelF4ZHJBUGJUb2N4TndZRHI5RDU3ZTVmYTdhSlpaYW1udGpYNzdpVFViRXdKbXVWTmk1SHVwWEk5bDBDdmZNU1FzNmZzUmhqLXZoT2I5RG1yRzUtSkt1UjVzNWYyTDVCSHkyR25kWnY0Xzd4YkZvQUg3Z1o2WngzZw?oc=5",
+        "publisher_name": "upi",
+        "publisher_url": "https://www.upi.com",
         "published_at": "2026-07-14T07:00:00+00:00",
         "indicative_usd": 50000000
       }
@@ -11611,168 +11706,6 @@
         "publisher_url": "",
         "published_at": "2026-02-17T08:00:00+00:00",
         "indicative_usd": 16400000
-      }
-    ]
-  },
-  {
-    "group_id": "2b26efd2ca140c1b",
-    "title": "Logan Paul Sells Pokémon Card at Auction for Record $16M and Throws in Diamond Necklace as Bonus - People.com",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      16000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-16T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "0dc7042d99dd3094"
-    ],
-    "links": [
-      {
-        "candidate_id": "0dc7042d99dd3094",
-        "title": "Logan Paul Sells Pokémon Card at Auction for Record $16M and Throws in Diamond Necklace as Bonus - People.com",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2tqam5FbjdTeG5ITFRXTFRZZTd1QzR4TkFraTlJZGtFUWoxQ1YyTHg2RUIwWjJEcFkzQTlDREExamZQZFVtQk5hSUtueWR2RTNnYlRLbHZtLW12YkxVdDQ1Nmdzd3A4RVFoRW9KTmd4NUpXbFFKLWNIMFJHaXRscDZITHhmMWZJbDNnOVhBWDNIZkVTR3IzYmJHMmVrN3cyd09OZlVrUUdPX25KLXhISmktcENkMEJwVFo0U0d2QQ?oc=5",
-        "publisher_name": "People.com",
-        "publisher_url": "https://people.com",
-        "published_at": "2026-02-16T08:00:00+00:00",
-        "indicative_usd": 16000000
-      }
-    ]
-  },
-  {
-    "group_id": "17d1f685a68eec77",
-    "title": "Rare 15th-Century Jewish Prayer Book With a Storied Past Sells for $6.4 Million - Artnet News",
-    "category_hint": "books",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      6400000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-10T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "80ee4f5ad7e46227"
-    ],
-    "links": [
-      {
-        "candidate_id": "80ee4f5ad7e46227",
-        "title": "Rare 15th-Century Jewish Prayer Book With a Storied Past Sells for $6.4 Million - Artnet News",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzRlUWctamVaaDJfbVpLNkpRdHFWRTZtYzNCbnN6XzZSVFItX1BEU2hNWnNKMXBhOG1Fb2hacVg2NjRiRjNRT3FYOExXX0JsUnlwLVk2OURFZnJ3eElPQjNHdElLTG9RS3QweE5ZWHcyX0QxX2dNaHozamFfUzlKb0dtRm5mZ2VtTHBBV0YtWdIBlwFBVV95cUxPdGVqZ0xCODNRSXd6em1lR0o3dzJvVWZ0Zml5WGwtenFMeDQ2djRVRC1vZlljMXNZUVBGSEw2cVVLd2JkUnVlYmJCb0tMM2dRTXlBYjdrLUhnS3A2dVo3RHNER3NtWlM0Uml2czNfLVJ5eEJyYzI5NmhpVGRrcTRVNzdzajJRZzl6Ql9SZXBvOVBpMllsNEJv?oc=5",
-        "publisher_name": "Artnet News",
-        "publisher_url": "https://news.artnet.com",
-        "published_at": "2026-02-10T08:00:00+00:00",
-        "indicative_usd": 6400000
-      }
-    ]
-  },
-  {
-    "group_id": "60ead7f4f989695f",
-    "title": "John Riggins’ MVP Jersey Sells for $470,000 to Pace Super Bowl Memorabilia Auction - Sports Collectors Daily",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      470000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-08T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Не указан адрес оригинального издателя"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "2b568448d17fb034"
-    ],
-    "links": [
-      {
-        "candidate_id": "2b568448d17fb034",
-        "title": "John Riggins’ MVP Jersey Sells for $470,000 to Pace Super Bowl Memorabilia Auction - Sports Collectors Daily",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSG1MNThiNXVXSmhWX0t2SGRWQnJvSm9zSlFBbG15Y1FnNll3V1B3MlBBWlVZb0VMX1NXUTFtYUJVNHlQY2lIT1p2S0pwazdPd3liWjZ1d2RNZFdFeWRONHc5dWVVZmh0VGs0dkx2Zm9NOUFDYktycGdEY0J6WHRNTkE0VkhQUU9zVXc?oc=5",
-        "publisher_name": "Sports Collectors Daily",
-        "publisher_url": "",
-        "published_at": "2026-02-08T08:00:00+00:00",
-        "indicative_usd": 470000
-      }
-    ]
-  },
-  {
-    "group_id": "754384c189fe99e1",
-    "title": "Batman and Superman comic books that originally sold for 10 cents go for $13M at auction - New York Post",
-    "category_hint": "books",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      13000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-06T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "df3637daf93fb462"
-    ],
-    "links": [
-      {
-        "candidate_id": "df3637daf93fb462",
-        "title": "Batman and Superman comic books that originally sold for 10 cents go for $13M at auction - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjB3Yi1xeFNlSDhyNDFOYmhtRk9UVGNqY2JQTzRxdjE2QUhJWXh4Y3NwV28zNTFPS1FHc3lFc3YzdElRdmp3NWRxV0JKUWJzZkxqOVkxdm1NemQyeURBNWZwbEZ2YkdzMjNudDhXU0s2a1BtWEpCZXFvVmp1SEJ0TXNlTkJWUFc5c2otekF3?oc=5",
-        "publisher_name": "New York Post",
-        "publisher_url": "https://nypost.com",
-        "published_at": "2026-02-06T08:00:00+00:00",
-        "indicative_usd": 13000000
-      }
-    ]
-  },
-  {
-    "group_id": "c740f91d9b0fa75a",
-    "title": "Rare Michelangelo Study for the Sistine Chapel, Newly Discovered by Christie's, Sells for $27.2M, An Artist Record at Auction - Christie's Press",
-    "category_hint": "art",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      27200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-05T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Не указан адрес оригинального издателя"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "f304a436413761d8"
-    ],
-    "links": [
-      {
-        "candidate_id": "f304a436413761d8",
-        "title": "Rare Michelangelo Study for the Sistine Chapel, Newly Discovered by Christie's, Sells for $27.2M, An Artist Record at Auction - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3dxVjBLbFNvTGUwNmpuanJwc2FnUUZNLW00MTNfZ2RUVTV6bTBPSkI0dVVpTHR6TXdUM0FvOXpKdV9hSFZiVHQxYUNRYlUtd19kNHRUTjBvcEV5TXo1WkNfT3pvQ25JdWxEMExOdU5zeHo3YjIzRWRkaS0ydXF1dUM0UWlRbFRVazE1V3MzaXFFRm5ucUlvd09hR2lkTTJSTGJ5alJnT3pIX19UUFJXdkdtZjQzaDRkdU5CZFAzc3lVYW5IYXhRZlIwRHl2eTBVYl9QZGZrRloyWmYyUzlmUA?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "",
-        "published_at": "2026-02-05T08:00:00+00:00",
-        "indicative_usd": 27200000
       }
     ]
   },
