@@ -230,17 +230,18 @@
     ]
   },
   {
-    "group_id": "5f82e23cf261a96d",
-    "title": "Michael Jackson’s Thriller jacket sells at auction for record $13.3 million - UkrMedia News",
+    "group_id": "7f30f09bf5cadc57",
+    "title": "Michael Jackson 'Thriller' Jacket Sells For $13.3 Million - iHeart",
     "category_hint": "other",
-    "articles": 15,
-    "publishers": 15,
+    "articles": 20,
+    "publishers": 20,
     "indicative_usd_values": [
       13000000,
-      13300000
+      13300000,
+      13330000
     ],
-    "amount_variation_pct": 2.3,
-    "last_publication_at": "2026-12-08T15:56:52+00:00",
+    "amount_variation_pct": 2.5,
+    "last_publication_at": "2026-12-09T01:16:56+00:00",
     "priority": 2,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -248,8 +249,13 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
+      "e677dbfd4b65461b",
+      "f6372be7ed9d06d5",
+      "ea74394e54a01931",
       "c916202cc7e48b3d",
+      "d4feb3929773af2c",
       "286ba61e142c2077",
+      "502a519a4e8d307d",
       "abf0b546a48a5710",
       "1069b9237df94e18",
       "d43e29937ce01c09",
@@ -266,6 +272,33 @@
     ],
     "links": [
       {
+        "candidate_id": "e677dbfd4b65461b",
+        "title": "Michael Jackson 'Thriller' Jacket Sells For $13.3 Million - iHeart",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZzk3d0dOYUVucnFnb3F5aEJNOUJ5TmNpbk1VX0REV1RiR2VFUWloTG9kNDcwT1VwNFRud1Y2RUVtc2F5N2FET0NzY3FRWUdjS3cwX2VEU0lFSE1KZG14WF9ndzVlTWpILXhDMEhCU0JPczliR0NEVk5HaHFNOHZpUVFGOVFVclNUOHJOeTVVWXZCVEZnV2c0X21qYzDSAaQBQVVfeXFMTmJrLURuRjRkcDgteEwtVC1GaGVPcHdKbHRXYUhyRlBvb1QwdjQyUXRNZEhSU2x3a0xkVDRGa1U0dlBWd2RUVmh4MzVlSjRlQW9CdzBVWVR0SUd2MFpXdzE1RWRfRWRDaHJXdUtmMXdfcno5TFh4eUlxUU1xWWZrZXJuTEVoWWEzYUdUbnpaS3FqWVBVcUhBTlB5azlqbGlDcUhZbGQ?oc=5",
+        "publisher_name": "iHeart",
+        "publisher_url": "https://www.iheart.com",
+        "published_at": "2026-12-09T01:16:56+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "f6372be7ed9d06d5",
+        "title": "Michael Jackson’s Jacket Worn in “Thriller” Video Sells for $13.3 Million at Auction - Complex",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ045d3F2dDZ0Q3gtXzB5aDE5anU4bm5kTUx0a2V3OEVuTGZpbktnQzZ1Vm5hcndodDNkX01GUXhseWdHWXEzWm9XZ0FCV1pnY3RLd0RScHRmYUczRkV0amhxUW1rdEp4eWpkQmtVSTNfUHNoVEM3Vms1Ynl1WVFmMEs3Y0diRFNxNW1BcDM1QnZOb1k?oc=5",
+        "publisher_name": "Complex",
+        "publisher_url": "https://www.complex.com",
+        "published_at": "2026-12-08T21:31:22+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "ea74394e54a01931",
+        "title": "Michael Jackson's 'Thriller' Jacket Sells for $13.33 Million at Auction - 매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUDI4dUwwcWJEakRiWklnMm94RHE5dUJkOGp2M2w4YlFBMHIzNllhdGlyNFBYSElnbGNCNmtBa2s4ODR2YUQ5M21ZNVYwTFBpYlE?oc=5",
+        "publisher_name": "매일경제",
+        "publisher_url": "https://www.mk.co.kr",
+        "published_at": "2026-12-08T21:08:47+00:00",
+        "indicative_usd": 13330000
+      },
+      {
         "candidate_id": "c916202cc7e48b3d",
         "title": "Michael Jackson’s Thriller jacket sells at auction for record $13.3 million - UkrMedia News",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRHdqYXRQNzM5b2tsWi1sd2I5ZmxSWXZsWnBiM21tSHhXczNCWi1jN3NYcy1JVlUtT2djc0lialAteGNiWEJoNUctUHl1b05Cb3B4bVlJYTFVeThad20yWkUtcUEwX0RfTGFSalFGUzJOSUhnVkVienlLcw?oc=5",
@@ -275,12 +308,30 @@
         "indicative_usd": 13300000
       },
       {
+        "candidate_id": "d4feb3929773af2c",
+        "title": "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction - TODAY.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3hjSjl6akdXbnFuT0o1Q0hfckM4a2RZZEpSSnFJMU5FUTlkTGlXOVE2S0lPSWlNTDNQbkZ1dGZTNTVIdkpFdW8xTGt1SjE1bDdaODFWV2xhT0k5dmwzbXhZc0JQdnkwMDJJeUdwWHEzc21SRGN2dkVkREF5Q0F3azVlVkQ2c01SOTJ0UFQ4cTBhNTV5aXFqRXM3WTJmc1pvaEwyb0NvSFlGVzJ4?oc=5",
+        "publisher_name": "TODAY.com",
+        "publisher_url": "https://www.today.com",
+        "published_at": "2026-12-08T13:32:55+00:00",
+        "indicative_usd": 13300000
+      },
+      {
         "candidate_id": "286ba61e142c2077",
         "title": "Michael Jackson's iconic 'Thriller' jacket sells for record-breaking $13.3 million - Pulse Ghana",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjgzSTg1VURSU20xS2h2MVIxY3BBdU9KNmRIV2RCWkhEUkVOSmRUYW8tZjJDX3BXLXc3Mjhxdnh3cXIybGZrM19GRkxFa2p5X3hiUU9EclZINjNmd1I4bVFCVjNUWFZhZTJ4N1NIem1BZEwxa1VuOHhzdWt3Y21lbFR2RVF4Z1NfRFM3ZXFHTHhjbnV1SkJzOVBHSnZ5NlFLQmZrZVhhZDYwSjB3?oc=5",
         "publisher_name": "Pulse Ghana",
         "publisher_url": "https://www.pulse.com.gh",
         "published_at": "2026-12-08T11:56:46+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "502a519a4e8d307d",
+        "title": "Michael Jackson's Thriller jacket sells for $13.3m at auction - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MYVJqZlBCbDZ1S3UzTFFDQXd3Ymc4Um0xVTF0cVU2VEhkOEVRNFVKNnRMMnp6LWlTZUZCaVo1Q3FwSUlnQzZCYU56Y1N4YWlyaHc4bXExc0dUMXM?oc=5",
+        "publisher_name": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "published_at": "2026-12-08T11:18:08+00:00",
         "indicative_usd": 13300000
       },
       {
@@ -1441,78 +1492,6 @@
     ]
   },
   {
-    "group_id": "61f09045526704cb",
-    "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 5 New York",
-    "category_hint": "other",
-    "articles": 5,
-    "publishers": 5,
-    "indicative_usd_values": [
-      5124000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-25T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "e6e7b49bc404effc",
-      "de452db3e9e737ba",
-      "d4a81f8e278be03b",
-      "7549df0533517d4a",
-      "02743050af909f76"
-    ],
-    "links": [
-      {
-        "candidate_id": "e6e7b49bc404effc",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 5 New York",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVBBV2UxaWR1S1ZUTW5vY0tQTTFuQkZRQWp5ZFB1QWtfS2hoazRwbjFTN3JydlR3M29PQWlDaUZvZnZFLWZfekM0M1dzVXNabXB5N2tnN1lWSi1HNVJrLVUzUURxYkVJNElON3MtZ3ZDVTRUcW4tZkpoSUNvb3JoalNMMy16TEhOSDBYWVMwSGZ1bWQtQU9COTdrZDIzNzFzRURxdXlMTDFxXzdkNFF4S0NCM1o1UQ?oc=5",
-        "publisher_name": "FOX 5 New York",
-        "publisher_url": "https://www.fox5ny.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      },
-      {
-        "candidate_id": "de452db3e9e737ba",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 13 Tampa Bay",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkluQzhRODJBejVDX1c4SXRtUnFNRkU1LXpBQ09jOWxqMUxQUDFIbXp2MHBnTUFrMHlRN0JDVzlXRDJQNUlPMFBwc0dJX3VaWldYcmVkSmlxcWFjYnJyODFmZ183XzFFWkFGYnp3N1pMcDRSanNJblhMcEw1S2ZDZ1lESzdwVUg0clRXQnloMDNwZFZ1ZDlUR0w1UUJfVDdteUk1bWZkajlsTFlHODIyaEZKMFJlRlFGaWc?oc=5",
-        "publisher_name": "FOX 13 Tampa Bay",
-        "publisher_url": "https://www.fox13news.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      },
-      {
-        "candidate_id": "d4a81f8e278be03b",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 2 Detroit",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEVIVkVFNXlKV01JSkw3OWRrRWhrczRSVTV6STZOQ0JtZ3FkcDR3amRjTXBoZnlpbW1hZWFzS0t3d2U2bjlHdU4zT3d4UEdkX2E2dlM0Zlg3aHVHRXdwYWR6Z1BfY1MzYjhyaE5xMnBvZmV0OERET1RZOWJ6YUhlc25rOGRCQy16MUtld3cyTXF0NTNfN09FS0c4b3k1S1pNQ1JwNlhIYkRVV1FjS0trbTNEamlvVnI3Vk40LQ?oc=5",
-        "publisher_name": "FOX 2 Detroit",
-        "publisher_url": "",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      },
-      {
-        "candidate_id": "7549df0533517d4a",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 29 Philadelphia",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWFE4SXVVTjl0VDNpcm9qSEZJeUF2b0ZGY1UxcTRUTEREMFJ0c0k4RG5nanBGYnQ5NUJXaW01dmFvbjV2dTNCNHBhaWN5cnMyeXItcDJ6YmhmUkw3bFNjMkNOOEJlQndZNWhBSGRaTzktUGdUcC0wRC02Zjl6VFFoUGJNbUpGRE1FUFJrbVh5Z0twQlZEWENlRzhyM2pfNDF4Vl92bTVvRlRPVzdaRjBla3pBSXM?oc=5",
-        "publisher_name": "FOX 29 Philadelphia",
-        "publisher_url": "https://www.fox29.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      },
-      {
-        "candidate_id": "02743050af909f76",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - LiveNOW from FOX",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2FRR2x1djFwVUhPU19FSlYwTEpKQXQ4TzdHZFBRdlZKbG11NVc1SmtDRFVBS1NrYU9WMlQ1d1BNTWJpMHQtTnk2c3ZyR0Z3WG5kQkJlSUtycVhIeUN5cUE1RnB2eE9iMmU0STJpT3ZOOXlrdElLQ1RWM3B4XzE2RzlsTEdLeVdYSHFUWlZreGZwRWZNczljMXhpUndzUVd1YjhEVzRUZFBrZV9ldEYzaVRSelVNWXdYdE5R?oc=5",
-        "publisher_name": "LiveNOW from FOX",
-        "publisher_url": "https://www.livenowfox.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      }
-    ]
-  },
-  {
     "group_id": "7b8acf46dad6a0f0",
     "title": "Van Gogh painting sells for record $190.4 million after Nazi-era restitution dispute resolved - The Jerusalem Post",
     "category_hint": "art",
@@ -2619,6 +2598,101 @@
         "publisher_url": "https://www.independent.co.uk",
         "published_at": "2026-05-13T07:00:00+00:00",
         "indicative_usd": 17000000
+      }
+    ]
+  },
+  {
+    "group_id": "e13e3b1f1db2571a",
+    "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 5 New York",
+    "category_hint": "other",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      5124000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-02-25T08:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "e6e7b49bc404effc",
+      "de452db3e9e737ba",
+      "d4a81f8e278be03b"
+    ],
+    "links": [
+      {
+        "candidate_id": "e6e7b49bc404effc",
+        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 5 New York",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVBBV2UxaWR1S1ZUTW5vY0tQTTFuQkZRQWp5ZFB1QWtfS2hoazRwbjFTN3JydlR3M29PQWlDaUZvZnZFLWZfekM0M1dzVXNabXB5N2tnN1lWSi1HNVJrLVUzUURxYkVJNElON3MtZ3ZDVTRUcW4tZkpoSUNvb3JoalNMMy16TEhOSDBYWVMwSGZ1bWQtQU9COTdrZDIzNzFzRURxdXlMTDFxXzdkNFF4S0NCM1o1UQ?oc=5",
+        "publisher_name": "FOX 5 New York",
+        "publisher_url": "https://www.fox5ny.com",
+        "published_at": "2026-02-25T08:00:00+00:00",
+        "indicative_usd": 5124000
+      },
+      {
+        "candidate_id": "de452db3e9e737ba",
+        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 13 Tampa Bay",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkluQzhRODJBejVDX1c4SXRtUnFNRkU1LXpBQ09jOWxqMUxQUDFIbXp2MHBnTUFrMHlRN0JDVzlXRDJQNUlPMFBwc0dJX3VaWldYcmVkSmlxcWFjYnJyODFmZ183XzFFWkFGYnp3N1pMcDRSanNJblhMcEw1S2ZDZ1lESzdwVUg0clRXQnloMDNwZFZ1ZDlUR0w1UUJfVDdteUk1bWZkajlsTFlHODIyaEZKMFJlRlFGaWc?oc=5",
+        "publisher_name": "FOX 13 Tampa Bay",
+        "publisher_url": "https://www.fox13news.com",
+        "published_at": "2026-02-25T08:00:00+00:00",
+        "indicative_usd": 5124000
+      },
+      {
+        "candidate_id": "d4a81f8e278be03b",
+        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 2 Detroit",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEVIVkVFNXlKV01JSkw3OWRrRWhrczRSVTV6STZOQ0JtZ3FkcDR3amRjTXBoZnlpbW1hZWFzS0t3d2U2bjlHdU4zT3d4UEdkX2E2dlM0Zlg3aHVHRXdwYWR6Z1BfY1MzYjhyaE5xMnBvZmV0OERET1RZOWJ6YUhlc25rOGRCQy16MUtld3cyTXF0NTNfN09FS0c4b3k1S1pNQ1JwNlhIYkRVV1FjS0trbTNEamlvVnI3Vk40LQ?oc=5",
+        "publisher_name": "FOX 2 Detroit",
+        "publisher_url": "",
+        "published_at": "2026-02-25T08:00:00+00:00",
+        "indicative_usd": 5124000
+      }
+    ]
+  },
+  {
+    "group_id": "2537555b4ceb70dd",
+    "title": "A Michael Jordan’s 1984 Sports Illustrated Cover Just Sold for $561K - The Root",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      561000,
+      561200
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-08T16:33:24+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "497b4afde021dd53",
+      "c1b1f2ef60e45225"
+    ],
+    "links": [
+      {
+        "candidate_id": "497b4afde021dd53",
+        "title": "A Michael Jordan’s 1984 Sports Illustrated Cover Just Sold for $561K - The Root",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjF3VTh0ZzVSeXFjelo0R0dkSHJtZnFuSk02T21MR2dSeTBDTVJIdUR4RDdyX3V2dlhmakxsTTBwVnVDQWJlUzA4cEpaUS1jQktER3BBaWtqczY2bC1STzd3VVlBU1VrZmtxSDRjbFB5MnlxVlozOEhRbVhaZUVYSUw4c0VheEFFaWg1VWJkMW5XWFo3?oc=5",
+        "publisher_name": "The Root",
+        "publisher_url": "https://www.theroot.com",
+        "published_at": "2026-12-08T16:33:24+00:00",
+        "indicative_usd": 561000
+      },
+      {
+        "candidate_id": "c1b1f2ef60e45225",
+        "title": "Michael Jordan Sports Illustrated cover fetches record-breaking $561,200 at auction - The Athletic - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa2w5WHVoTEJ5R1lDMWNUZGJ6YmFaU0RQaU1LMVZmWUR6a2xMYnVxX1RuRnpaa084NUE4SGNmM0dUSjZfUUs3b2ctMU8yTUJGSnIyQmJsaUtJR0o1bjJhSjI5bGxPWWwzUk9ybmVzMXlwNllmTHZyUnRvNW96Z3BBa3RnMWpkSHoyb2VmOXBTcTJxRUhRS2tid0JmTkRkTzhCXzd1RGpldUtRYzhLaEVMUG1LMS1wU1FhOV9tNEVETVI?oc=5",
+        "publisher_name": "The New York Times",
+        "publisher_url": "https://www.nytimes.com",
+        "published_at": "2026-12-07T14:23:02+00:00",
+        "indicative_usd": 561200
       }
     ]
   },
@@ -4172,16 +4246,16 @@
     ]
   },
   {
-    "group_id": "3170aec5b60e8aee",
-    "title": "A Michael Jordan’s 1984 Sports Illustrated Cover Just Sold for $561K - The Root",
+    "group_id": "8daa40ceb4713c54",
+    "title": "Hidden for 27 years, Kalamazoo legend Derek Jeter’s rare card sells for record $634K - MLive.com",
     "category_hint": "other",
     "articles": 1,
     "publishers": 1,
     "indicative_usd_values": [
-      561000
+      634000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-08T16:33:24+00:00",
+    "last_publication_at": "2026-12-08T14:40:00+00:00",
     "priority": 1,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -4189,17 +4263,17 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "497b4afde021dd53"
+      "134ff40a12ebde4f"
     ],
     "links": [
       {
-        "candidate_id": "497b4afde021dd53",
-        "title": "A Michael Jordan’s 1984 Sports Illustrated Cover Just Sold for $561K - The Root",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjF3VTh0ZzVSeXFjelo0R0dkSHJtZnFuSk02T21MR2dSeTBDTVJIdUR4RDdyX3V2dlhmakxsTTBwVnVDQWJlUzA4cEpaUS1jQktER3BBaWtqczY2bC1STzd3VVlBU1VrZmtxSDRjbFB5MnlxVlozOEhRbVhaZUVYSUw4c0VheEFFaWg1VWJkMW5XWFo3?oc=5",
-        "publisher_name": "The Root",
-        "publisher_url": "https://www.theroot.com",
-        "published_at": "2026-12-08T16:33:24+00:00",
-        "indicative_usd": 561000
+        "candidate_id": "134ff40a12ebde4f",
+        "title": "Hidden for 27 years, Kalamazoo legend Derek Jeter’s rare card sells for record $634K - MLive.com",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejhLcmtETHNEY3gtV003UGRtM2N3OUZWNnBHc3gyNW1yZ3JRTmc1WnVxbUVjTzhqaWFKeGR2ak1mc0hPSVFzYkE2bXZpcGI4eDBzWnpIeTVXVWNLckdJd05aY0FpVWRrUm1SWnJrZjI3RVQxQ0lxSTlXUFFzYVpJbG5kMUh5cWMxN2NoSHA0bFNsbnlJcnZSMlRnU3drcllTTFpLS2R5bk4yRE96OGdNaFFTRHVxMDluVUtOdzVXeGtwVnNlbGlPS3dMNjg1UQ?oc=5",
+        "publisher_name": "MLive.com",
+        "publisher_url": "https://www.mlive.com",
+        "published_at": "2026-12-08T14:40:00+00:00",
+        "indicative_usd": 634000
       }
     ]
   },
@@ -11478,166 +11552,6 @@
         "publisher_url": "https://www.nerdbeak.com",
         "published_at": "2026-02-28T08:00:00+00:00",
         "indicative_usd": 2300000
-      }
-    ]
-  },
-  {
-    "group_id": "3deed5f038242e72",
-    "title": "Newly revealed Honus Wagner trading card sells for more than $5 million - Pittsburgh Post-Gazette",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      5000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-25T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "3818c5e0f2216e25"
-    ],
-    "links": [
-      {
-        "candidate_id": "3818c5e0f2216e25",
-        "title": "Newly revealed Honus Wagner trading card sells for more than $5 million - Pittsburgh Post-Gazette",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcEpPeUpEeGc0ZjJrSDUwcmdVRGlKNnR3UmMtSS1YOElGeU44ZjZHR2lXVGk5UlhqejhwRExrNEVMZXl6SGxkdUhTTk9qa3RwdlpZTlVOMHZXZS0wSTRuZ3pJMl90NzF6WVZXQ29nVnIwRHNBcFhKY0R3ejNVam1wZzA2blhNaVpEYU1fVlVjbDd2MWVucnZjMldndHFzM2cwTkg5U1VXYS13OUVLR2RiM2dJUE4wZEVzWWplR0o0YzVPd20zVkJIY0xGNnNKV1UxWEE?oc=5",
-        "publisher_name": "Pittsburgh Post-Gazette",
-        "publisher_url": "https://www.post-gazette.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5000000
-      }
-    ]
-  },
-  {
-    "group_id": "5c55d75bc8fc8903",
-    "title": "'Holy Grail' Honus Wagner card sells for over $5M as family auctions it from grandfather's collection - Fox Business",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      5000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-23T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "f97ef3c093d68f84"
-    ],
-    "links": [
-      {
-        "candidate_id": "f97ef3c093d68f84",
-        "title": "'Holy Grail' Honus Wagner card sells for over $5M as family auctions it from grandfather's collection - Fox Business",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkp5dFV6alpNVjFsRHhYMzJFUnhEWWZ4OFpyT3JaangyNVptajJ5ek1pZW9rX2hGM2xuNzV4dUJxZkdVR2ppVEU1LVdhOW1ob3k1YXdhM0Nma01qcnpCX2I3NHpTalgxbWdMdTBiN2k4MVlqdmtybEdtZVRRdFZuWmVxZlR6SFhkVDVFNF9BaGdwUXJ1cm9rU1JFdmJyVTVzaXZCUGpuRmxOY1gwN2p3bzBtNTREZzJhVmRyVVB3UdIBxAFBVV95cUxOZGI5cGdNNUNCS3dXRkFWNEpyNS1TYlRacXFHNFNwRXl0YTdXelZDQ3JuRXFlZXV0Q2Y1SmdxTk5UVkNnWHZLa0VIN1pWS0dLcTQ4RGU5dk9oTmRGRHYxQVlCai1rb2NxNXNxVkJlbHV1bWZmVnM4UjE5XzAxbHJJRm1YS2UyeXc0QXVSRmtFTjdRV19Bd01WYTdsYzNlYUgtWHYtMTlaTXhnZjBNaEZZU0NzN3RTb3Q2Ykg3Mnlna2U0Mzly?oc=5",
-        "publisher_name": "Fox Business",
-        "publisher_url": "https://www.foxbusiness.com",
-        "published_at": "2026-02-23T08:00:00+00:00",
-        "indicative_usd": 5000000
-      }
-    ]
-  },
-  {
-    "group_id": "d244b12f24fb0978",
-    "title": "Iconic T206 Honus Wagner card traced to original cigarette pack sells for $5.1M at Goldin - Sports Collectors Digest",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      5100000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-23T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "d46a262ad07d0deb"
-    ],
-    "links": [
-      {
-        "candidate_id": "d46a262ad07d0deb",
-        "title": "Iconic T206 Honus Wagner card traced to original cigarette pack sells for $5.1M at Goldin - Sports Collectors Digest",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckRwS0lwT0VTeGszcnhLQlEwdlIwN05VU2NmYVc4bnhsSGVwN0x3RUdCNVZodWFIRm9PeUJ1N2JjUDBjS1ZzTmRtM2FqcGUzc1pjejB2SUttdmt0a1VWM3c3V0tyT05jUFF3SjZWVFFzZU9BTS0zeWdnN25VZVRZd3VXUHdyVFlMV0d2WkdESEwyRm52SGRTT1JvQjBoZnd0a05uZk01UDgzTzZhcGt2bmt0Zkdhb3lQaUdsMkE4OXU?oc=5",
-        "publisher_name": "Sports Collectors Digest",
-        "publisher_url": "https://sportscollectorsdigest.com",
-        "published_at": "2026-02-23T08:00:00+00:00",
-        "indicative_usd": 5100000
-      }
-    ]
-  },
-  {
-    "group_id": "82b141f5178b88a9",
-    "title": "T206 Honus Wagner card sells for $5.1 million after 116 years with same family - The Athletic - The New York Times",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      5100000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-21T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "8311412e072cb5b7"
-    ],
-    "links": [
-      {
-        "candidate_id": "8311412e072cb5b7",
-        "title": "T206 Honus Wagner card sells for $5.1 million after 116 years with same family - The Athletic - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORWhiV1ZKX3dBdF9BVk9BZ0FvNThuMDhNb09raV82SGltR1lpMGdCd1BXZGV2MlktNWdxaWQ3X2hndWJrdXBqRmlJWGZRdllnSVNSSTJKSlBOY3BPLWUtSmRQR2FfLUZxZS1PQzJranlHanVxbTI4R0prZjdzSFZSLU9nbnZaWGhYc3AwRjdIano?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "published_at": "2026-02-21T08:00:00+00:00",
-        "indicative_usd": 5100000
-      }
-    ]
-  },
-  {
-    "group_id": "6a0b1155dedf6791",
-    "title": "Cooper Flagg's jersey from NBA debut sells for $1 million - ESPN",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-19T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "16a9f5d8b2e54fa0"
-    ],
-    "links": [
-      {
-        "candidate_id": "16a9f5d8b2e54fa0",
-        "title": "Cooper Flagg's jersey from NBA debut sells for $1 million - ESPN",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHlOdnpaNEJ6Y3duVldEb0tPSGpJR0pIZ3lPNkNwdC0xLXFKLWlYbnVZaGVVbjNfWEJtRGtYUnVnVE9rQkdDRnlNSGtjSEQ2cExMMV9OUDdMeUIzZDVTTFEwTGZhY0pQRU5Dend5OVV3c2Q1Y3h4d3RfbklXYUl2dVI0Si1kaG9pcEhkV0I2S1ZZTWdJ?oc=5",
-        "publisher_name": "ESPN",
-        "publisher_url": "https://www.espn.com",
-        "published_at": "2026-02-19T08:00:00+00:00",
-        "indicative_usd": 1000000
       }
     ]
   },
