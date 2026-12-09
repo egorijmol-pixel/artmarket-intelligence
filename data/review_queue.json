@@ -230,18 +230,18 @@
     ]
   },
   {
-    "group_id": "7f30f09bf5cadc57",
-    "title": "Michael Jackson 'Thriller' Jacket Sells For $13.3 Million - iHeart",
+    "group_id": "83e020a28dafdba3",
+    "title": "Michael Jackson’s Iconic Thriller Jacket Sells for $13.3 Million at Auction - Vermilion County First",
     "category_hint": "other",
-    "articles": 20,
-    "publishers": 20,
+    "articles": 22,
+    "publishers": 22,
     "indicative_usd_values": [
       13000000,
       13300000,
       13330000
     ],
     "amount_variation_pct": 2.5,
-    "last_publication_at": "2026-12-09T01:16:56+00:00",
+    "last_publication_at": "2026-12-09T07:29:02+00:00",
     "priority": 2,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -249,7 +249,9 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
+      "2a723d5ff41cb434",
       "e677dbfd4b65461b",
+      "9d4685967259cc09",
       "f6372be7ed9d06d5",
       "ea74394e54a01931",
       "c916202cc7e48b3d",
@@ -272,12 +274,30 @@
     ],
     "links": [
       {
+        "candidate_id": "2a723d5ff41cb434",
+        "title": "Michael Jackson’s Iconic Thriller Jacket Sells for $13.3 Million at Auction - Vermilion County First",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPXzEtNGxUTjZPR1FOWWpQLWFteVdyQV9qNjBoQTM3LU9oWkxfR04ySmJFWnpkMURxcFBMTHgxTGRuMlRydVk1NnNObnVHZ203N3RKcWdTbHV4VmdnRzRzcFlhVXRqbXo2YVFBSXF2d1VfTXl4Mm90dDlyenFGVEFfb2FpU1d5UkZ2LTU2ZFFhNkdBZ0xTRGM2V0FQLUo5elR2ajZTU1RtMlgwN3Z4ZFNyODRzUkpKZFl1aVE?oc=5",
+        "publisher_name": "Vermilion County First",
+        "publisher_url": "https://vermilioncountyfirst.com",
+        "published_at": "2026-12-09T07:29:02+00:00",
+        "indicative_usd": 13300000
+      },
+      {
         "candidate_id": "e677dbfd4b65461b",
         "title": "Michael Jackson 'Thriller' Jacket Sells For $13.3 Million - iHeart",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZzk3d0dOYUVucnFnb3F5aEJNOUJ5TmNpbk1VX0REV1RiR2VFUWloTG9kNDcwT1VwNFRud1Y2RUVtc2F5N2FET0NzY3FRWUdjS3cwX2VEU0lFSE1KZG14WF9ndzVlTWpILXhDMEhCU0JPczliR0NEVk5HaHFNOHZpUVFGOVFVclNUOHJOeTVVWXZCVEZnV2c0X21qYzDSAaQBQVVfeXFMTmJrLURuRjRkcDgteEwtVC1GaGVPcHdKbHRXYUhyRlBvb1QwdjQyUXRNZEhSU2x3a0xkVDRGa1U0dlBWd2RUVmh4MzVlSjRlQW9CdzBVWVR0SUd2MFpXdzE1RWRfRWRDaHJXdUtmMXdfcno5TFh4eUlxUU1xWWZrZXJuTEVoWWEzYUdUbnpaS3FqWVBVcUhBTlB5azlqbGlDcUhZbGQ?oc=5",
         "publisher_name": "iHeart",
         "publisher_url": "https://www.iheart.com",
         "published_at": "2026-12-09T01:16:56+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "9d4685967259cc09",
+        "title": "Michael Jackson 'Thriller' Jacket Sells For $13.3 Million - WBZ NewsRadio 1030",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUNoSWZwb1JKV3J0cEF2Q2RMcjlqTFhjUWc1b1E2NmlEZzdpU3lMQmY4X2dmSjlaWWk4aHFsRG9xYldIb3BCaU5zRzR2aE9zZnE1SnlvNDNuZEFQZzR0dlA4UUYwVkhVcExZQkZOOWhqVmxJb2JDZEJVdTUzeTF2YUpnN2lUcW9SOVE1cjl0N1EwWkhzVEtIQkdteVBYZzVYWFI3ZVpVd3E?oc=5",
+        "publisher_name": "WBZ NewsRadio 1030",
+        "publisher_url": "https://wbznewsradio.iheart.com",
+        "published_at": "2026-12-09T01:10:00+00:00",
         "indicative_usd": 13300000
       },
       {
@@ -431,24 +451,6 @@
         "publisher_name": "WHAS11",
         "publisher_url": "https://www.whas11.com",
         "published_at": "2026-12-07T19:20:00+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "04536cc900bb72b6",
-        "title": "Michael Jackson's 'Thriller' jacket sells for record $13.3 million at auction - KGW",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGpjMUpLSk1iQmdJX3VUbHBHYktOTF9EUmZtNnNTejFOSkY2bG9abXRPUllTS2dXdUc2MEZ6OFhTMVV6S1VtMDJ6aWluejRCMHd5aUhOMTBfWVVuV1lpREVDOHJMOWJtVlE4MXFQdlhaVjZLNlZiUGxSRXYxdFZUbi1wOWF4cFI2d2ozX214MUxEYmVjS29RN1NaNndyLXFRODBWVWF4XzFGOVpNOHZ1UjJ4b0hvSUt0VGZXMTRyVHdXSnRrZlJkcC1ZdkUwTUVET04wYk9BcDljSjZrTHgxZ1FqV1lwZw?oc=5",
-        "publisher_name": "KGW",
-        "publisher_url": "https://www.kgw.com",
-        "published_at": "2026-12-07T19:20:00+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "4bccfdb868a46485",
-        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzhmQ3pHYVNEUHh5ZW8xVWp2bWhpVW5nbkJFWUJjLVRlb3BBNTVOc0dFRUpDN2FkX3k1d3VhT3laS25IZXZsd2RUX1VORzBUbm9iOS1FR09XZVEyTU02NmhPaUllNEF4VnFLQzRnUmZPZzZicHZSdU5ZeGc2LXVoZWhMbkFfeW1od3YycXZXQQ?oc=5",
-        "publisher_name": "CNN",
-        "publisher_url": "https://www.cnn.com",
-        "published_at": "2026-12-07T16:26:22+00:00",
         "indicative_usd": 13300000
       }
     ]
@@ -2602,58 +2604,6 @@
     ]
   },
   {
-    "group_id": "e13e3b1f1db2571a",
-    "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 5 New York",
-    "category_hint": "other",
-    "articles": 3,
-    "publishers": 3,
-    "indicative_usd_values": [
-      5124000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-02-25T08:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "e6e7b49bc404effc",
-      "de452db3e9e737ba",
-      "d4a81f8e278be03b"
-    ],
-    "links": [
-      {
-        "candidate_id": "e6e7b49bc404effc",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 5 New York",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVBBV2UxaWR1S1ZUTW5vY0tQTTFuQkZRQWp5ZFB1QWtfS2hoazRwbjFTN3JydlR3M29PQWlDaUZvZnZFLWZfekM0M1dzVXNabXB5N2tnN1lWSi1HNVJrLVUzUURxYkVJNElON3MtZ3ZDVTRUcW4tZkpoSUNvb3JoalNMMy16TEhOSDBYWVMwSGZ1bWQtQU9COTdrZDIzNzFzRURxdXlMTDFxXzdkNFF4S0NCM1o1UQ?oc=5",
-        "publisher_name": "FOX 5 New York",
-        "publisher_url": "https://www.fox5ny.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      },
-      {
-        "candidate_id": "de452db3e9e737ba",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 13 Tampa Bay",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkluQzhRODJBejVDX1c4SXRtUnFNRkU1LXpBQ09jOWxqMUxQUDFIbXp2MHBnTUFrMHlRN0JDVzlXRDJQNUlPMFBwc0dJX3VaWldYcmVkSmlxcWFjYnJyODFmZ183XzFFWkFGYnp3N1pMcDRSanNJblhMcEw1S2ZDZ1lESzdwVUg0clRXQnloMDNwZFZ1ZDlUR0w1UUJfVDdteUk1bWZkajlsTFlHODIyaEZKMFJlRlFGaWc?oc=5",
-        "publisher_name": "FOX 13 Tampa Bay",
-        "publisher_url": "https://www.fox13news.com",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      },
-      {
-        "candidate_id": "d4a81f8e278be03b",
-        "title": "Rare Honus Wagner card sells for whopping $5.124 million during auction - FOX 2 Detroit",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEVIVkVFNXlKV01JSkw3OWRrRWhrczRSVTV6STZOQ0JtZ3FkcDR3amRjTXBoZnlpbW1hZWFzS0t3d2U2bjlHdU4zT3d4UEdkX2E2dlM0Zlg3aHVHRXdwYWR6Z1BfY1MzYjhyaE5xMnBvZmV0OERET1RZOWJ6YUhlc25rOGRCQy16MUtld3cyTXF0NTNfN09FS0c4b3k1S1pNQ1JwNlhIYkRVV1FjS0trbTNEamlvVnI3Vk40LQ?oc=5",
-        "publisher_name": "FOX 2 Detroit",
-        "publisher_url": "",
-        "published_at": "2026-02-25T08:00:00+00:00",
-        "indicative_usd": 5124000
-      }
-    ]
-  },
-  {
     "group_id": "2537555b4ceb70dd",
     "title": "A Michael Jordan’s 1984 Sports Illustrated Cover Just Sold for $561K - The Root",
     "category_hint": "other",
@@ -4210,6 +4160,38 @@
         "publisher_url": "https://www.sothebys.com",
         "published_at": "2026-11-20T23:31:28+00:00",
         "indicative_usd": 1310000000
+      }
+    ]
+  },
+  {
+    "group_id": "079500bf19950ae2",
+    "title": "Michael Jackson's iconic Thriller jacket sold for $17.2m, Entertainment News - AsiaOne.com",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      17200000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-09T06:35:05+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "4c66d3ded6e141d0"
+    ],
+    "links": [
+      {
+        "candidate_id": "4c66d3ded6e141d0",
+        "title": "Michael Jackson's iconic Thriller jacket sold for $17.2m, Entertainment News - AsiaOne.com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTC1LT1ZpMUxBWXkzM05Mc2gwWWplWE11YlJyb0NqMW82MGl4Mmx2Z2lkcUdsMi1lYVVmQWE1dUlRTXRvVm9RcWlRcTB1NTJWcWMxY0FXSTVUZWpkREZ1eU92MmlNU2E1TlQ5UzBOVXRabjVCM0FHTXFUb0xVSUh6ZW85MnR2VUlhRmEyaTFIb2Y?oc=5",
+        "publisher_name": "AsiaOne.com",
+        "publisher_url": "https://www.asiaone.com",
+        "published_at": "2026-12-09T06:35:05+00:00",
+        "indicative_usd": 17200000
       }
     ]
   },
