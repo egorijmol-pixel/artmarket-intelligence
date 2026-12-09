@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-08T19:27:56.682498+00:00",
+  "checked_utc": "2026-12-09T01:46:05.656514+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
   "sources_ok": 8,
@@ -19,21 +19,21 @@
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 21,
-      "previously_known": 2
+      "new_candidates": 19,
+      "previously_known": 3
     },
     {
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 23,
-      "previously_known": 11
+      "new_candidates": 26,
+      "previously_known": 9
     },
     {
       "source": "Stack's Bowers",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 8,
+      "new_candidates": 7,
       "previously_known": 0
     },
     {
@@ -41,7 +41,7 @@
       "status": "ok",
       "rss_articles_seen": 100,
       "new_candidates": 0,
-      "previously_known": 3
+      "previously_known": 1
     },
     {
       "source": "Christie's",
