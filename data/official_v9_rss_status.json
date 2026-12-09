@@ -1,9 +1,9 @@
 {
-  "checked_utc": "2026-12-09T14:11:43.997377+00:00",
+  "checked_utc": "2026-12-09T19:30:35.238527+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
   "sources_ok": 8,
-  "new_rss_candidates": 71,
+  "new_rss_candidates": 72,
   "total_rss_review_leads": 99,
   "confirmed_sales_added": 0,
   "minimum_sale_price_usd": 300000,
@@ -47,8 +47,8 @@
       "source": "Christie's",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 12,
-      "previously_known": 1
+      "new_candidates": 13,
+      "previously_known": 0
     },
     {
       "source": "Sotheby's",
