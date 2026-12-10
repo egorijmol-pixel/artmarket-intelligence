@@ -48,6 +48,31 @@
     ]
   },
   {
+    "id": "f1734f08c48e8ef2abe2",
+    "house": "Artinvestment",
+    "country": "RU",
+    "domain": "artinvestment.ru",
+    "source_type": "platform",
+    "category": "art",
+    "title": "Миниатюрную картину Клода Моне продали на Christie’s за $6,95 млн при эстимейте до $500 тыс. - ARTinvestment.RU",
+    "publication_at": "2026-11-18T08:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QdEFnd214N2Vja0QzdXpXZ1ZrQkFOalBpTTNOQUJIbzRXU05vWmNTcElhZHZvS3IyVXFRT0MwWVRpM2tzRm9DeVFBUjdZZzNhSXhaSTFXb3RjUmdwVmNyR1c0akVwZEk2ZGpCVUZ3aVVBaFU?oc=5",
+    "publisher_website": "https://artinvestment.ru",
+    "native_amount": 6950000,
+    "native_currency": "USD",
+    "raw_price": "$6,95 млн",
+    "indicative_usd": 6950000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "В заголовке несколько сумм: проверить стоимость именно лота"
+    ]
+  },
+  {
     "id": "8837b8dc075519b68dad",
     "house": "Morton & Eden",
     "country": "GB",
