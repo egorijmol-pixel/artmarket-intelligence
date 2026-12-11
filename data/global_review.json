@@ -1217,6 +1217,31 @@
     ]
   },
   {
+    "id": "c618c09d80caeaa8114e",
+    "house": "Dorotheum",
+    "country": "AT",
+    "domain": "dorotheum.com",
+    "source_type": "house",
+    "category": "art",
+    "title": "1953 Opel Olympia Rekord (ohne Limit) - Classic Cars 2019/06/15 - Realized price: EUR 2.990 - Dorotheum",
+    "publication_at": "2019-06-15T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01eGVURUdzRnB5VHFRZmtRdnFUMDVOTGNTVmJvVzlZelV5Skw0Vm05eU1XU1JIYmFyWkQ2X2dDNmxuMEpLZUVEalltcktGaFNSZW5HMGc5ZUY?oc=5",
+    "publisher_website": "https://fahrzeuge.dorotheum.com",
+    "native_amount": 2990,
+    "native_currency": "EUR",
+    "raw_price": "EUR 2.990",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "7ad0ebbaf99fef465729",
     "house": "Artinvestment",
     "country": "RU",
