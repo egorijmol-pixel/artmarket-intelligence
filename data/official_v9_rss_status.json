@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-11T14:05:12.008024+00:00",
+  "checked_utc": "2026-12-11T19:50:50.449165+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
   "sources_ok": 8,
@@ -26,14 +26,14 @@
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 26,
-      "previously_known": 9
+      "new_candidates": 25,
+      "previously_known": 8
     },
     {
       "source": "Stack's Bowers",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 7,
+      "new_candidates": 8,
       "previously_known": 0
     },
     {
