@@ -297,6 +297,30 @@
     ]
   },
   {
+    "id": "4ed87b5e5a2f11d5a920",
+    "house": "RR Auction",
+    "country": "US",
+    "domain": "rrauction.com",
+    "source_type": "house",
+    "category": "memorabilia",
+    "title": "Benjamin Franklin Loan Document Sells for $484,151 - RR Auction",
+    "publication_at": "2026-07-09T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wOVp2MTdsd2I5WnZWNWhmS2lDczRBeHdIYzBBRktPbHJkZGpaRmQtZkpqNUpGY0VOZkR6NXZrMDctSDBGY3hDTGdzWE42Rk9JVXRydjNvVUFuUlUySGFsZ3ZVcXJKWnNMQmpPbEFTYw?oc=5",
+    "publisher_website": "https://content.rrauction.com",
+    "native_amount": 484151,
+    "native_currency": "USD",
+    "raw_price": "$484,151",
+    "indicative_usd": 484151,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "cd9ec5c3add6c58677d1",
     "house": "Dorotheum",
     "country": "AT",
