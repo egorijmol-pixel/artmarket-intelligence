@@ -1,5 +1,29 @@
 [
   {
+    "id": "e3d613e250c5835fd42c",
+    "house": "Sotheby's",
+    "country": "Global",
+    "domain": "sothebys.com",
+    "source_type": "house",
+    "category": "art",
+    "title": "Princess Diana's \"Revenge Dress\" Soars to $7.2 Million at Sotheby's New York | Sold to an Institution - Sotheby's",
+    "publication_at": "2026-12-09T18:35:06+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFVhcXM1SmlDT3U0Wk0weVlWeU84ZURWdWpKUVpUSHA1MTJ1ZDN4MHZISkFZRDl1VzdwNzlLNkpOQ05oRU5YM3JlZVF3TUxhbm91bV8xMklQLV85ZGFaR0trdWJHWldmdnZuUHhaOFA2OUpfSDc2ZHNJVzJ5ZzR6R0FuUExxaDFQbmg0TUxoa2pXU1VRWV9Db0VqcEFkYUR2MmJtZ0NCR0k0OUs1eDhjZGFSaEtHUEE1UzRkeTlua2VYTXFLTTVV?oc=5",
+    "publisher_website": "https://www.sothebys.com",
+    "native_amount": 7200000,
+    "native_currency": "USD",
+    "raw_price": "$7.2 Million",
+    "indicative_usd": 7200000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "99215fa15eab31ce12fd",
     "house": "Sotheby's",
     "country": "Global",
