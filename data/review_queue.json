@@ -696,10 +696,10 @@
     ]
   },
   {
-    "group_id": "c131f23e8606bcca",
-    "title": "It took $500K to produce Michael Jackson’s ‘Thriller’ video—now the jacket sold for $13.3 million - Fortune",
+    "group_id": "5911e524c5ee8de4",
+    "title": "Over 40 years after ‘Thriller’, why Michael Jackson’s iconic jacket sold for $13 million - The Indian Express",
     "category_hint": "other",
-    "articles": 20,
+    "articles": 21,
     "publishers": 20,
     "indicative_usd_values": [
       13000000,
@@ -707,7 +707,7 @@
       13330000
     ],
     "amount_variation_pct": 2.5,
-    "last_publication_at": "2026-12-11T16:39:00+00:00",
+    "last_publication_at": "2026-12-13T10:52:44+00:00",
     "priority": 2,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -715,7 +715,7 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "cc0744c84ad6efa6",
+      "d6360275e1f39a5d",
       "c0c8799058bb4053",
       "0d4f6cba0ca9bc0b",
       "2a723d5ff41cb434",
@@ -723,28 +723,29 @@
       "e677dbfd4b65461b",
       "ae1d5205f5985c5c",
       "9d4685967259cc09",
-      "f6372be7ed9d06d5",
       "ea74394e54a01931",
       "c916202cc7e48b3d",
       "d4feb3929773af2c",
+      "286ba61e142c2077",
       "502a519a4e8d307d",
       "1069b9237df94e18",
-      "d43e29937ce01c09",
       "da214af66721987e",
       "114a53292771c79d",
       "59ef8ca0df99c5a7",
       "374325485351bbe3",
-      "04536cc900bb72b6"
+      "04536cc900bb72b6",
+      "ea5e719b4ba81f5e",
+      "4bccfdb868a46485"
     ],
     "links": [
       {
-        "candidate_id": "cc0744c84ad6efa6",
-        "title": "It took $500K to produce Michael Jackson’s ‘Thriller’ video—now the jacket sold for $13.3 million - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM0xoU3J0NmtZV0djWWxKTENNaHljUFRJaFNndmZscFBjdWdWWklfbVdEVUdXMFZ4R0g0UXVfNWJaSERyamVWaldGdVh1MWZxSmZnRnZBZ3U4dWM2ZnZfM0xYN2ppZnBJeDhVUXNuYmEta3IwbEYybkxfQVJCSlNWZmRUTk5KcFFQd1V4Rk5HQUYxellqZ1l1dFQ2ZE94VWlaZGE4b0R5Ry1ZVUNoY211ZDZuUTV1dWM4N05SUmRfQXZNYnhDMTRWQW1ZSlhwdURIVWtYNQ?oc=5",
-        "publisher_name": "Fortune",
-        "publisher_url": "https://fortune.com",
-        "published_at": "2026-12-11T16:39:00+00:00",
-        "indicative_usd": 13300000
+        "candidate_id": "d6360275e1f39a5d",
+        "title": "Over 40 years after ‘Thriller’, why Michael Jackson’s iconic jacket sold for $13 million - The Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTFoVm16Zk5XeWJhTlVfTFMxcHg5T25uLXVIV3NfS05hTzUtenpyLUdFQVpjaW9nN2FFZ3dhUy1rcHY5TW1aRG0wT3hxMFN3V3BINjZFTWI4Z0E0aGVJWW5PU2NNTTVNZE9mV2lIdTNkVXkzUEpWR1RJSkNjazVmWGg1UGhLbFFXTGNCQlpvVnBOd0dYdVkxanZLbVBHaERJWFVNNWhhTUljRkNySGRUY0RjOUx4Q0c00gG_AUFVX3lxTE9JVll5ZnpCSFZOSUtyN3c3QV9JYzRRUXZoOEs4UXVRRXBuOUEyYnFCNnBIVFhscmxHUFhqZXkwblBnV2VsZEw1LWxBVnBtUU9QT3hGNHVZRk8zaldCOTVfQTIwSTN4Z243dk9sWHladUpaZXYtUVdXdnRpejM2Z2JQR0FWM2tiTXV4dWZRTjJYNGZub1dPM2VMQUVwRTNQNWxXSjhvNjNNNGRkX283eUIxdnQzOGFlYWZ6dF9SVTVr?oc=5",
+        "publisher_name": "The Indian Express",
+        "publisher_url": "https://indianexpress.com",
+        "published_at": "2026-12-13T10:52:44+00:00",
+        "indicative_usd": 13000000
       },
       {
         "candidate_id": "c0c8799058bb4053",
@@ -810,15 +811,6 @@
         "indicative_usd": 13300000
       },
       {
-        "candidate_id": "f6372be7ed9d06d5",
-        "title": "Michael Jackson’s Jacket Worn in “Thriller” Video Sells for $13.3 Million at Auction - Complex",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ045d3F2dDZ0Q3gtXzB5aDE5anU4bm5kTUx0a2V3OEVuTGZpbktnQzZ1Vm5hcndodDNkX01GUXhseWdHWXEzWm9XZ0FCV1pnY3RLd0RScHRmYUczRkV0amhxUW1rdEp4eWpkQmtVSTNfUHNoVEM3Vms1Ynl1WVFmMEs3Y0diRFNxNW1BcDM1QnZOb1k?oc=5",
-        "publisher_name": "Complex",
-        "publisher_url": "https://www.complex.com",
-        "published_at": "2026-12-08T21:31:22+00:00",
-        "indicative_usd": 13300000
-      },
-      {
         "candidate_id": "ea74394e54a01931",
         "title": "Michael Jackson's 'Thriller' Jacket Sells for $13.33 Million at Auction - 매일경제",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUDI4dUwwcWJEakRiWklnMm94RHE5dUJkOGp2M2w4YlFBMHIzNllhdGlyNFBYSElnbGNCNmtBa2s4ODR2YUQ5M21ZNVYwTFBpYlE?oc=5",
@@ -846,6 +838,15 @@
         "indicative_usd": 13300000
       },
       {
+        "candidate_id": "286ba61e142c2077",
+        "title": "Michael Jackson's iconic 'Thriller' jacket sells for record-breaking $13.3 million - Pulse Ghana",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjgzSTg1VURSU20xS2h2MVIxY3BBdU9KNmRIV2RCWkhEUkVOSmRUYW8tZjJDX3BXLXc3Mjhxdnh3cXIybGZrM19GRkxFa2p5X3hiUU9EclZINjNmd1I4bVFCVjNUWFZhZTJ4N1NIem1BZEwxa1VuOHhzdWt3Y21lbFR2RVF4Z1NfRFM3ZXFHTHhjbnV1SkJzOVBHSnZ5NlFLQmZrZVhhZDYwSjB3?oc=5",
+        "publisher_name": "Pulse Ghana",
+        "publisher_url": "https://www.pulse.com.gh",
+        "published_at": "2026-12-08T11:56:46+00:00",
+        "indicative_usd": 13300000
+      },
+      {
         "candidate_id": "502a519a4e8d307d",
         "title": "Michael Jackson's Thriller jacket sells for $13.3m at auction - BBC",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MYVJqZlBCbDZ1S3UzTFFDQXd3Ymc4Um0xVTF0cVU2VEhkOEVRNFVKNnRMMnp6LWlTZUZCaVo1Q3FwSUlnQzZCYU56Y1N4YWlyaHc4bXExc0dUMXM?oc=5",
@@ -862,15 +863,6 @@
         "publisher_url": "https://www.nytimes.com",
         "published_at": "2026-12-08T01:52:40+00:00",
         "indicative_usd": 13000000
-      },
-      {
-        "candidate_id": "d43e29937ce01c09",
-        "title": "Michael Jackson’s Jacket From “Thriller” Music Video Sold For $13.3 Million - mxdwn Music",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHZfYm9QeklqQ3oweGNHb1VRR0Fmckd2eUN6UTZxQjhVd21YMDI3S3dNa1RNU3otNXpqVkFPOWs3bWt1aHpPaTkwMHcwQVdyc2dIai1uR3R0UUtPUC1lLW15TnhtaXV3N3JzakRXTW1tT0RlQlR5MGZadWNsS2ZYbzVUa0lIdXNvb2tlekJoNTkycTF3Y21hMGc3X3d4bTBKNG42WVZEVWdUTDZwbjNYUFl30gG3AUFVX3lxTFA4NXhxTzdLTDRKbFVBcUdmbnI5eks0ZUFkdjF4U01WbndHUVJiNWlzV0otYTVsZlBEeEFib2Z4eVlyeGtJNmhpU1VSWWpOUlpEclVKMno2MnFTYm9UTkFDWlZXSUdEOWptMTVtZWlnSUlwX3ZjdXZpczhNc3p5UW9nTVdxMXRZZ0V3bW45MldYTzdWaEFrN1dSQ2toeFBsdzBzdWpuQ2RjVTRPYkZqeU1SY19UUkF1MA?oc=5",
-        "publisher_name": "mxdwn Music",
-        "publisher_url": "https://music.mxdwn.com",
-        "published_at": "2026-12-08T00:34:30+00:00",
-        "indicative_usd": 13300000
       },
       {
         "candidate_id": "da214af66721987e",
@@ -915,6 +907,15 @@
         "publisher_name": "KGW",
         "publisher_url": "https://www.kgw.com",
         "published_at": "2026-12-07T19:20:00+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "ea5e719b4ba81f5e",
+        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1E3WjdZLThJRXBnQ3E4Vkt1NGptX19mNGY3T3dsQjFZb0ozVk9vaWtKRWtPbFZnYmJkdnA0ZWE1ZkRDQWhzVV81OTNtdkNPUU96aHdxSDdhZ3BNek1RUXVtZ3BPWGx6R196cVctakV0NU5WSzJpdjZ1Wkd0dXpOY2NXOEswZWtZamtzRGpMVndDbU5T?oc=5",
+        "publisher_name": "CNN",
+        "publisher_url": "https://edition.cnn.com",
+        "published_at": "2026-12-07T16:26:22+00:00",
         "indicative_usd": 13300000
       }
     ]
@@ -2184,68 +2185,6 @@
     ]
   },
   {
-    "group_id": "4816e37f7b0655b4",
-    "title": "Michael Jackson's iconic 'Thriller' jacket sells for record-breaking $13.3 million - Pulse Ghana",
-    "category_hint": "other",
-    "articles": 4,
-    "publishers": 3,
-    "indicative_usd_values": [
-      13300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-08T11:56:46+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "286ba61e142c2077",
-      "abf0b546a48a5710",
-      "ea5e719b4ba81f5e",
-      "4bccfdb868a46485"
-    ],
-    "links": [
-      {
-        "candidate_id": "286ba61e142c2077",
-        "title": "Michael Jackson's iconic 'Thriller' jacket sells for record-breaking $13.3 million - Pulse Ghana",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjgzSTg1VURSU20xS2h2MVIxY3BBdU9KNmRIV2RCWkhEUkVOSmRUYW8tZjJDX3BXLXc3Mjhxdnh3cXIybGZrM19GRkxFa2p5X3hiUU9EclZINjNmd1I4bVFCVjNUWFZhZTJ4N1NIem1BZEwxa1VuOHhzdWt3Y21lbFR2RVF4Z1NfRFM3ZXFHTHhjbnV1SkJzOVBHSnZ5NlFLQmZrZVhhZDYwSjB3?oc=5",
-        "publisher_name": "Pulse Ghana",
-        "publisher_url": "https://www.pulse.com.gh",
-        "published_at": "2026-12-08T11:56:46+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "abf0b546a48a5710",
-        "title": "Michael Jackson’s iconic red ‘Thriller’ jacket sold for $13.3 million at Abu Dhabi auction - ThePrint",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajJITnI0eHBNT0NvUE5STnZQUExMYy1XWG95S3JSWjh0NTNNcU12SEVuc2FoN0w4MGc1ZmVNSV9wYkpGVUFvRmVRSzRhWUpRS3VhRXFmSXBRX2VfTV9lek16S0plbnk5N2p0V1NyMGs1Y3Vjb2Rva0tkdGFEN3pZcUpoREF6S29NcHBUWDdScDFtelBVUWJJNzVTcnJfck5laTJNbmlzR3VWc0xvS1NV0gG0AUFVX3lxTE5RUFM2bjctdVpGS3hzR00tT25HYmRvOFRLYm5GUDlIY19TV0hSRm8tM3BFNmp3V0lTdzBXUXM2SEZnaDlHM2VGQ1dnd1NEamJpelR1U1dPSzlEeXo5anJWaWFsMmsxZDRVdDBDWUdFdUFYZjZrMTJuRFZFNzRSUm81N0JXSTIxdWE4OEU0dkJVTE1NbWtxZUR0b01RRVpQa3RXVktZUklYbHVwMklBQ3U4QkM5ZA?oc=5",
-        "publisher_name": "ThePrint",
-        "publisher_url": "https://theprint.in",
-        "published_at": "2026-12-08T07:08:51+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "ea5e719b4ba81f5e",
-        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1E3WjdZLThJRXBnQ3E4Vkt1NGptX19mNGY3T3dsQjFZb0ozVk9vaWtKRWtPbFZnYmJkdnA0ZWE1ZkRDQWhzVV81OTNtdkNPUU96aHdxSDdhZ3BNek1RUXVtZ3BPWGx6R196cVctakV0NU5WSzJpdjZ1Wkd0dXpOY2NXOEswZWtZamtzRGpMVndDbU5T?oc=5",
-        "publisher_name": "CNN",
-        "publisher_url": "https://edition.cnn.com",
-        "published_at": "2026-12-07T16:26:22+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "4bccfdb868a46485",
-        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzhmQ3pHYVNEUHh5ZW8xVWp2bWhpVW5nbkJFWUJjLVRlb3BBNTVOc0dFRUpDN2FkX3k1d3VhT3laS25IZXZsd2RUX1VORzBUbm9iOS1FR09XZVEyTU02NmhPaUllNEF4VnFLQzRnUmZPZzZicHZSdU5ZeGc2LXVoZWhMbkFfeW1od3YycXZXQQ?oc=5",
-        "publisher_name": "CNN",
-        "publisher_url": "https://www.cnn.com",
-        "published_at": "2026-12-07T16:26:22+00:00",
-        "indicative_usd": 13300000
-      }
-    ]
-  },
-  {
     "group_id": "7b8acf46dad6a0f0",
     "title": "Van Gogh painting sells for record $190.4 million after Nazi-era restitution dispute resolved - The Jerusalem Post",
     "category_hint": "art",
@@ -2559,6 +2498,58 @@
     ]
   },
   {
+    "group_id": "5c2365eadd611e21",
+    "title": "It took $500K to produce Michael Jackson’s ‘Thriller’ video—now the jacket sold for $13.3 million - Fortune",
+    "category_hint": "other",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      13300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-11T16:39:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "cc0744c84ad6efa6",
+      "f6372be7ed9d06d5",
+      "d43e29937ce01c09"
+    ],
+    "links": [
+      {
+        "candidate_id": "cc0744c84ad6efa6",
+        "title": "It took $500K to produce Michael Jackson’s ‘Thriller’ video—now the jacket sold for $13.3 million - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM0xoU3J0NmtZV0djWWxKTENNaHljUFRJaFNndmZscFBjdWdWWklfbVdEVUdXMFZ4R0g0UXVfNWJaSERyamVWaldGdVh1MWZxSmZnRnZBZ3U4dWM2ZnZfM0xYN2ppZnBJeDhVUXNuYmEta3IwbEYybkxfQVJCSlNWZmRUTk5KcFFQd1V4Rk5HQUYxellqZ1l1dFQ2ZE94VWlaZGE4b0R5Ry1ZVUNoY211ZDZuUTV1dWM4N05SUmRfQXZNYnhDMTRWQW1ZSlhwdURIVWtYNQ?oc=5",
+        "publisher_name": "Fortune",
+        "publisher_url": "https://fortune.com",
+        "published_at": "2026-12-11T16:39:00+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "f6372be7ed9d06d5",
+        "title": "Michael Jackson’s Jacket Worn in “Thriller” Video Sells for $13.3 Million at Auction - Complex",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ045d3F2dDZ0Q3gtXzB5aDE5anU4bm5kTUx0a2V3OEVuTGZpbktnQzZ1Vm5hcndodDNkX01GUXhseWdHWXEzWm9XZ0FCV1pnY3RLd0RScHRmYUczRkV0amhxUW1rdEp4eWpkQmtVSTNfUHNoVEM3Vms1Ynl1WVFmMEs3Y0diRFNxNW1BcDM1QnZOb1k?oc=5",
+        "publisher_name": "Complex",
+        "publisher_url": "https://www.complex.com",
+        "published_at": "2026-12-08T21:31:22+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "d43e29937ce01c09",
+        "title": "Michael Jackson’s Jacket From “Thriller” Music Video Sold For $13.3 Million - mxdwn Music",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHZfYm9QeklqQ3oweGNHb1VRR0Fmckd2eUN6UTZxQjhVd21YMDI3S3dNa1RNU3otNXpqVkFPOWs3bWt1aHpPaTkwMHcwQVdyc2dIai1uR3R0UUtPUC1lLW15TnhtaXV3N3JzakRXTW1tT0RlQlR5MGZadWNsS2ZYbzVUa0lIdXNvb2tlekJoNTkycTF3Y21hMGc3X3d4bTBKNG42WVZEVWdUTDZwbjNYUFl30gG3AUFVX3lxTFA4NXhxTzdLTDRKbFVBcUdmbnI5eks0ZUFkdjF4U01WbndHUVJiNWlzV0otYTVsZlBEeEFib2Z4eVlyeGtJNmhpU1VSWWpOUlpEclVKMno2MnFTYm9UTkFDWlZXSUdEOWptMTVtZWlnSUlwX3ZjdXZpczhNc3p5UW9nTVdxMXRZZ0V3bW45MldYTzdWaEFrN1dSQ2toeFBsdzBzdWpuQ2RjVTRPYkZqeU1SY19UUkF1MA?oc=5",
+        "publisher_name": "mxdwn Music",
+        "publisher_url": "https://music.mxdwn.com",
+        "published_at": "2026-12-08T00:34:30+00:00",
+        "indicative_usd": 13300000
+      }
+    ]
+  },
+  {
     "group_id": "6ed726478b1ad0d9",
     "title": "Phillips Sets a U.S. Watch Auction Record With $110 Million New York Sale - Oui Speak Fashion (OSF)",
     "category_hint": "watch",
@@ -2607,6 +2598,58 @@
         "publisher_url": "https://uk.style.yahoo.com",
         "published_at": "2026-12-07T18:36:30+00:00",
         "indicative_usd": 110000000
+      }
+    ]
+  },
+  {
+    "group_id": "fe72f9e761fe5325",
+    "title": "Michael Jackson’s iconic red ‘Thriller’ jacket sold for $13.3 million at Abu Dhabi auction - ThePrint",
+    "category_hint": "other",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      13300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-08T07:08:51+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "abf0b546a48a5710",
+      "eb940fafaba7a6df",
+      "9e8cda59107ad571"
+    ],
+    "links": [
+      {
+        "candidate_id": "abf0b546a48a5710",
+        "title": "Michael Jackson’s iconic red ‘Thriller’ jacket sold for $13.3 million at Abu Dhabi auction - ThePrint",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPajJITnI0eHBNT0NvUE5STnZQUExMYy1XWG95S3JSWjh0NTNNcU12SEVuc2FoN0w4MGc1ZmVNSV9wYkpGVUFvRmVRSzRhWUpRS3VhRXFmSXBRX2VfTV9lek16S0plbnk5N2p0V1NyMGs1Y3Vjb2Rva0tkdGFEN3pZcUpoREF6S29NcHBUWDdScDFtelBVUWJJNzVTcnJfck5laTJNbmlzR3VWc0xvS1NV0gG0AUFVX3lxTE5RUFM2bjctdVpGS3hzR00tT25HYmRvOFRLYm5GUDlIY19TV0hSRm8tM3BFNmp3V0lTdzBXUXM2SEZnaDlHM2VGQ1dnd1NEamJpelR1U1dPSzlEeXo5anJWaWFsMmsxZDRVdDBDWUdFdUFYZjZrMTJuRFZFNzRSUm81N0JXSTIxdWE4OEU0dkJVTE1NbWtxZUR0b01RRVpQa3RXVktZUklYbHVwMklBQ3U4QkM5ZA?oc=5",
+        "publisher_name": "ThePrint",
+        "publisher_url": "https://theprint.in",
+        "published_at": "2026-12-08T07:08:51+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "eb940fafaba7a6df",
+        "title": "‘Thriller’ jacket sells for $13.3 million at auction house in Abu Dhabi - Washington Times",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlJURGdDZ3d6Qm5Nd2tyRDFtaFV1bF9TSTYweDl5VDFTNTRfMGl3RUxGMGlwMWtyMmpqRTdkVDJWMWRQZTl3RXZoV0NKTmp2M3o0REFuZWIzQ0l5amN6ekw2MzZlem1BOTNLNFF3dldDVzZDUEhINlZjcDlzdnA2S1BxM0YtUzJPWmc3UzdqeXhhRVA0SWNlaURtRHpnM1dIWVJMWWNySHNWYWtEN0FwOEo5SGt4TEc1?oc=5",
+        "publisher_name": "Washington Times",
+        "publisher_url": "https://www.washingtontimes.com",
+        "published_at": "2026-12-07T21:53:39+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "9e8cda59107ad571",
+        "title": "Michael Jackson’s ‘Thriller’ jacket sells for $13.3 million at Abu Dhabi auction - Peoples Gazette Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1gwTTNtNm1naVpURG9iUW0zTGxiNmN1MnhIaGx3RVBvRjQ2bGQzMDcyUGR4dDRzRlEtS0lmS3FvRktVMDNuTjF0ZFhiM2dWajFsQ0l2YVBKU0YxdzhscWpCSEpzNDVjd2hyVHB0cGZqb0tPTjlWZG9pYkZJb2FuTEZGdjhzZ2ozXzBDTEtMQ1VXaDI1UlluY0ZrZU5lemF6R0E?oc=5",
+        "publisher_name": "Peoples Gazette Nigeria",
+        "publisher_url": "https://gazettengr.com",
+        "published_at": "2026-12-07T21:32:02+00:00",
+        "indicative_usd": 13300000
       }
     ]
   },
@@ -3083,6 +3126,48 @@
     ]
   },
   {
+    "group_id": "1771529466e1cf88",
+    "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - The Age",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      1480000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-13T05:33:01+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "d85b207deac3e72a",
+      "93d6fcfdabf134f2"
+    ],
+    "links": [
+      {
+        "candidate_id": "d85b207deac3e72a",
+        "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - The Age",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdHZra2E1Q0FFc2p4WDh3Zjg2VmZjTVRLVW9vSE1RYlB2MmpDTEV4RDJUYUpNTEViQS1LcHpjUjlXQlVmRFQ2TlZiOWJWYS1WUUhuYTF6Q3YyMFlONXdlcVBwcmhnQkl3MW5jaEhaajE4MXZZSlJKM21za0xUYVZSdjE0ZmowNFpJamxyLUM1OUFXZGRHR1Q1VmV4dno1cGptUktCdXZpZm0ydU42Q0ZpV212bmpxU2JSVzJkOEoyeHVKQm1oUm1TUENoZ0VfUmdVQS1DVTBHcFBkZw?oc=5",
+        "publisher_name": "The Age",
+        "publisher_url": "https://www.theage.com.au",
+        "published_at": "2026-12-13T05:33:01+00:00",
+        "indicative_usd": 1480000
+      },
+      {
+        "candidate_id": "93d6fcfdabf134f2",
+        "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - SMH.com.au",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZjVtTnlvTTdNYThtcWpWcVJvdC02Q0RDUC02X3hudXZwUmRVdHBqSURTMEZHTDBnVzlFQkMwb1NrblJrQUdneTBaM194emU5WTNBUjN1VEhadWdQdnJSSUpLaTR5OXVveWRpclNsV1BkY1V5LU9raVkxVXE3dThMTDRuUUlLeGctRkVrZFZFSjVhS0ZRZUJvcTh0SFFmNVZ3a0hyODlhN2ZraUpwQmtlcngyT3p6TkJ5aFFNMTZFTlVFXzlwbDJ5QXltUlN5YzZaaENTRW1B?oc=5",
+        "publisher_name": "SMH.com.au",
+        "publisher_url": "https://www.smh.com.au",
+        "published_at": "2026-12-13T05:33:01+00:00",
+        "indicative_usd": 1480000
+      }
+    ]
+  },
+  {
     "group_id": "96832aaaadb00d07",
     "title": "The lost lyrics of ‘American Pie’ were sold for $1.2 million. Here’s what they revealed - Cleveland.com",
     "category_hint": "other",
@@ -3248,48 +3333,6 @@
         "publisher_url": "https://www.nytimes.com",
         "published_at": "2026-12-07T14:23:02+00:00",
         "indicative_usd": 561200
-      }
-    ]
-  },
-  {
-    "group_id": "1aa75a672f335b5b",
-    "title": "‘Thriller’ jacket sells for $13.3 million at auction house in Abu Dhabi - Washington Times",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      13300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-07T21:53:39+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "eb940fafaba7a6df",
-      "9e8cda59107ad571"
-    ],
-    "links": [
-      {
-        "candidate_id": "eb940fafaba7a6df",
-        "title": "‘Thriller’ jacket sells for $13.3 million at auction house in Abu Dhabi - Washington Times",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlJURGdDZ3d6Qm5Nd2tyRDFtaFV1bF9TSTYweDl5VDFTNTRfMGl3RUxGMGlwMWtyMmpqRTdkVDJWMWRQZTl3RXZoV0NKTmp2M3o0REFuZWIzQ0l5amN6ekw2MzZlem1BOTNLNFF3dldDVzZDUEhINlZjcDlzdnA2S1BxM0YtUzJPWmc3UzdqeXhhRVA0SWNlaURtRHpnM1dIWVJMWWNySHNWYWtEN0FwOEo5SGt4TEc1?oc=5",
-        "publisher_name": "Washington Times",
-        "publisher_url": "https://www.washingtontimes.com",
-        "published_at": "2026-12-07T21:53:39+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "9e8cda59107ad571",
-        "title": "Michael Jackson’s ‘Thriller’ jacket sells for $13.3 million at Abu Dhabi auction - Peoples Gazette Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON1gwTTNtNm1naVpURG9iUW0zTGxiNmN1MnhIaGx3RVBvRjQ2bGQzMDcyUGR4dDRzRlEtS0lmS3FvRktVMDNuTjF0ZFhiM2dWajFsQ0l2YVBKU0YxdzhscWpCSEpzNDVjd2hyVHB0cGZqb0tPTjlWZG9pYkZJb2FuTEZGdjhzZ2ozXzBDTEtMQ1VXaDI1UlluY0ZrZU5lemF6R0E?oc=5",
-        "publisher_name": "Peoples Gazette Nigeria",
-        "publisher_url": "https://gazettengr.com",
-        "published_at": "2026-12-07T21:32:02+00:00",
-        "indicative_usd": 13300000
       }
     ]
   },
@@ -4389,38 +4432,6 @@
     ]
   },
   {
-    "group_id": "cc8a70b080eadcad",
-    "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - The Age",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1480000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-13T05:33:01+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "d85b207deac3e72a"
-    ],
-    "links": [
-      {
-        "candidate_id": "d85b207deac3e72a",
-        "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - The Age",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdHZra2E1Q0FFc2p4WDh3Zjg2VmZjTVRLVW9vSE1RYlB2MmpDTEV4RDJUYUpNTEViQS1LcHpjUjlXQlVmRFQ2TlZiOWJWYS1WUUhuYTF6Q3YyMFlONXdlcVBwcmhnQkl3MW5jaEhaajE4MXZZSlJKM21za0xUYVZSdjE0ZmowNFpJamxyLUM1OUFXZGRHR1Q1VmV4dno1cGptUktCdXZpZm0ydU42Q0ZpV212bmpxU2JSVzJkOEoyeHVKQm1oUm1TUENoZ0VfUmdVQS1DVTBHcFBkZw?oc=5",
-        "publisher_name": "The Age",
-        "publisher_url": "https://www.theage.com.au",
-        "published_at": "2026-12-13T05:33:01+00:00",
-        "indicative_usd": 1480000
-      }
-    ]
-  },
-  {
     "group_id": "743b7a66de9fa60f",
     "title": "New Bedford's United Fishermen’s Club property sold for $1 million at foreclosure auction - Fall River Herald News",
     "category_hint": "other",
@@ -4833,6 +4844,38 @@
         "publisher_url": "https://www.elle.com",
         "published_at": "2026-12-09T17:05:27+00:00",
         "indicative_usd": 5000000
+      }
+    ]
+  },
+  {
+    "group_id": "3c599df356ebb2ec",
+    "title": "Burmese Ruby Ring Fetches $1.8 Million At Christie’s New York Auction - Forbes",
+    "category_hint": "jewelry",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1800000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-09T11:55:07+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "0a586b0477e31f3f"
+    ],
+    "links": [
+      {
+        "candidate_id": "0a586b0477e31f3f",
+        "title": "Burmese Ruby Ring Fetches $1.8 Million At Christie’s New York Auction - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFF2c1dMY1RwdDQ4TG5Uckp0b0dRa3llbllHQjZqaUpGb2MzeFJpS05xNlFNNzJyQ0xLNnhTQzNKdG5HbjVOYkRGd2hHcEw2SUY2aGFJTlBRRU1QRU5BR0pKTHpFR1YtS1M2dlAwWWhodVZZQ1R5d2Z0TGtsX2ljV3REdHRxdUZVT1J1NFBoRHBPOVB1a2ZVMHRTaUZWcGF3SVJSUXlXRHpmVWFsNGl6RURsWkN2eC1DbEtOaEZuTQ?oc=5",
+        "publisher_name": "Forbes",
+        "publisher_url": "https://www.forbes.com",
+        "published_at": "2026-12-09T11:55:07+00:00",
+        "indicative_usd": 1800000
       }
     ]
   },
@@ -10185,103 +10228,6 @@
         "publisher_url": "https://www.nytimes.com",
         "published_at": "2026-07-30T07:00:00+00:00",
         "indicative_usd": 11000000
-      }
-    ]
-  },
-  {
-    "group_id": "267a0d97a2016405",
-    "title": "Complete Presidential-Signed Baseball Set Sells for $3.055 Million at Hunt Auctions - Athlon Sports",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      3055000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-07-26T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "2f49a61b481cf983"
-    ],
-    "links": [
-      {
-        "candidate_id": "2f49a61b481cf983",
-        "title": "Complete Presidential-Signed Baseball Set Sells for $3.055 Million at Hunt Auctions - Athlon Sports",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3ZvX1NCcTUteFZsYXZGWGlUMVJmSmtLMVU2RTRKakdTbGh4ZlgzTWF5VDczTFpMVXZSVnV3RnM2QUdJNWgybGstS0N0RzN1WlBGMU9CTm5SVWF6VlZIR2habGQ2dGVhZmM5aXp0VkdmRWNtRGZSX0VLYW85ek5rTU5YOGFXQzhMbXI5U0RCV2ZXUm5CcnhGN2c3RlRXYjd3c2p6UUlR?oc=5",
-        "publisher_name": "Athlon Sports",
-        "publisher_url": "https://athlonsports.com",
-        "published_at": "2026-07-26T07:00:00+00:00",
-        "indicative_usd": 3055000
-      }
-    ]
-  },
-  {
-    "group_id": "5a05f4b908f14572",
-    "title": "Luke Skywalker’s Lightsaber and Severed Hand From Famed Darth Vader Duel Sold For a Record $3.75 Million at Auction - Smithsonian Magazine",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      3750000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-07-17T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника",
-      "Не указан адрес оригинального издателя"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "7913a21b72f7d3e5"
-    ],
-    "links": [
-      {
-        "candidate_id": "7913a21b72f7d3e5",
-        "title": "Luke Skywalker’s Lightsaber and Severed Hand From Famed Darth Vader Duel Sold For a Record $3.75 Million at Auction - Smithsonian Magazine",
-        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOUZQbWZmQW9jVnZ3aGtidVFBRzdzakpQSGNnSDFBdDUwRWYxLWVHODJLaEJFMkZpNHRvV3pYX3FNWXh1bmVrM2JTTXUxVFFhclZBSGV0bDdVRDZNbTZsVFBSUG9ZaktfdDlkQ3pLU0RBUjBjM3dKWjNsbFRqLXlNYzFvajRUUmJTRHJLZ2tENHhpbDAzLVVUWXdDUWZIYWo0Tk1CNGNmbTFvaU8xcHRZOXlxb0R1V19OU0NEeGdtbDBUcnhkcFdJdGxWMEs0X3JvUmJJQk40SDZGLVRmT25ISHNZM2dLa3NfVnJaQ3FaRGNjMTZHYjZuR0VWeUJ0Q1NOLUhF?oc=5",
-        "publisher_name": "Smithsonian Magazine",
-        "publisher_url": "",
-        "published_at": "2026-07-17T07:00:00+00:00",
-        "indicative_usd": 3750000
-      }
-    ]
-  },
-  {
-    "group_id": "348dd38529077bfe",
-    "title": "Pelé's 1958 World Cup final jersey sells for $4.9M at auction - ESPN",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      4900000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-07-16T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "854868d99cd14f60"
-    ],
-    "links": [
-      {
-        "candidate_id": "854868d99cd14f60",
-        "title": "Pelé's 1958 World Cup final jersey sells for $4.9M at auction - ESPN",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFBicHhLYThIZTc1MWFHdFd2X2w0V3F6d1hTSmlsSzJuX0VQZjNUYWRQbEE1QkhRTHRrNkdERUNIQTVxYXE4bDA4UFE0Wm5sRU1zLVhPb3VJTmtubUtxSGhrYnQ4RWFtdlFjU29kWVJPR3B0Xy1FZzlEOV9leE5QXzVuX3dLcnJvMVBtSDlETU1IMlNnZktqTUtDcVNUZWVmWFYw?oc=5",
-        "publisher_name": "ESPN",
-        "publisher_url": "https://www.espn.com",
-        "published_at": "2026-07-16T07:00:00+00:00",
-        "indicative_usd": 4900000
       }
     ]
   },
