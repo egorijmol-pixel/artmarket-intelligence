@@ -1,9 +1,9 @@
 {
-  "checked_utc": "2026-12-12T19:40:37.709035+00:00",
+  "checked_utc": "2026-12-13T02:09:32.337887+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
   "sources_ok": 8,
-  "new_rss_candidates": 72,
+  "new_rss_candidates": 71,
   "total_rss_review_leads": 101,
   "confirmed_sales_added": 0,
   "minimum_sale_price_usd": 300000,
@@ -19,21 +19,21 @@
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 23,
-      "previously_known": 2
+      "new_candidates": 19,
+      "previously_known": 1
     },
     {
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 23,
-      "previously_known": 10
+      "new_candidates": 27,
+      "previously_known": 7
     },
     {
       "source": "Stack's Bowers",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 8,
+      "new_candidates": 7,
       "previously_known": 0
     },
     {
