@@ -4389,6 +4389,38 @@
     ]
   },
   {
+    "group_id": "cc8a70b080eadcad",
+    "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - The Age",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1480000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-13T05:33:01+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "d85b207deac3e72a"
+    ],
+    "links": [
+      {
+        "candidate_id": "d85b207deac3e72a",
+        "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - The Age",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdHZra2E1Q0FFc2p4WDh3Zjg2VmZjTVRLVW9vSE1RYlB2MmpDTEV4RDJUYUpNTEViQS1LcHpjUjlXQlVmRFQ2TlZiOWJWYS1WUUhuYTF6Q3YyMFlONXdlcVBwcmhnQkl3MW5jaEhaajE4MXZZSlJKM21za0xUYVZSdjE0ZmowNFpJamxyLUM1OUFXZGRHR1Q1VmV4dno1cGptUktCdXZpZm0ydU42Q0ZpV212bmpxU2JSVzJkOEoyeHVKQm1oUm1TUENoZ0VfUmdVQS1DVTBHcFBkZw?oc=5",
+        "publisher_name": "The Age",
+        "publisher_url": "https://www.theage.com.au",
+        "published_at": "2026-12-13T05:33:01+00:00",
+        "indicative_usd": 1480000
+      }
+    ]
+  },
+  {
     "group_id": "743b7a66de9fa60f",
     "title": "New Bedford's United Fishermen’s Club property sold for $1 million at foreclosure auction - Fall River Herald News",
     "category_hint": "other",
@@ -10250,38 +10282,6 @@
         "publisher_url": "https://www.espn.com",
         "published_at": "2026-07-16T07:00:00+00:00",
         "indicative_usd": 4900000
-      }
-    ]
-  },
-  {
-    "group_id": "278d62c56a28d758",
-    "title": "Rare coin fetches $439,200 at auction - AL.com",
-    "category_hint": "coins",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      439200
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-07-15T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "30892e410754370d"
-    ],
-    "links": [
-      {
-        "candidate_id": "30892e410754370d",
-        "title": "Rare coin fetches $439,200 at auction - AL.com",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2blRsR3d3TmFjSWpDMnpmNXROUDUwUXF0UFRadGE0UEhhNC1FbnFsX2VYb3BKXzJqenJXNU1LMEhfZ05nVFVaWG9SLTRMOXRuM3p4dWJ2a2RwelBRcWd0QXpCaUVmNHJjWkRlQi02YjlfNlRSMS01WkhNMUXSAZABQVVfeXFMUHVFNHBSWmpQbWpWdW52NGNYNkRUd3RhZHUxc25aSU5kUU12YnhZNnJUN2RpTEJhaDA5a0lmbHZZTEIwX1dWS1YzTU1iUkdDY2tfTUlkVGpKWmt5eUlmTm5YeHVWVjd4ekprMXF1U0NvU2Qyc3NlWkYwc0VBdHMzODRXWTdtbHpaY2FYTnpvTWxP?oc=5",
-        "publisher_name": "AL.com",
-        "publisher_url": "https://www.al.com",
-        "published_at": "2026-07-15T07:00:00+00:00",
-        "indicative_usd": 439200
       }
     ]
   },
