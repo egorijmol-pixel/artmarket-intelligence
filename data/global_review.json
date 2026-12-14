@@ -1363,6 +1363,30 @@
     ]
   },
   {
+    "id": "497ee799720a98e9f8a1",
+    "house": "Artinvestment",
+    "country": "RU",
+    "domain": "artinvestment.ru",
+    "source_type": "platform",
+    "category": "art",
+    "title": "На Christie’s полотно Виллема де Кунинга продали за рекордные $66,3 млн - ARTinvestment.RU",
+    "publication_at": "2016-11-17T08:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZHhNTWlzbTdrb0NQZDBBTVF2eTROaHZsdUNlWjhRbjNWU0o5VTkxcnp5M3JhRTVfSGJCWWJTaXl2Tkd1aVlmYUdCdDhUSlF3eWpleXhJQVl3Q29OSEs4RkZXeWpwUFV0MnVWM2hfM3N6UUlYZEdMV3dMRE9HUnhmbko1Si1aUmM?oc=5",
+    "publisher_website": "https://artinvestment.ru",
+    "native_amount": 66300000,
+    "native_currency": "USD",
+    "raw_price": "$66,3 млн",
+    "indicative_usd": 66300000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "1134e9773231b8ba3a81",
     "house": "Bonhams",
     "country": "Global",
