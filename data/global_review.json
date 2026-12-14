@@ -950,6 +950,30 @@
     ]
   },
   {
+    "id": "5b3fd0196e73588dcae8",
+    "house": "Stack's Bowers",
+    "country": "US",
+    "domain": "stacksbowers.com",
+    "source_type": "house",
+    "category": "coins",
+    "title": "Nearly $37 Million in U.S. Numismatic Items Sold in the Stack's Bowers Galleries Spring 2022 Auction - Stack's Bowers",
+    "publication_at": "2022-04-20T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUY0Vm9FQm1pUkVZTzUzcTJIWC14MzhtM2trLU92ZFFWN2VGbDFIWXh4Y0lDVDBUcEY1LXJhVWRwSDYtSmNPR3ZFcG11T2FPMTlEYlE1Y1BPQ05GellwUERrdk5OalEwUHpsLTdvd0lRaVloTmFLRXlob3g4aFZ3Zlp2RXdaU1E0R1Z3?oc=5",
+    "publisher_website": "https://stacksbowers.com",
+    "native_amount": 37000000,
+    "native_currency": "USD",
+    "raw_price": "$37 Million",
+    "indicative_usd": 37000000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "9e7ca4ed7da2de2ac623",
     "house": "Heritage Auctions",
     "country": "US",
