@@ -1,10 +1,10 @@
 [
   {
-    "group_id": "da2d83dc3c3ea18e",
+    "group_id": "cf516bfa71ff659f",
     "title": "Diana’s ‘revenge dress’ sells for record $7.2 million at New York auction - Lifestyle.INQ",
     "category_hint": "other",
-    "articles": 33,
-    "publishers": 32,
+    "articles": 34,
+    "publishers": 33,
     "indicative_usd_values": [
       7190000,
       7196000,
@@ -35,6 +35,7 @@
       "bdf624f0d55411f8",
       "557fcb2eccbf95ea",
       "bb6d32950c0d08d8",
+      "7788d99dbfa3c094",
       "819ab41eadbf7b51",
       "031d3a18af26adfb",
       "dd9fc01360c7688c",
@@ -183,6 +184,15 @@
         "indicative_usd": 7200000
       },
       {
+        "candidate_id": "7788d99dbfa3c094",
+        "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - wwltv.com",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0xqUEtkWEtlb0p1Zks5TjRHLTl4Mmc1U1BFakZ4UlBRV1BlODVKeFJSN0FVWHgwR2Y2WWNNMHJmQUkwZXo1SWpKYkwwWkptMGhLM093eGFjOHJscXZNOXBSSW5qalNBeFk2VllZZ1VzLXE4dG5FbmswalNXcm0xekpjaE5ETklDNUNNVVBSclNyMFNjZW1XM3VRQTI4cHZYVHhSSzBVR25HS0FHai1TRUY3U2tuOW8xdG1na0hCMEdBOWs2cmhmTDVreE1XWTRJVG9oZA?oc=5",
+        "publisher_name": "wwltv.com",
+        "publisher_url": "https://www.wwltv.com",
+        "published_at": "2026-12-09T19:46:28+00:00",
+        "indicative_usd": 7200000
+      },
+      {
         "candidate_id": "819ab41eadbf7b51",
         "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - WBIR",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSl9DNVp1SERUNE81MHI0SU9QbzNienZFWkJjN0hqQjhPT3dIRjR0NDdhZkRXckF4WTZ3S2JRVW9QX0FXYVJjOVo1akZydURsbWZCaXdyVEJZdVR3QTVVNktLYUh5TXR2UGNtanJxVlIyX0xFR3BRdzByN3JSYWI3MzBYSzRsN3ZDeWlEdVI0OEwxRkpZYUF2el9ZZUJ6cU9GRUd0cTRRR0RjTTZhOHgzYVVyX0ZJWElJTGw1RW82NVB3a0NTd0hRT0l6V19BV3FSc3lF?oc=5",
@@ -225,15 +235,6 @@
         "publisher_name": "Just Jared",
         "publisher_url": "https://www.justjared.com",
         "published_at": "2026-12-09T18:39:08+00:00",
-        "indicative_usd": 7200000
-      },
-      {
-        "candidate_id": "faacf75a0a11de1e",
-        "title": "Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction - WGN-TV",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFUwT09FMlVDMy1LTjFmb0ktbTNBRF9Mc1lLUzhtN2NIVy01WFNXSmxyVE9fSG1KX2FkNlZFcXRieURiLTNleF9EVm5YN1ZOV0xsUnAtbXRaNy1zTUVUcjRrNDVYMDRnT3RZSW9aMDhyWTdlOXNDb0taVXlfUzBrRHBaNVBiaTczaWt3S2JIOXRkeTRMakFhatIBngFBVV95cUxOaGh3azN4alNGTldyNlVEbzV2T252Mk5TMTFUcDlRaS01WnpocUNFLTlKOWQ0X0ZleDVWLXY4UC1yOFdGdE9pX1dLcnF4SWxVRVVZZlo0SkcyeUNUZDdkWEFwZ3IwRGltRGJZbVFvTTB0RGdiLWt4X3JhODV6MFltTTR2bWJsdHUtbll1d2tzZmk0WHFzZnd5YkNkeTZldw?oc=5",
-        "publisher_name": "WGN-TV",
-        "publisher_url": "https://wgntv.com",
-        "published_at": "2026-12-09T18:24:38+00:00",
         "indicative_usd": 7200000
       }
     ]
@@ -697,11 +698,11 @@
     ]
   },
   {
-    "group_id": "5911e524c5ee8de4",
+    "group_id": "4ad9f45fdd1c5abb",
     "title": "Over 40 years after ‘Thriller’, why Michael Jackson’s iconic jacket sold for $13 million - The Indian Express",
     "category_hint": "other",
-    "articles": 21,
-    "publishers": 20,
+    "articles": 22,
+    "publishers": 21,
     "indicative_usd_values": [
       13000000,
       13300000,
@@ -725,6 +726,7 @@
       "ae1d5205f5985c5c",
       "9d4685967259cc09",
       "ea74394e54a01931",
+      "705c22148aef4571",
       "c916202cc7e48b3d",
       "d4feb3929773af2c",
       "286ba61e142c2077",
@@ -821,6 +823,15 @@
         "indicative_usd": 13330000
       },
       {
+        "candidate_id": "705c22148aef4571",
+        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - ABC7 Los Angeles",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnVIaURXTnN5TDBSNXN0YnBnT0xjUllaeHV1QXBXcjl3QmNlUVdFNUhudnpNMWRmYUZCV2ZKOGpTak5ReHdGUWo0NWZkLUhVWkJBUDBfUkx5aTlUOEh2VGMwMHlWSVlBMmZQdzkwTG1uX1oyTTJKYjhuUThZSXBJUGl5RTBadFNINjhSdk9aY1RFQk50NnJRaENJd0xGeThYRkd4MVUyM3JsZmVvbW9yUVVXMWs?oc=5",
+        "publisher_name": "ABC7 Los Angeles",
+        "publisher_url": "https://abc7.com",
+        "published_at": "2026-12-08T17:32:27+00:00",
+        "indicative_usd": 13300000
+      },
+      {
         "candidate_id": "c916202cc7e48b3d",
         "title": "Michael Jackson’s Thriller jacket sells at auction for record $13.3 million - UkrMedia News",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRHdqYXRQNzM5b2tsWi1sd2I5ZmxSWXZsWnBiM21tSHhXczNCWi1jN3NYcy1JVlUtT2djc0lialAteGNiWEJoNUctUHl1b05Cb3B4bVlJYTFVeThad20yWkUtcUEwX0RfTGFSalFGUzJOSUhnVkVienlLcw?oc=5",
@@ -908,15 +919,6 @@
         "publisher_name": "KGW",
         "publisher_url": "https://www.kgw.com",
         "published_at": "2026-12-07T19:20:00+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "ea5e719b4ba81f5e",
-        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1E3WjdZLThJRXBnQ3E4Vkt1NGptX19mNGY3T3dsQjFZb0ozVk9vaWtKRWtPbFZnYmJkdnA0ZWE1ZkRDQWhzVV81OTNtdkNPUU96aHdxSDdhZ3BNek1RUXVtZ3BPWGx6R196cVctakV0NU5WSzJpdjZ1Wkd0dXpOY2NXOEswZWtZamtzRGpMVndDbU5T?oc=5",
-        "publisher_name": "CNN",
-        "publisher_url": "https://edition.cnn.com",
-        "published_at": "2026-12-07T16:26:22+00:00",
         "indicative_usd": 13300000
       }
     ]
@@ -3033,6 +3035,58 @@
     ]
   },
   {
+    "group_id": "3d8b0053206ec4c5",
+    "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
+    "category_hint": "watch",
+    "articles": 3,
+    "publishers": 2,
+    "indicative_usd_values": [
+      49500000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-01T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "c455496726a66749",
+      "c5307f813df3f89a",
+      "248fc2e4dd6f75a4"
+    ],
+    "links": [
+      {
+        "candidate_id": "c455496726a66749",
+        "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZXEzLTJZN2pxVl9JcDFmY1RZN010eWgzdzhBTWdISHk4U0w5M1hEWU5zTjRtZ2g2Z3VpWjZZQTZGTVVVb0kyTDF6N2tlYkRXN3hVODZNaFk4SXVLUmQ2RkN5Q2I3ODNiczJZOXc2d1RmTTUtSC1SWkVLS0M0Q2VRTUlMQXVLS3hGdUxoQU50akF3VnBmWkhzbU5VT0ZpTXQ3c1EtOV9QQk5OUdIBrwFBVV95cUxNWkhxODBzVHp0cm00Z3dqOWpkLTVJTHQtMW82WDdhU2xGMXJoLTE1dFpIcFloUl9uTkhURFo2WXR6TU82dnFGMjJtS2pObnVUVnJPZUtwYjcxVHViNTN6VnlDSlJiSlFaelFGRjE2SGJQdzB2bFRTUlc5T2tUdTB5VUZNUDhjSTVobzUza1B0Q2hZOEJjWG5tNmVfRXo0dTUzUmdOaHBkSmNNb0RxWlQ0?oc=5",
+        "publisher_name": "Prestige Online - Singapore",
+        "publisher_url": "https://www.prestigeonline.com",
+        "published_at": "2026-10-01T07:00:00+00:00",
+        "indicative_usd": 49500000
+      },
+      {
+        "candidate_id": "c5307f813df3f89a",
+        "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Lifestyle Asia Hong Kong",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJnZkVGVk5QaHUtYy15SGt4ejlteE5rR1ZKR0pQSXVtQ3o3MjFEMVA0ekJKYlFPa3RqY0JObnNZZ2JhNS1xdVFUSFI5cDUxM2ZTbDRKb2JRZS1TQXNial9KaDRhWG5lUm5saTZSR3FnNGw4SS0ycHZGYmoybV9DaFdxMjZET19aREZPY0RnVk9MMDlDTVJjSXB4WWNjZWhTLWZfcm13?oc=5",
+        "publisher_name": "Lifestyle Asia Hong Kong",
+        "publisher_url": "https://www.lifestyleasia.com",
+        "published_at": "2026-09-29T07:00:00+00:00",
+        "indicative_usd": 49500000
+      },
+      {
+        "candidate_id": "248fc2e4dd6f75a4",
+        "title": "The Rolex Daytona “Four Seasons” set just sold for US$49.5 million - Lifestyle Asia Hong Kong",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJnZkVGVk5QaHUtYy15SGt4ejlteE5rR1ZKR0pQSXVtQ3o3MjFEMVA0ekJKYlFPa3RqY0JObnNZZ2JhNS1xdVFUSFI5cDUxM2ZTbDRKb2JRZS1TQXNial9KaDRhWG5lUm5saTZSR3FnNGw4SS0ycHZGYmoybV9DaFdxMjZET19aREZPY0RnVk9MMDlDTVJjSXB4WWNjZWhTLWZfcm130gGrAUFVX3lxTFBYRWFvZzBDTlJyd3lTSWNHNXpCdlR6a3hPcnVfSlJiaFhxMjVxVDUwZUhBMzJSX2dQbk81eGZ3bUJiZmt5ZGUzUTJTYmF1c1BYazBITy1TOHdRRklWWFI1T1d2Tnd3cVh3MGE3OFFGZlAxY0J5T0ZuZzg0SklTakFkRUV3MGotTjlqNmlCbmFmUDlhSVBKSGI3U2RIR1hmZDRFRnh1eDhfRlNxbw?oc=5",
+        "publisher_name": "Lifestyle Asia Hong Kong",
+        "publisher_url": "https://www.lifestyleasia.com",
+        "published_at": "2026-09-29T07:00:00+00:00",
+        "indicative_usd": 49500000
+      }
+    ]
+  },
+  {
     "group_id": "07182f745edb6022",
     "title": "Ferrari's bespoke Luce EV one-off fetches $40 million at charity auction - ET Auto",
     "category_hint": "cars",
@@ -4018,48 +4072,6 @@
         "publisher_url": "https://www.ynetnews.com",
         "published_at": "2026-10-12T23:26:39+00:00",
         "indicative_usd": 14000000
-      }
-    ]
-  },
-  {
-    "group_id": "ed0c85ad2436e8ea",
-    "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
-    "category_hint": "watch",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      49500000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c455496726a66749",
-      "c5307f813df3f89a"
-    ],
-    "links": [
-      {
-        "candidate_id": "c455496726a66749",
-        "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZXEzLTJZN2pxVl9JcDFmY1RZN010eWgzdzhBTWdISHk4U0w5M1hEWU5zTjRtZ2g2Z3VpWjZZQTZGTVVVb0kyTDF6N2tlYkRXN3hVODZNaFk4SXVLUmQ2RkN5Q2I3ODNiczJZOXc2d1RmTTUtSC1SWkVLS0M0Q2VRTUlMQXVLS3hGdUxoQU50akF3VnBmWkhzbU5VT0ZpTXQ3c1EtOV9QQk5OUdIBrwFBVV95cUxNWkhxODBzVHp0cm00Z3dqOWpkLTVJTHQtMW82WDdhU2xGMXJoLTE1dFpIcFloUl9uTkhURFo2WXR6TU82dnFGMjJtS2pObnVUVnJPZUtwYjcxVHViNTN6VnlDSlJiSlFaelFGRjE2SGJQdzB2bFRTUlc5T2tUdTB5VUZNUDhjSTVobzUza1B0Q2hZOEJjWG5tNmVfRXo0dTUzUmdOaHBkSmNNb0RxWlQ0?oc=5",
-        "publisher_name": "Prestige Online - Singapore",
-        "publisher_url": "https://www.prestigeonline.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 49500000
-      },
-      {
-        "candidate_id": "c5307f813df3f89a",
-        "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Lifestyle Asia Hong Kong",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJnZkVGVk5QaHUtYy15SGt4ejlteE5rR1ZKR0pQSXVtQ3o3MjFEMVA0ekJKYlFPa3RqY0JObnNZZ2JhNS1xdVFUSFI5cDUxM2ZTbDRKb2JRZS1TQXNial9KaDRhWG5lUm5saTZSR3FnNGw4SS0ycHZGYmoybV9DaFdxMjZET19aREZPY0RnVk9MMDlDTVJjSXB4WWNjZWhTLWZfcm13?oc=5",
-        "publisher_name": "Lifestyle Asia Hong Kong",
-        "publisher_url": "https://www.lifestyleasia.com",
-        "published_at": "2026-09-29T07:00:00+00:00",
-        "indicative_usd": 49500000
       }
     ]
   },
@@ -10047,102 +10059,6 @@
         "publisher_url": "https://www.thesupercarblog.com",
         "published_at": "2026-08-16T07:00:00+00:00",
         "indicative_usd": 34600000
-      }
-    ]
-  },
-  {
-    "group_id": "27b239982c793992",
-    "title": "[VIDEO] SOLD! 1963 Corvette Grand Sport Chassis 003 Sells for $18.7 Million at RM Sotheby’s Monterey Auction - CorvetteBlogger",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      18700000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-15T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "ed16077c7d814d39"
-    ],
-    "links": [
-      {
-        "candidate_id": "ed16077c7d814d39",
-        "title": "[VIDEO] SOLD! 1963 Corvette Grand Sport Chassis 003 Sells for $18.7 Million at RM Sotheby’s Monterey Auction - CorvetteBlogger",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQelNaZUo4elFhREZlZHlOZFZWcGJCQVlteGVTYm9nOEJ5Z0dlV0dvM2p2SS04cW4tTWJBWWpkTGZtdjJCZ05laXZzUGwwdjQ1WFM5dGNOaDJwUVVuVm5IM3NJSzFLemVIQkZ3b2JwNF81YjBkNGp3WkNnUkE3ZXNHNkVKWVo0ZDdRQm1ISjl2cXBkLUhNSUdmWnRpQjdCam01eW9IS3VUdncwTEh3QXFkT242elRiOVBkcWdibmZhd3FBZ2xLdkVmZVdJYjh0SVI4NjZLUWhESEZLZnZQXzhRVg?oc=5",
-        "publisher_name": "CorvetteBlogger",
-        "publisher_url": "https://www.corvetteblogger.com",
-        "published_at": "2026-08-15T07:00:00+00:00",
-        "indicative_usd": 18700000
-      }
-    ]
-  },
-  {
-    "group_id": "33016a23fd797830",
-    "title": "Restored Honus Wagner Baseball Card Sells for $1.3M in Kingston - Chronogram Magazine",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-14T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "bb4dba45524bd77a"
-    ],
-    "links": [
-      {
-        "candidate_id": "bb4dba45524bd77a",
-        "title": "Restored Honus Wagner Baseball Card Sells for $1.3M in Kingston - Chronogram Magazine",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZTBaaHJNTGJkd1BucVJJMDRSZXZCZkw0WS1DYUszYm5JOFBxZDNUZmxGZTdGWUVQcFZpT3AzMjAwNEp0WkRuM0xGSzdoYmhJZmo5T1dqRVJkalM0UWNmNGVGcDR4U1FmVEJxMHp1Q2N1YmpWRG1BSHVkZ3dFalhmV0taaFNsdTlTQ3lydQ?oc=5",
-        "publisher_name": "Chronogram Magazine",
-        "publisher_url": "https://www.chronogram.com",
-        "published_at": "2026-08-14T07:00:00+00:00",
-        "indicative_usd": 1300000
-      }
-    ]
-  },
-  {
-    "group_id": "de6bfc2d3d64b98d",
-    "title": "Unique Michael Jordan signed card box from rookie year sells for $900,100 - The New York Times",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      900100
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-11T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "5859f569be020b4f"
-    ],
-    "links": [
-      {
-        "candidate_id": "5859f569be020b4f",
-        "title": "Unique Michael Jordan signed card box from rookie year sells for $900,100 - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRFV5dzhBQUd3bmNkdGJqNG9JQmRNWWRmZjREVmc2MUpGeDhMV29yZmYyRlJFYUxwaTFJUG14MHBpbWd1dnpOWXg4d25oejNQRHNhS1QyaHlRbXpoVnloWEhUaEhtN28zYjkwWml4M2E1cFViNGJObFJrMi1KNmtEUEU0NjJXZU5xWEtZMkNtV0VNZ0dFdnh4V3lpcFJodw?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "published_at": "2026-08-11T07:00:00+00:00",
-        "indicative_usd": 900100
       }
     ]
   },
