@@ -1,10 +1,10 @@
 [
   {
-    "group_id": "cf516bfa71ff659f",
+    "group_id": "a3e399cc5357d158",
     "title": "Diana’s ‘revenge dress’ sells for record $7.2 million at New York auction - Lifestyle.INQ",
     "category_hint": "other",
-    "articles": 34,
-    "publishers": 33,
+    "articles": 35,
+    "publishers": 34,
     "indicative_usd_values": [
       7190000,
       7196000,
@@ -54,7 +54,8 @@
       "c7063f3971c16d95",
       "21f555f04f1f0b7b",
       "1f8c118f9d88e4e9",
-      "a47c2c5e6949e7c3"
+      "a47c2c5e6949e7c3",
+      "a0c4f24c5a8a25d8"
     ],
     "links": [
       {
@@ -4451,6 +4452,38 @@
         "publisher_url": "https://www.sothebys.com",
         "published_at": "2026-11-20T23:31:28+00:00",
         "indicative_usd": 1310000000
+      }
+    ]
+  },
+  {
+    "group_id": "52d987a1245b9835",
+    "title": "Fraudster Chris Delgado’s luxury jewelry, watches sold at auction for $3 million - Orlando Sentinel",
+    "category_hint": "watch",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      3000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-14T11:03:46+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "35e83241b4ad5210"
+    ],
+    "links": [
+      {
+        "candidate_id": "35e83241b4ad5210",
+        "title": "Fraudster Chris Delgado’s luxury jewelry, watches sold at auction for $3 million - Orlando Sentinel",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVlhEYTYzX2RwdWpJeHk2Qng4MnVvVFJuNXNDblIwYWxFSm5lWmpSdE9WazA4N2s3UmxCcnlRdE5kMFNCeWNTZzZiQldySzRkWFJBdmNKRU5mQTVwdV8weUt3UXcyNTN3aGtDMmQtR0JwSURrVHpCbDR3UFM5VHlfVzd5bTBWeVRGX2tpaG4wZ2RSXzVtWllPWmxMWXEyUWtPeDdIeUZtdmNCLXc0dE91QzVscVhiWEs1SnNKMUxB?oc=5",
+        "publisher_name": "Orlando Sentinel",
+        "publisher_url": "https://www.orlandosentinel.com",
+        "published_at": "2026-12-14T11:03:46+00:00",
+        "indicative_usd": 3000000
       }
     ]
   },
@@ -9995,70 +10028,6 @@
         "publisher_url": "",
         "published_at": "2026-08-17T07:00:00+00:00",
         "indicative_usd": 42900000
-      }
-    ]
-  },
-  {
-    "group_id": "6c71d5218cb7b972",
-    "title": "Jony Ive-designed Ferrari Luce sells for $40M at auction - AppleInsider",
-    "category_hint": "cars",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      40000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-16T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "96e8ef59cecb1d23"
-    ],
-    "links": [
-      {
-        "candidate_id": "96e8ef59cecb1d23",
-        "title": "Jony Ive-designed Ferrari Luce sells for $40M at auction - AppleInsider",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQnd6Tl9PdE1MZExsbEV4aGtSemlWbFlUb1Y0bUxmTzRpVnZGX3g1TWU3bDE5U3VzV3BiRW9WamJGY1NvSDRocWNrazNON1ZzMkZHX3ZFbGtwMFktV0JKVVhFSWo4XzdnNW5Zd0VXSktLYmNadHR4OWxBVHR6eFBnRUU4QTVqUFp6cDhmcmc1U2UzMF9sYTNwWWprd3hjS1E?oc=5",
-        "publisher_name": "AppleInsider",
-        "publisher_url": "https://appleinsider.com",
-        "published_at": "2026-08-16T07:00:00+00:00",
-        "indicative_usd": 40000000
-      }
-    ]
-  },
-  {
-    "group_id": "07a7b348fec692bd",
-    "title": "One-off McLaren F1 GTR sold for a whopping $34.6 million at auction - The Supercar Blog",
-    "category_hint": "cars",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      34600000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-16T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "700457d66dc3f6d3"
-    ],
-    "links": [
-      {
-        "candidate_id": "700457d66dc3f6d3",
-        "title": "One-off McLaren F1 GTR sold for a whopping $34.6 million at auction - The Supercar Blog",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZDd4M3l3SUw4bE5Tb05QcXh3SS1RZ0VZUEpOcHdEQUZNQW9yRHJoUmhUQ1VvYzFpRFVja2c1Ql9WakNlWWJSU0QzX2JiRDlYOWU4RkoyTlBCUUZQVUNuTk05MWFrYTNmNC1mMU1ZYjQ5NFI0b0FKb2JWOU5ONTZFMzFxNWV6V1l2RjJFZTRHNXRXUE84TGFkcmw5d3dQOFY2?oc=5",
-        "publisher_name": "The Supercar Blog",
-        "publisher_url": "https://www.thesupercarblog.com",
-        "published_at": "2026-08-16T07:00:00+00:00",
-        "indicative_usd": 34600000
       }
     ]
   },
