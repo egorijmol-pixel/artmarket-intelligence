@@ -10147,42 +10147,10 @@
     ]
   },
   {
-    "group_id": "0120c686c0dbeaee",
-    "title": "This Fire-Type Starter Pokémon Card Just Sold for $750,000 (And No, It Wasn’t Charizard) - ComicBook.com",
-    "category_hint": "books",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      750000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-10T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "503c364784179d1b"
-    ],
-    "links": [
-      {
-        "candidate_id": "503c364784179d1b",
-        "title": "This Fire-Type Starter Pokémon Card Just Sold for $750,000 (And No, It Wasn’t Charizard) - ComicBook.com",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWhDY2hoYUNWRkxFZUNoMG5iM1NNMmJDT3JYdWJTMkF5OUxrQ0N1OHVGbUZOQ2FJRlNlbmpBd1A1emg4RTFYeTNkaTNOMHFEa2pmazNvTWZjRUsyZDV0OTBKNVAzM0JUWDNiV3JnOFFvZVp6WTNRdUNjaTJPZm1KdlFVM000N1NfSUt1dVFCSHVabGJNMzJDbnhPeXZiSEZlaTRmc0d2eVR3U20teE50bHZvSFdtNzJDOVJySEZBeEE?oc=5",
-        "publisher_name": "ComicBook.com",
-        "publisher_url": "https://comicbook.com",
-        "published_at": "2026-08-10T07:00:00+00:00",
-        "indicative_usd": 750000
-      }
-    ]
-  },
-  {
-    "group_id": "c08484c9806a3468",
+    "group_id": "1d678b9a521e55f0",
     "title": "Christie’s New York Achieves Highest-Ever Watch Auction Total: Record $29.3 Million - Christie's Press",
     "category_hint": "watch",
-    "articles": 1,
+    "articles": 2,
     "publishers": 1,
     "indicative_usd_values": [
       29300000
@@ -10197,9 +10165,19 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
+      "77f1b6dc4100b6df",
       "195a648a8a5bd87b"
     ],
     "links": [
+      {
+        "candidate_id": "77f1b6dc4100b6df",
+        "title": "Christie’s New York Achieves Highest-Ever Watch Auction Total: Record $29.3 Million - Christie's Press",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVHVNZlFlczNhZmdwVTVFY2xRYk5XeGVLQnRaSlBUaUxmWWhZQmppbjZ4QjJBUEpRa0tCa1plU3VsbE9ZSmhhTi0zTk9CMmJ2YlptbkJwODh6SnQ4RjNrMWpBVW9DUlNvc3V5MDZpUGhrRzFhQmt1S0xSb2tEU0lvZXZ2NzhZVlNEbVZlbGVac29LUkNoR2Y3WWFUeXBKMmtMQl9jaDlHUGRzLWtkMVFaNHd2bWtpblVK?oc=5",
+        "publisher_name": "Christie's Press",
+        "publisher_url": "https://press.christies.com",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 29300000
+      },
       {
         "candidate_id": "195a648a8a5bd87b",
         "title": "Christie’s New York Achieves Highest-Ever Watch Auction Total: Record $29.3 Million - Christie's Press",

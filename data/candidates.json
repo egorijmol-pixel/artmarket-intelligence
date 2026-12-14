@@ -2240,6 +2240,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "77f1b6dc4100b6df",
+    "title": "Christie’s New York Achieves Highest-Ever Watch Auction Total: Record $29.3 Million - Christie's Press",
+    "summary": "Christie’s New York Achieves Highest-Ever Watch Auction Total: Record $29.3 Million    Christie's Press",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVHVNZlFlczNhZmdwVTVFY2xRYk5XeGVLQnRaSlBUaUxmWWhZQmppbjZ4QjJBUEpRa0tCa1plU3VsbE9ZSmhhTi0zTk9CMmJ2YlptbkJwODh6SnQ4RjNrMWpBVW9DUlNvc3V5MDZpUGhrRzFhQmt1S0xSb2tEU0lvZXZ2NzhZVlNEbVZlbGVac29LUkNoR2Y3WWFUeXBKMmtMQl9jaDlHUGRzLWtkMVFaNHd2bWtpblVK?oc=5",
+    "published_at": "2026-12-04T08:00:00+00:00",
+    "indicative_usd": 29300000,
+    "category_hint": "watch",
+    "source_name": "Google News: auction \"achieves\" \"$\"",
+    "publisher_name": "Christie's Press",
+    "publisher_url": "https://press.christies.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "195a648a8a5bd87b",
     "title": "Christie’s New York Achieves Highest-Ever Watch Auction Total: Record $29.3 Million - Christie's Press",
     "summary": "Christie’s New York Achieves Highest-Ever Watch Auction Total: Record $29.3 Million    Christie's Press",
@@ -6914,20 +6928,6 @@
     "source_name": "Google News: sports card collectible auction \"sold for\"",
     "publisher_name": "The New York Times",
     "publisher_url": "https://www.nytimes.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "503c364784179d1b",
-    "title": "This Fire-Type Starter Pokémon Card Just Sold for $750,000 (And No, It Wasn’t Charizard) - ComicBook.com",
-    "summary": "This Fire-Type Starter Pokémon Card Just Sold for $750,000 (And No, It Wasn’t Charizard)    ComicBook.com",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWhDY2hoYUNWRkxFZUNoMG5iM1NNMmJDT3JYdWJTMkF5OUxrQ0N1OHVGbUZOQ2FJRlNlbmpBd1A1emg4RTFYeTNkaTNOMHFEa2pmazNvTWZjRUsyZDV0OTBKNVAzM0JUWDNiV3JnOFFvZVp6WTNRdUNjaTJPZm1KdlFVM000N1NfSUt1dVFCSHVabGJNMzJDbnhPeXZiSEZlaTRmc0d2eVR3U20teE50bHZvSFdtNzJDOVJySEZBeEE?oc=5",
-    "published_at": "2026-08-10T07:00:00+00:00",
-    "indicative_usd": 750000,
-    "category_hint": "books",
-    "source_name": "Google News: comic book auction \"sold for\"",
-    "publisher_name": "ComicBook.com",
-    "publisher_url": "https://comicbook.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
