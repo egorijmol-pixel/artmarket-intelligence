@@ -4395,6 +4395,48 @@
     ]
   },
   {
+    "group_id": "d548cc3c53516982",
+    "title": "Ferrari's bespoke Luce EV one-off fetches $40 million at charity auction - ET Auto",
+    "category_hint": "cars",
+    "articles": 2,
+    "publishers": 1,
+    "indicative_usd_values": [
+      40000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-08-18T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "66aaba7b7f0a359e",
+      "5d8d883a09073bf8"
+    ],
+    "links": [
+      {
+        "candidate_id": "66aaba7b7f0a359e",
+        "title": "Ferrari's bespoke Luce EV one-off fetches $40 million at charity auction - ET Auto",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWlBvOUdiSVdQUHRTd2R5MEQyMndvQ2xVanM1NTM2alJ5ZHpocEZQeXNrbG5YblZsRXN0V042TWQ3RHlMMkxnT0lxd0w5QzVrU05YWWtFY1ZyQTVRYXl1dlZsNDRwbmZ2b0M4YWV3amVPcU5LM3ExTGt2S19vWGF4bk9mSVpXdUZlb3lNbDZmZExKU1VGRENZUGdpWEpFVlJ3Rk9DbGhyZ3lSc0dKYm9oRWNJWTNWU1U2c05EdHY4THE1Y3llNUE5MkJuMnRjMm1pRUtSbU0wS2xSN2Nkd0HSAeIBQVVfeXFMTUNDY1VNT2k5MnJRSF91XzF2Q1VJWUU4UUF2WGpvUEVWWVpJNG5vUXd2R2tEenBVd19oS1haTEdObmw5b3BNZ0FzSGFXUmJqUUZ0YzNsazhuWXl0V3JVWndkNTZXd3NMa0RqcG40a0hJdWhybWJXY2NYQXBxcmp6bDgxWDA0VzhBdFpLdjJXeE9iVnl4WWJBdHRzQVdZT05MS0VUTUR0UENpYmJwcUEzc1BWbU9pei1GdG9HaWxXb0FtaUJKRl9EVFpZTFU2ajNFcmpqaUVpLUQ0b0tlQTdtY3N0UQ?oc=5",
+        "publisher_name": "ET Auto",
+        "publisher_url": "https://auto.economictimes.indiatimes.com",
+        "published_at": "2026-08-18T07:00:00+00:00",
+        "indicative_usd": 40000000
+      },
+      {
+        "candidate_id": "5d8d883a09073bf8",
+        "title": "Ferrari's bespoke Luce EV one-off fetches $40 million at charity auction - ET Auto",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWlBvOUdiSVdQUHRTd2R5MEQyMndvQ2xVanM1NTM2alJ5ZHpocEZQeXNrbG5YblZsRXN0V042TWQ3RHlMMkxnT0lxd0w5QzVrU05YWWtFY1ZyQTVRYXl1dlZsNDRwbmZ2b0M4YWV3amVPcU5LM3ExTGt2S19vWGF4bk9mSVpXdUZlb3lNbDZmZExKU1VGRENZUGdpWEpFVlJ3Rk9DbGhyZ3lSc0dKYm9oRWNJWTNWU1U2c05EdHY4THE1Y3llNUE5MkJuMnRjMm1pRUtSbU0wS2xSN2Nkd0HSAeMBQVVfeXFMUE1WWS0xQ2F0ckJvaFV1ZEtiRkhvUjdNOTA5bGQwN3ZwbV9uYzQ0R01rWURHMXBJQUhFejVZNXI1TzNhaERXckxYLTRZcnE4eUNLQjJoUm1Cd2l3NXFLLWNZNDRJUk9HLVVubXNDeWt3RnlnXzgxamxkSExHUnVld0tVY01hSDZNVmgxTE81ems5RWtQZ3ZBZDZ3bGZkT3pSMm56Zkc1anJCMUlMbUY5bWw1TWJxd0M3b294ZEJhV2NlMGVQMjhLWGJycE9kUFhDdGt2bDBxN0E4YXJRXzJVU0tYUG8?oc=5",
+        "publisher_name": "ET Auto",
+        "publisher_url": "https://auto.economictimes.indiatimes.com",
+        "published_at": "2026-08-17T10:55:13+00:00",
+        "indicative_usd": 40000000
+      }
+    ]
+  },
+  {
     "group_id": "710e416aca8f3b61",
     "title": "Sweden’s king buys back royal jewels sold at auction for $1.5 million - Nine.com.au",
     "category_hint": "jewelry",
@@ -9938,38 +9980,6 @@
     ]
   },
   {
-    "group_id": "de140b700fc20ec9",
-    "title": "Ferrari's bespoke Luce EV one-off fetches $40 million at charity auction - ET Auto",
-    "category_hint": "cars",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      40000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-18T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "66aaba7b7f0a359e"
-    ],
-    "links": [
-      {
-        "candidate_id": "66aaba7b7f0a359e",
-        "title": "Ferrari's bespoke Luce EV one-off fetches $40 million at charity auction - ET Auto",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWlBvOUdiSVdQUHRTd2R5MEQyMndvQ2xVanM1NTM2alJ5ZHpocEZQeXNrbG5YblZsRXN0V042TWQ3RHlMMkxnT0lxd0w5QzVrU05YWWtFY1ZyQTVRYXl1dlZsNDRwbmZ2b0M4YWV3amVPcU5LM3ExTGt2S19vWGF4bk9mSVpXdUZlb3lNbDZmZExKU1VGRENZUGdpWEpFVlJ3Rk9DbGhyZ3lSc0dKYm9oRWNJWTNWU1U2c05EdHY4THE1Y3llNUE5MkJuMnRjMm1pRUtSbU0wS2xSN2Nkd0HSAeIBQVVfeXFMTUNDY1VNT2k5MnJRSF91XzF2Q1VJWUU4UUF2WGpvUEVWWVpJNG5vUXd2R2tEenBVd19oS1haTEdObmw5b3BNZ0FzSGFXUmJqUUZ0YzNsazhuWXl0V3JVWndkNTZXd3NMa0RqcG40a0hJdWhybWJXY2NYQXBxcmp6bDgxWDA0VzhBdFpLdjJXeE9iVnl4WWJBdHRzQVdZT05MS0VUTUR0UENpYmJwcUEzc1BWbU9pei1GdG9HaWxXb0FtaUJKRl9EVFpZTFU2ajNFcmpqaUVpLUQ0b0tlQTdtY3N0UQ?oc=5",
-        "publisher_name": "ET Auto",
-        "publisher_url": "https://auto.economictimes.indiatimes.com",
-        "published_at": "2026-08-18T07:00:00+00:00",
-        "indicative_usd": 40000000
-      }
-    ]
-  },
-  {
     "group_id": "34593aaeb1183217",
     "title": "Exclusive model of Ferrari’s first electric car, Luce, sells for record $40 million - CNN",
     "category_hint": "cars",
@@ -9996,38 +10006,6 @@
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2ZGb3JYbVZLN0pOaW56ektqSHFiTkdoLUh5YkNEWnhSalFZQmprMGVxam9idVp3SmdXX2dyYThXazZMTWVNeTVUcmRYd0JCRHg4RktZWm03NDVybC1HYzdkNVJMNU9fcDhtaGlDS21ad0ZqeEpFeVlMaktPS0NzdnVHb19Ldw?oc=5",
         "publisher_name": "CNN",
         "publisher_url": "https://www.cnn.com",
-        "published_at": "2026-08-17T07:00:00+00:00",
-        "indicative_usd": 40000000
-      }
-    ]
-  },
-  {
-    "group_id": "fba10a75a87dd29c",
-    "title": "Ferrari Luce Sells for $40 Million at Charity Auction During Monterey Car Week: 18 outlets compared - NewsCord",
-    "category_hint": "cars",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      40000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-17T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "7ea7df08edf9db0a"
-    ],
-    "links": [
-      {
-        "candidate_id": "7ea7df08edf9db0a",
-        "title": "Ferrari Luce Sells for $40 Million at Charity Auction During Monterey Car Week: 18 outlets compared - NewsCord",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVF9ua1NyVGRvckJtMWEzWjJJQUo2SFRjOVU0TFcxNi0xaVVDN1E1VzVnaHpvN3pZaGNFZV9ia3pqeUlQS2o0U3dZWjNyN0lOdWdLa3FxcEs5Z3JSZ3JtWFpYUlAyaVRhSENydUlNUUZxYk9NdGpzYkNUTzZnVGlDYnRDNmhsX0EwMmo1dkY2RmhDXzdYOEQ4b3c4SHo2OFRtNmpHSkZkTENjV1F3d3RFT0QxU1Z2cnNYaEswQmR6MmtRMFFpY2tSNlJTRkpEbndhZ1VXcE5PaGdLVlRYYXBfQm1XMnBCZw?oc=5",
-        "publisher_name": "NewsCord",
-        "publisher_url": "https://newscord.org",
         "published_at": "2026-08-17T07:00:00+00:00",
         "indicative_usd": 40000000
       }
