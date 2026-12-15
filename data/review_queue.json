@@ -1,10 +1,10 @@
 [
   {
-    "group_id": "4906d26581ebe18b",
+    "group_id": "2496dcd2929a9e49",
     "title": "Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction - KXAN Austin",
     "category_hint": "other",
-    "articles": 38,
-    "publishers": 37,
+    "articles": 39,
+    "publishers": 38,
     "indicative_usd_values": [
       7000000,
       7190000,
@@ -41,6 +41,7 @@
       "bb6d32950c0d08d8",
       "7788d99dbfa3c094",
       "819ab41eadbf7b51",
+      "11b7c2763bf92efd",
       "031d3a18af26adfb",
       "dd9fc01360c7688c",
       "89d9677dfff19e94",
@@ -234,11 +235,11 @@
         "indicative_usd": 7200000
       },
       {
-        "candidate_id": "031d3a18af26adfb",
-        "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - KGW",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHMzejBTbU1XaURnUXAyUFRGd3JENlVydmVsZUViQWVpZTlJSG41ekI4bXp1WFItMEtwSk5PWURmZkZISmdnRmVUTFl0NWdEcFItT3BRZGdFeDdkbVk5R0dRVWU4VGk4bXR3ejZoY0ZYSHFVNGd3VV9mUmo4b2loT1JucGVnZEhOUzRaaC1MZnBobFgxRVN0cHoxd3hrMFJIMVJzM09Wc2VONENzU01KTFpmYTcyZHRTOUZPd201MVQ4eHRJYXVmYkt1bzdSdnRkMGc?oc=5",
-        "publisher_name": "KGW",
-        "publisher_url": "https://www.kgw.com",
+        "candidate_id": "11b7c2763bf92efd",
+        "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - WUSA9",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN0FUTENNQm1tbXZKM2NWY1dWZlZxcDNNRGNOTmhuTE9EMEVGYXVSa0VsbGpJQkNHYTRENXJMQUZzQ3RtQVhBUXZLSzJadWRsZFdZTG9ITkpRaEg2SUZENnJ4aVVTWk9nRmJLVDhtMTVqcVVyOXpjMDE4TmRrTnltd0tDOVdPbkMwX2dFRzRPZTNNcl92eUpqejNZOGlMQjZwODlNWkFkMGdfcFdwSmxORHdLVVZvLTd1STIzTFBRTWo1Wm94eVhzRTlWM2ZSY1E0U2E1RA?oc=5",
+        "publisher_name": "WUSA9",
+        "publisher_url": "https://www.wusa9.com",
         "published_at": "2026-12-09T19:44:00+00:00",
         "indicative_usd": 7200000
       }
@@ -1214,6 +1215,108 @@
     ]
   },
   {
+    "group_id": "a26e608394ec608b",
+    "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
+    "category_hint": "other",
+    "articles": 8,
+    "publishers": 2,
+    "indicative_usd_values": [
+      1200000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-10T09:49:10+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "9aeb66f194f3ae4f",
+      "6029a9f502c48d87",
+      "7c3a9b4f27692fcd",
+      "8db85814428bf88c",
+      "f2433e3820531051",
+      "c68a19fec3e89952",
+      "c4116625f19063ee",
+      "0e5c996ff3904791"
+    ],
+    "links": [
+      {
+        "candidate_id": "9aeb66f194f3ae4f",
+        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFMzZzg5QjQwWS1PWTZOSTRDTmExbWtXZklueENnWXMtRnRvTzF3eDFGeV9sc0loS2Faelp0Ylc2UjQ0cnlrMGROaERwVnpSZ0tCbUpIM0lwNjJHZHFrdDAxUkxJWGs1MVAxRVlNZ09JbnRPcC1LZS00Q2VFYlNmQkhNX1RLWktWd0JVdWppd2tJMnd1R3NYenRqcDF1eVV1QnQtc2NLeEs5NktkaGRrVU0tTERIU3IwQjdzWmd5N2o?oc=5",
+        "publisher_name": "13wham.com",
+        "publisher_url": "https://13wham.com",
+        "published_at": "2026-12-10T09:49:10+00:00",
+        "indicative_usd": 1200000
+      },
+      {
+        "candidate_id": "6029a9f502c48d87",
+        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdzJ5Vi1SUTBtc0NHcHJCbHZpNkRwWWtTSTA5bVFUWkV3TlJfc0Y4RExsZ1Niak9JQ3A1V19qYXNUa05Jdy1DekNrQzVQQlJUYURQd2FONzVJcktOaFpJWVhiX2NWa05aemRnVlBLRzZhemM0cDZ6MlFST21xUmJiRkgxMkZUUlJSRkNDMHhUZnc2UmhyQ2tha29OTkJwRTF4V2dHNmxmNnRGdjQ?oc=5",
+        "publisher_name": "13wham.com",
+        "publisher_url": "https://13wham.com",
+        "published_at": "2026-12-10T09:47:08+00:00",
+        "indicative_usd": 1200000
+      },
+      {
+        "candidate_id": "7c3a9b4f27692fcd",
+        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY2RrZXl2cWVGVzlsc3doNHFBdVBPVnR1ZUI4ZlhQMml5aENPNUdhY3NHSEJ2cjN1N1J1T0haM2t1dHlNZGtqdmNWekNUWE1reGdsdEVZUkNhY3Q5aktzQ1AwZ1FHZTdzUXh4SHYzNGYxTFl4MFFDNXVuLVp3cm54UENmSkhOd3lVQllSdTFIQVhZYXlMcWJjODdDQlhoTkJ3eEpaVG13M3lvOGNNY2hVYzUyRk5nd1A3?oc=5",
+        "publisher_name": "13wham.com",
+        "publisher_url": "https://13wham.com",
+        "published_at": "2026-12-10T02:29:10+00:00",
+        "indicative_usd": 1200000
+      },
+      {
+        "candidate_id": "8db85814428bf88c",
+        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13WHAM-TV",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYllMTkJyTlBJRk9PN082SG0wa01UVlhFazREN1ZZdTRhV0RYdWRhYUVJcFAyMkNETWlZcENwcEtxMGRTcU5rYXpNVGlEMFR0bzdkVUVBNnNEQkFGYWVjczRhZTA1QTZjY09Rdml1MFJ4bzB5d1U1QXFSc093aTJPMmxPU2hDcXZMZGhMX2Nxd2RJOWxZNnl2cVlFcmZpRXZkUkNn?oc=5",
+        "publisher_name": "13WHAM-TV",
+        "publisher_url": "https://13wham.com",
+        "published_at": "2026-12-09T22:57:31+00:00",
+        "indicative_usd": 1200000
+      },
+      {
+        "candidate_id": "f2433e3820531051",
+        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHBBaXZBeTczTmI0ZWhla3FLaWlhODVoMlFBSzZYLUxVUkNYYzViMDFHTml1QVJjQ1VsSEJZVnlVd0R2UXNVNnZqcmNCdFpLNFJvTk5VNHdwQjN5RjdjSkx1a0pOQnV5U1dFSkw2LUxaUWNITXFJSTJNYTZMMzRCRWFNZzBHUjh3SnJQMURnV2F3ZXg3ZVZEY3VnYlpaWUhyLUdRcXpGNHFjQXNiYTREYWt5bHRfQzFf?oc=5",
+        "publisher_name": "13wham.com",
+        "publisher_url": "https://13wham.com",
+        "published_at": "2026-12-09T22:53:50+00:00",
+        "indicative_usd": 1200000
+      },
+      {
+        "candidate_id": "c68a19fec3e89952",
+        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaHotbmphWXplckplbWtQQ2llMUhfZlB2RnhLTVhUWURUMzZ5c0w2cnNoTlhvLUFVam9HUXZRVGFERm8xcWwyOVNDNjJKSjdPVUdpbk91M3ZjZ0FvcTV0RldfUDhBOS1HUHFqcUdBVHZ0UTZFb0RFLVBja002UFhqVzRCaV9hZDl5UDhJdU1zeW53WWp0TGJneTVzWlJQWjJRMjdaR0lJMUkxRW1CdnoxeGMxajlfek9zRXlWM2hpSmc?oc=5",
+        "publisher_name": "13wham.com",
+        "publisher_url": "https://13wham.com",
+        "published_at": "2026-12-09T22:53:50+00:00",
+        "indicative_usd": 1200000
+      },
+      {
+        "candidate_id": "c4116625f19063ee",
+        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOTlDOWJQRTVRQWpqRjBfcFV5Q1p6amhJcFdwZTlDTTAyek4tcmNRSHN4MTVJTzVvamJkN1pMY1M0Z2txTmY0WERPcjZvRmNmdDR5RS0wSEVvX1EzdC1MZjVRNVpaOVg3MGlnYWJ3ajJ3Yl9UYjhhOV9GNlZlVEZKNDczQzJKR3Z1c2gxYTBzdm9CSTZrdlpsUTNJX3JRbHVLdjdGTHNfT0VHaUFpdFE?oc=5",
+        "publisher_name": "13wham.com",
+        "publisher_url": "https://13wham.com",
+        "published_at": "2026-12-09T22:53:50+00:00",
+        "indicative_usd": 1200000
+      },
+      {
+        "candidate_id": "0e5c996ff3904791",
+        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29oeUJlLXJxbjh5NHVWUEdYZU1BbmFwRFV0Zk5YLXlOZUlMVUJUMFZFNzVLS0VuNnZZcnBMeG5kWFYtZmRUcjBxMFFwNG53WUpva054X0dSelpyTVlqWUdjbVJCWDlOLVBaVkc1SmFPUjdYelpoR3BfaWRfVnFMMHNDc3Q2bXJDSmNsbGJqZlN6c1huTGFxUDFoSHMwTGF0MzlBOWM4cTgzdG5pX1F6SlJLSkhWaXRr?oc=5",
+        "publisher_name": "13wham.com",
+        "publisher_url": "https://13wham.com",
+        "published_at": "2026-12-09T22:53:50+00:00",
+        "indicative_usd": 1200000
+      }
+    ]
+  },
+  {
     "group_id": "dbc00a30d0925b0d",
     "title": "Silver soup dish smashes records and sells for almost $16 million at auction - NBC10 Philadelphia",
     "category_hint": "other",
@@ -1312,98 +1415,6 @@
         "publisher_url": "https://apnews.com",
         "published_at": "2026-12-02T10:26:00+00:00",
         "indicative_usd": 16000000
-      }
-    ]
-  },
-  {
-    "group_id": "7526d0b7a35227b1",
-    "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
-    "category_hint": "other",
-    "articles": 7,
-    "publishers": 2,
-    "indicative_usd_values": [
-      1200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-10T09:49:10+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "9aeb66f194f3ae4f",
-      "7c3a9b4f27692fcd",
-      "8db85814428bf88c",
-      "f2433e3820531051",
-      "c68a19fec3e89952",
-      "c4116625f19063ee",
-      "0e5c996ff3904791"
-    ],
-    "links": [
-      {
-        "candidate_id": "9aeb66f194f3ae4f",
-        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFMzZzg5QjQwWS1PWTZOSTRDTmExbWtXZklueENnWXMtRnRvTzF3eDFGeV9sc0loS2Faelp0Ylc2UjQ0cnlrMGROaERwVnpSZ0tCbUpIM0lwNjJHZHFrdDAxUkxJWGs1MVAxRVlNZ09JbnRPcC1LZS00Q2VFYlNmQkhNX1RLWktWd0JVdWppd2tJMnd1R3NYenRqcDF1eVV1QnQtc2NLeEs5NktkaGRrVU0tTERIU3IwQjdzWmd5N2o?oc=5",
-        "publisher_name": "13wham.com",
-        "publisher_url": "https://13wham.com",
-        "published_at": "2026-12-10T09:49:10+00:00",
-        "indicative_usd": 1200000
-      },
-      {
-        "candidate_id": "7c3a9b4f27692fcd",
-        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY2RrZXl2cWVGVzlsc3doNHFBdVBPVnR1ZUI4ZlhQMml5aENPNUdhY3NHSEJ2cjN1N1J1T0haM2t1dHlNZGtqdmNWekNUWE1reGdsdEVZUkNhY3Q5aktzQ1AwZ1FHZTdzUXh4SHYzNGYxTFl4MFFDNXVuLVp3cm54UENmSkhOd3lVQllSdTFIQVhZYXlMcWJjODdDQlhoTkJ3eEpaVG13M3lvOGNNY2hVYzUyRk5nd1A3?oc=5",
-        "publisher_name": "13wham.com",
-        "publisher_url": "https://13wham.com",
-        "published_at": "2026-12-10T02:29:10+00:00",
-        "indicative_usd": 1200000
-      },
-      {
-        "candidate_id": "8db85814428bf88c",
-        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13WHAM-TV",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYllMTkJyTlBJRk9PN082SG0wa01UVlhFazREN1ZZdTRhV0RYdWRhYUVJcFAyMkNETWlZcENwcEtxMGRTcU5rYXpNVGlEMFR0bzdkVUVBNnNEQkFGYWVjczRhZTA1QTZjY09Rdml1MFJ4bzB5d1U1QXFSc093aTJPMmxPU2hDcXZMZGhMX2Nxd2RJOWxZNnl2cVlFcmZpRXZkUkNn?oc=5",
-        "publisher_name": "13WHAM-TV",
-        "publisher_url": "https://13wham.com",
-        "published_at": "2026-12-09T22:57:31+00:00",
-        "indicative_usd": 1200000
-      },
-      {
-        "candidate_id": "f2433e3820531051",
-        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHBBaXZBeTczTmI0ZWhla3FLaWlhODVoMlFBSzZYLUxVUkNYYzViMDFHTml1QVJjQ1VsSEJZVnlVd0R2UXNVNnZqcmNCdFpLNFJvTk5VNHdwQjN5RjdjSkx1a0pOQnV5U1dFSkw2LUxaUWNITXFJSTJNYTZMMzRCRWFNZzBHUjh3SnJQMURnV2F3ZXg3ZVZEY3VnYlpaWUhyLUdRcXpGNHFjQXNiYTREYWt5bHRfQzFf?oc=5",
-        "publisher_name": "13wham.com",
-        "publisher_url": "https://13wham.com",
-        "published_at": "2026-12-09T22:53:50+00:00",
-        "indicative_usd": 1200000
-      },
-      {
-        "candidate_id": "c68a19fec3e89952",
-        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaHotbmphWXplckplbWtQQ2llMUhfZlB2RnhLTVhUWURUMzZ5c0w2cnNoTlhvLUFVam9HUXZRVGFERm8xcWwyOVNDNjJKSjdPVUdpbk91M3ZjZ0FvcTV0RldfUDhBOS1HUHFqcUdBVHZ0UTZFb0RFLVBja002UFhqVzRCaV9hZDl5UDhJdU1zeW53WWp0TGJneTVzWlJQWjJRMjdaR0lJMUkxRW1CdnoxeGMxajlfek9zRXlWM2hpSmc?oc=5",
-        "publisher_name": "13wham.com",
-        "publisher_url": "https://13wham.com",
-        "published_at": "2026-12-09T22:53:50+00:00",
-        "indicative_usd": 1200000
-      },
-      {
-        "candidate_id": "c4116625f19063ee",
-        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOTlDOWJQRTVRQWpqRjBfcFV5Q1p6amhJcFdwZTlDTTAyek4tcmNRSHN4MTVJTzVvamJkN1pMY1M0Z2txTmY0WERPcjZvRmNmdDR5RS0wSEVvX1EzdC1MZjVRNVpaOVg3MGlnYWJ3ajJ3Yl9UYjhhOV9GNlZlVEZKNDczQzJKR3Z1c2gxYTBzdm9CSTZrdlpsUTNJX3JRbHVLdjdGTHNfT0VHaUFpdFE?oc=5",
-        "publisher_name": "13wham.com",
-        "publisher_url": "https://13wham.com",
-        "published_at": "2026-12-09T22:53:50+00:00",
-        "indicative_usd": 1200000
-      },
-      {
-        "candidate_id": "0e5c996ff3904791",
-        "title": "Former Crescent Beach property in Greece sold for $1.2 million at auction - 13wham.com",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29oeUJlLXJxbjh5NHVWUEdYZU1BbmFwRFV0Zk5YLXlOZUlMVUJUMFZFNzVLS0VuNnZZcnBMeG5kWFYtZmRUcjBxMFFwNG53WUpva054X0dSelpyTVlqWUdjbVJCWDlOLVBaVkc1SmFPUjdYelpoR3BfaWRfVnFMMHNDc3Q2bXJDSmNsbGJqZlN6c1huTGFxUDFoSHMwTGF0MzlBOWM4cTgzdG5pX1F6SlJLSkhWaXRr?oc=5",
-        "publisher_name": "13wham.com",
-        "publisher_url": "https://13wham.com",
-        "published_at": "2026-12-09T22:53:50+00:00",
-        "indicative_usd": 1200000
       }
     ]
   },
@@ -1763,6 +1774,79 @@
         "publisher_url": "https://apnews.com",
         "published_at": "2026-11-17T08:00:00+00:00",
         "indicative_usd": 4800000
+      }
+    ]
+  },
+  {
+    "group_id": "a7381292a86284c0",
+    "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
+    "category_hint": "watch",
+    "articles": 5,
+    "publishers": 5,
+    "indicative_usd_values": [
+      5100000,
+      5180000
+    ],
+    "amount_variation_pct": 1.5,
+    "last_publication_at": "2026-12-15T00:06:46+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "07c04109ed5ca229",
+      "d95db665e5fe1808",
+      "d0969c1035a16083",
+      "d50b2d48df61b1bf",
+      "7a15b861cb55dbb3"
+    ],
+    "links": [
+      {
+        "candidate_id": "07c04109ed5ca229",
+        "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTdaSlpWck50N3NKXzZ2ZlFNamM1LXh3R2diVzlDQjB0Q28ycVRYNGZ3VS13ck5Ea2EwcldYRGhYdFdjbGo1bmZkVjN1enFiSS1HT1FtNFJpckg1OE5XRms4ZjRydDFEejRXNU5qV3dTNF9TUFhRV1JXWml2dDdzSXdOOTk3NTVYbVRLbXYxMXNJUi0xczFsTmRLckU4V2FKV3AtdGluc0ZzVjNTN1d5SWNMYTNUbmkzSDExX3lDbWR4OGZ6N0I3VmFsdGpiVW5lTXJKcGVucm0xQQ?oc=5",
+        "publisher_name": "Centurion Jewelry Show",
+        "publisher_url": "https://news.centurionjewelry.com",
+        "published_at": "2026-12-15T00:06:46+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "d95db665e5fe1808",
+        "title": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record - Forbes Australia",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVRXU1RwYTFITm9PbEVRRzgwRTR1cHRUYjgyUzVLMXFuVUljYkFycm9VXzhXeERJNGkxU2lPYjlUZGpxSTB3MDROUGlrajU5ckUzc2hXNU1YN3loWV80QkczcHE1czNGdVBIbUhyaUo3QnpCVWhWS3NmVmRHRk9QdV82NTlFXzJTSjItRGh0cW9ZeHJhZ1VTaGJobk4xRVdfWGUtZ3htQWI?oc=5",
+        "publisher_name": "Forbes Australia",
+        "publisher_url": "https://www.forbes.com.au",
+        "published_at": "2026-12-06T02:00:32+00:00",
+        "indicative_usd": 5100000
+      },
+      {
+        "candidate_id": "d0969c1035a16083",
+        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nc1E4U1JuVlhZaHYzbHZFTVh1dEdGU3BpQVJMMEhvMy1lTEd1b3UtWmtwX0s0NEJFWFlyNlY1N2pDTERzNnZhZGFuckxCSWpYWUl3?oc=5",
+        "publisher_name": "شبكة تواصل الإخبارية",
+        "publisher_url": "https://twaslnews1.twaslnews.com",
+        "published_at": "2026-12-05T01:13:56+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "d50b2d48df61b1bf",
+        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - People.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXZIR2lmQjRpZlRLT09qNTg2a21PcGxNSURDNGN4eTBZNlRBMXFxNDFxRlpXanpYSmJyaHFLSGNaLUtRLW9oT3N5Sm1rUHRVNkJTSGJTZEVCVGR6eUdvWlpPLWlaQ0VGUDRxeldxckFPc1dVQlkyTnBQMFpxQWJWZnNFVG1pN2JCUVc2eDBwS09VSThuSkdwT2ZDb2JzSXdDSWc?oc=5",
+        "publisher_name": "People.com",
+        "publisher_url": "https://people.com",
+        "published_at": "2026-12-05T01:12:37+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "7a15b861cb55dbb3",
+        "title": "Rare Patek Philippe Fetches $5.1 Million, A Christie’s New York Record - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmpZR2lzZWh5eHdUS1NQZnhDdF9jOGl0R1Q2Q2ZGaGxYRlJQTEJQS3B1YVFiSVd6MlJDTUpXQU9FV242bHg0VUdSbWo5c3lQOW5QUS05QXNhbmpNMWxJQW5UaGxSUEZwMVRCdHZtN2ZvanhIS3k1S3JJbkR3RXdVczdzaEo1TGxHd1BkclZFQ0pZUW85WEFKNFI0WjFFQTF6TmgyUHgyMEFZcjFhSTlfb1ZpS0cyUGFSY1c3STVIRQ?oc=5",
+        "publisher_name": "Forbes",
+        "publisher_url": "https://www.forbes.com",
+        "published_at": "2026-12-04T20:27:16+00:00",
+        "indicative_usd": 5100000
       }
     ]
   },
@@ -2669,58 +2753,6 @@
     ]
   },
   {
-    "group_id": "e2125a2fd4597ae9",
-    "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
-    "category_hint": "watch",
-    "articles": 3,
-    "publishers": 3,
-    "indicative_usd_values": [
-      5180000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-05T02:25:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "7250c1f340d205f7",
-      "d0969c1035a16083",
-      "d50b2d48df61b1bf"
-    ],
-    "links": [
-      {
-        "candidate_id": "7250c1f340d205f7",
-        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFQTZITjhFQWZvRDZRLTAzb0RJX1RiVTd3UEliQndRQ1ptZERTYkwzc3BaNVZoQmhlYld4LVZZejdGY0E3dFhkY3hRUjhuM2dhclRqS1ktUDB6Tm9DdnZrcjZ3NzJxVFlVN1JyVlpOUG9VeG5Vd1hXa0tDSWw?oc=5",
-        "publisher_name": "Yahoo News UK",
-        "publisher_url": "https://uk.news.yahoo.com",
-        "published_at": "2026-12-05T02:25:00+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "d0969c1035a16083",
-        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - شبكة تواصل الإخبارية",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nc1E4U1JuVlhZaHYzbHZFTVh1dEdGU3BpQVJMMEhvMy1lTEd1b3UtWmtwX0s0NEJFWFlyNlY1N2pDTERzNnZhZGFuckxCSWpYWUl3?oc=5",
-        "publisher_name": "شبكة تواصل الإخبارية",
-        "publisher_url": "https://twaslnews1.twaslnews.com",
-        "published_at": "2026-12-05T01:13:56+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "d50b2d48df61b1bf",
-        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - People.com",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXZIR2lmQjRpZlRLT09qNTg2a21PcGxNSURDNGN4eTBZNlRBMXFxNDFxRlpXanpYSmJyaHFLSGNaLUtRLW9oT3N5Sm1rUHRVNkJTSGJTZEVCVGR6eUdvWlpPLWlaQ0VGUDRxeldxckFPc1dVQlkyTnBQMFpxQWJWZnNFVG1pN2JCUVc2eDBwS09VSThuSkdwT2ZDb2JzSXdDSWc?oc=5",
-        "publisher_name": "People.com",
-        "publisher_url": "https://people.com",
-        "published_at": "2026-12-05T01:12:37+00:00",
-        "indicative_usd": 5180000
-      }
-    ]
-  },
-  {
     "group_id": "8a7b55f08d214b02",
     "title": "In 2021, a Tom Brady rookie card sold at auction for a record $2.25 million; two months later, a different copy sold for $3.1 million - Yardbarker",
     "category_hint": "other",
@@ -3173,6 +3205,48 @@
     ]
   },
   {
+    "group_id": "b0d9cfdd460200cc",
+    "title": "Napoleon battle-carried sword sells for $3.4 million - WSB-TV",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      3400000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-10T19:06:20+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "3ecb3578411e7ff5",
+      "3c8c5fa997547ab6"
+    ],
+    "links": [
+      {
+        "candidate_id": "3ecb3578411e7ff5",
+        "title": "Napoleon battle-carried sword sells for $3.4 million - WSB-TV",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDlvUXd5R3dXM3I1TzBkc2JVVXRBbWRiN1dtNXZVc3Y5SjcxV0tGSFpic3gyNnVTZXNwenY2alA0OXhYVjB0LVc1dmNvREJCcmJPMUVfYkJfMWhmNTFOc0VsX0k2SURIU2ZGZkh2aU5tZUVZRExidGRrMjNHMnhUR1RjU2lHSTZRN1ozYTBPY0ZtbTY1bmplbHd1M1JVU1N6M3JPTFFEYmxqMTctNFZj0gHDAUFVX3lxTE9Vczh5aWlIXzJHSjRLY2ZOS05jVnNHQmQzQTN4ZXJJUHJKN1BDZHQyVHFlNG5YcEpBZW13Zm52dGNiZVY2UU5iN1Z1bWt0OW4wenNuUHJ6R2N0V3l6QTZoSTBkOWdtMTh5NFA3OUQ2SEladnBtN0xORXRySXBYVFRVUHlBWFZrV0RfdHU0bGtsQVptU0ZHLUkxRFVmYW1DVzFUS2pub29wNUNYUDRwbXltSU1xRGZYWUk0UmY2bDVKNjJnVQ?oc=5",
+        "publisher_name": "WSB-TV",
+        "publisher_url": "https://www.wsbtv.com",
+        "published_at": "2026-12-10T19:06:20+00:00",
+        "indicative_usd": 3400000
+      },
+      {
+        "candidate_id": "3c8c5fa997547ab6",
+        "title": "Sword Napoleon carried into battle on his path to becoming emperor sells for $3.4 million - Boston Herald",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ycGV4TFVPUnlsVXBxY0Z0Sk52eVVUTGtNMEwwVy1hd3NObVlqZTVzekdaRjgzRGhSZXR3S1N0QWRTTV9ScnVCanY5NnZZMXRSRklHb0hPNkcwM3pIYVFKbjZGZWVPQXFPTU44dFhHUjE?oc=5",
+        "publisher_name": "Boston Herald",
+        "publisher_url": "https://www.bostonherald.com",
+        "published_at": "2026-12-10T17:48:47+00:00",
+        "indicative_usd": 3400000
+      }
+    ]
+  },
+  {
     "group_id": "6a6e7f5c5851b763",
     "title": "A Modified 1966 Lincoln Continental Sold for $1.1 Million. KBB Says a 1990s One Is Worth $3,175 - MotorBiscuit",
     "category_hint": "other",
@@ -3384,16 +3458,16 @@
     ]
   },
   {
-    "group_id": "78be1ce43154d87c",
-    "title": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record - Forbes Australia",
+    "group_id": "127bcb470e780e39",
+    "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
     "category_hint": "watch",
     "articles": 2,
     "publishers": 2,
     "indicative_usd_values": [
-      5100000
+      5180000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-06T02:00:32+00:00",
+    "last_publication_at": "2026-12-05T02:25:00+00:00",
     "priority": 2,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -3401,27 +3475,27 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "d95db665e5fe1808",
-      "7a15b861cb55dbb3"
+      "7250c1f340d205f7",
+      "950d5e71a868716e"
     ],
     "links": [
       {
-        "candidate_id": "d95db665e5fe1808",
-        "title": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record - Forbes Australia",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVRXU1RwYTFITm9PbEVRRzgwRTR1cHRUYjgyUzVLMXFuVUljYkFycm9VXzhXeERJNGkxU2lPYjlUZGpxSTB3MDROUGlrajU5ckUzc2hXNU1YN3loWV80QkczcHE1czNGdVBIbUhyaUo3QnpCVWhWS3NmVmRHRk9QdV82NTlFXzJTSjItRGh0cW9ZeHJhZ1VTaGJobk4xRVdfWGUtZ3htQWI?oc=5",
-        "publisher_name": "Forbes Australia",
-        "publisher_url": "https://www.forbes.com.au",
-        "published_at": "2026-12-06T02:00:32+00:00",
-        "indicative_usd": 5100000
+        "candidate_id": "7250c1f340d205f7",
+        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFQTZITjhFQWZvRDZRLTAzb0RJX1RiVTd3UEliQndRQ1ptZERTYkwzc3BaNVZoQmhlYld4LVZZejdGY0E3dFhkY3hRUjhuM2dhclRqS1ktUDB6Tm9DdnZrcjZ3NzJxVFlVN1JyVlpOUG9VeG5Vd1hXa0tDSWw?oc=5",
+        "publisher_name": "Yahoo News UK",
+        "publisher_url": "https://uk.news.yahoo.com",
+        "published_at": "2026-12-05T02:25:00+00:00",
+        "indicative_usd": 5180000
       },
       {
-        "candidate_id": "7a15b861cb55dbb3",
-        "title": "Rare Patek Philippe Fetches $5.1 Million, A Christie’s New York Record - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmpZR2lzZWh5eHdUS1NQZnhDdF9jOGl0R1Q2Q2ZGaGxYRlJQTEJQS3B1YVFiSVd6MlJDTUpXQU9FV242bHg0VUdSbWo5c3lQOW5QUS05QXNhbmpNMWxJQW5UaGxSUEZwMVRCdHZtN2ZvanhIS3k1S3JJbkR3RXdVczdzaEo1TGxHd1BkclZFQ0pZUW85WEFKNFI0WjFFQTF6TmgyUHgyMEFZcjFhSTlfb1ZpS0cyUGFSY1c3STVIRQ?oc=5",
-        "publisher_name": "Forbes",
-        "publisher_url": "https://www.forbes.com",
-        "published_at": "2026-12-04T20:27:16+00:00",
-        "indicative_usd": 5100000
+        "candidate_id": "950d5e71a868716e",
+        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU1pwMWQ1RFo2RWFSZXRrazRaT3hoS0N1cHRSV0JqSktyUl9jY2ZoUDMwcHdqelNVbFFOaS1TWWctSTBldXdMR0R6YzB3NFhOdTN1N09vQlkyTTZsOUhnMklya2s4U1BCWEJqam0xbnlKSmM3aG80NDRobHpRWEFxTXltbGRKMy1YTnl5X0xoeks3UlJZeER2RVVVZ2twNmR1X3oxM21IMUZsOTJkeWNlLVVtRUFZVzdwRGlQMDN5bnY5bVJiRXlXOVd4YjRHYktGTTk3UDJBR0pheFFoQ0NwLU9VWGwzN3ZvQnVpdHhB?oc=5",
+        "publisher_name": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 5180000
       }
     ]
   },
@@ -4059,90 +4133,6 @@
     ]
   },
   {
-    "group_id": "8539bae09363c52d",
-    "title": "Diego Maradona's 'Hand of God' ball falls short of breaking records, but sells for $3.35 million at auction - Yahoo Sports",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      3350000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-23T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "64ad410e630ed6e4",
-      "15498be524439781"
-    ],
-    "links": [
-      {
-        "candidate_id": "64ad410e630ed6e4",
-        "title": "Diego Maradona's 'Hand of God' ball falls short of breaking records, but sells for $3.35 million at auction - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYkt3ZlNGVG5qNTBxZEZLak54V0o5MGVoTnNwb3Z0RDg1aDBZZGR0VEIxT0JwbmFwWEdjck1kMFhqTU5SVFVaLThDY2RJd1AydEh3ZG1rU0pNaUEyWlZqX0pwWXZUNnpodGpiVFRJdWotSlhURF9vdjNrVjhTb2cxR2NqRk94ejNlZlViNFU2akQyT3A3UkVWenNBaXVnTjRBM0xJLUJjMmQ3OUwtWmFPaFNmTEFqY2NHWUp1UGhlRVpaZExwcHZSWEpyMGJZYnZXRWQ2N1pyRzlLSnZCX044WDNFMmJRYXdOR1NYOVN4dVZHVWtM?oc=5",
-        "publisher_name": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "published_at": "2026-08-23T07:00:00+00:00",
-        "indicative_usd": 3350000
-      },
-      {
-        "candidate_id": "15498be524439781",
-        "title": "Diego Maradona’s ‘Hand of God’ ball sells for $3.35 million at auction - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWRLaUVkRE5lUU40TndQa1A3a3YtbXU2UWJGTG1Kak1RRVVjeFJjckJwMGJ6ODdvdVY4MnpKNDZWZ0dtMVkyT2xhWWgyanEzMUExM0FPMHhyZzBLeFA3U3VTLVFLZGVUeW05c3RxaXI2cFl0RlN0ZHV3UnFuS1BLRUk1MmU4c1pKeDFheA?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "",
-        "published_at": "2026-08-23T07:00:00+00:00",
-        "indicative_usd": 3350000
-      }
-    ]
-  },
-  {
-    "group_id": "77a772cab0c009a0",
-    "title": "Luce, the first fully electric car produced by Ferrari, sold for a record $40 million in a charity sale on Saturday, setting a record for the most expensive new vehicle sold at an auction. - Facebook",
-    "category_hint": "cars",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      40000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-18T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "645a41c8612c91ea",
-      "f43a5ee14df7d4b3"
-    ],
-    "links": [
-      {
-        "candidate_id": "645a41c8612c91ea",
-        "title": "Luce, the first fully electric car produced by Ferrari, sold for a record $40 million in a charity sale on Saturday, setting a record for the most expensive new vehicle sold at an auction. - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUm0zNXJBN1NMalFnSGplYkhHVno3WEU2UUQxczlZODNqbWhtX1lTN1d0WlkwdURsRVh2aXp4YzdlRUFVOEZUWnZzNWVEMElibGpmU2Qxc3JiMm9sVWdPdWFmd3pUSDVQX2JHREU4eGs0dDh1SU9LTmdoS09zVmFHdzBiTmo3S3ZaOHZjMjJfNC10dFFXYXlZVE9FS3BEQ0NSU3RQZUFvc2swM0FaZG9CUzZ2MjdabUF1aXZWdy1WWVBSOG1adkg4Y2hVZUNLeF9Fdkt3WUFJanFOUQ?oc=5",
-        "publisher_name": "Facebook",
-        "publisher_url": "https://www.facebook.com",
-        "published_at": "2026-08-18T07:00:00+00:00",
-        "indicative_usd": 40000000
-      },
-      {
-        "candidate_id": "f43a5ee14df7d4b3",
-        "title": "Ferrari’s first electric car fetches record $40 million at Monterey auction - SiliconValley.com",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsRkxMWVloV1U5WDRlSUNmTDdQd1BOdDNaZUR6dXpxNXRocHZmWWFteGFNbE9ubnBCOVg3S084aUpqYkp0N2tCUW5PSWt1VGZPakZGX21pNHNSS0ZEZ0szcmE5ZDZjdjU3MGdRQ0Z3UVJ1LWct0gF6QVVfeXFMTlRLNDFSbjFjQlVOdXVTdi05Ri16VHM1aVhxSllhZ2I0VUYyaDZtTjZ3RFhhdk1mQnNFTGFoM3BNTU9nQ1p3cmdrcXNJcTFBR2FjY1pqOWc5YzRlQURuRDRPN1A5U0ZPbjgtejFQMmxBcTVCRjlsb2czdmc?oc=5",
-        "publisher_name": "SiliconValley.com",
-        "publisher_url": "https://www.siliconvalley.com",
-        "published_at": "2026-08-17T07:00:00+00:00",
-        "indicative_usd": 40000000
-      }
-    ]
-  },
-  {
     "group_id": "e615e28482b1980a",
     "title": "Breaking News: Princess Diana’s “revenge dress” sold at auction for $5.8 million, setting a record for the most expensive dress ever sold. The buyer was not disclosed. https://nyti.ms/4Box3mw - Facebook",
     "category_hint": "books",
@@ -4395,48 +4385,6 @@
     ]
   },
   {
-    "group_id": "d548cc3c53516982",
-    "title": "Ferrari's bespoke Luce EV one-off fetches $40 million at charity auction - ET Auto",
-    "category_hint": "cars",
-    "articles": 2,
-    "publishers": 1,
-    "indicative_usd_values": [
-      40000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-18T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "66aaba7b7f0a359e",
-      "5d8d883a09073bf8"
-    ],
-    "links": [
-      {
-        "candidate_id": "66aaba7b7f0a359e",
-        "title": "Ferrari's bespoke Luce EV one-off fetches $40 million at charity auction - ET Auto",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWlBvOUdiSVdQUHRTd2R5MEQyMndvQ2xVanM1NTM2alJ5ZHpocEZQeXNrbG5YblZsRXN0V042TWQ3RHlMMkxnT0lxd0w5QzVrU05YWWtFY1ZyQTVRYXl1dlZsNDRwbmZ2b0M4YWV3amVPcU5LM3ExTGt2S19vWGF4bk9mSVpXdUZlb3lNbDZmZExKU1VGRENZUGdpWEpFVlJ3Rk9DbGhyZ3lSc0dKYm9oRWNJWTNWU1U2c05EdHY4THE1Y3llNUE5MkJuMnRjMm1pRUtSbU0wS2xSN2Nkd0HSAeIBQVVfeXFMTUNDY1VNT2k5MnJRSF91XzF2Q1VJWUU4UUF2WGpvUEVWWVpJNG5vUXd2R2tEenBVd19oS1haTEdObmw5b3BNZ0FzSGFXUmJqUUZ0YzNsazhuWXl0V3JVWndkNTZXd3NMa0RqcG40a0hJdWhybWJXY2NYQXBxcmp6bDgxWDA0VzhBdFpLdjJXeE9iVnl4WWJBdHRzQVdZT05MS0VUTUR0UENpYmJwcUEzc1BWbU9pei1GdG9HaWxXb0FtaUJKRl9EVFpZTFU2ajNFcmpqaUVpLUQ0b0tlQTdtY3N0UQ?oc=5",
-        "publisher_name": "ET Auto",
-        "publisher_url": "https://auto.economictimes.indiatimes.com",
-        "published_at": "2026-08-18T07:00:00+00:00",
-        "indicative_usd": 40000000
-      },
-      {
-        "candidate_id": "5d8d883a09073bf8",
-        "title": "Ferrari's bespoke Luce EV one-off fetches $40 million at charity auction - ET Auto",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWlBvOUdiSVdQUHRTd2R5MEQyMndvQ2xVanM1NTM2alJ5ZHpocEZQeXNrbG5YblZsRXN0V042TWQ3RHlMMkxnT0lxd0w5QzVrU05YWWtFY1ZyQTVRYXl1dlZsNDRwbmZ2b0M4YWV3amVPcU5LM3ExTGt2S19vWGF4bk9mSVpXdUZlb3lNbDZmZExKU1VGRENZUGdpWEpFVlJ3Rk9DbGhyZ3lSc0dKYm9oRWNJWTNWU1U2c05EdHY4THE1Y3llNUE5MkJuMnRjMm1pRUtSbU0wS2xSN2Nkd0HSAeMBQVVfeXFMUE1WWS0xQ2F0ckJvaFV1ZEtiRkhvUjdNOTA5bGQwN3ZwbV9uYzQ0R01rWURHMXBJQUhFejVZNXI1TzNhaERXckxYLTRZcnE4eUNLQjJoUm1Cd2l3NXFLLWNZNDRJUk9HLVVubXNDeWt3RnlnXzgxamxkSExHUnVld0tVY01hSDZNVmgxTE81ems5RWtQZ3ZBZDZ3bGZkT3pSMm56Zkc1anJCMUlMbUY5bWw1TWJxd0M3b294ZEJhV2NlMGVQMjhLWGJycE9kUFhDdGt2bDBxN0E4YXJRXzJVU0tYUG8?oc=5",
-        "publisher_name": "ET Auto",
-        "publisher_url": "https://auto.economictimes.indiatimes.com",
-        "published_at": "2026-08-17T10:55:13+00:00",
-        "indicative_usd": 40000000
-      }
-    ]
-  },
-  {
     "group_id": "710e416aca8f3b61",
     "title": "Sweden’s king buys back royal jewels sold at auction for $1.5 million - Nine.com.au",
     "category_hint": "jewelry",
@@ -4565,6 +4513,38 @@
     ]
   },
   {
+    "group_id": "817a95df9a337c3c",
+    "title": "Thomas Newman bought a 1933 Babe Ruth card for $20,000 in the mid-1990s; after his 2021 death, it sold for a record $4.2 million - Athlon Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      4200000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-12T15:14:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "81580c5de057d019"
+    ],
+    "links": [
+      {
+        "candidate_id": "81580c5de057d019",
+        "title": "Thomas Newman bought a 1933 Babe Ruth card for $20,000 in the mid-1990s; after his 2021 death, it sold for a record $4.2 million - Athlon Sports",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNF9rUVl6UUotWTBQVk9lRlZEMlFLYjFLR2Vfc3R4X2tKMDhKNFhQVW5kUWFFS29SQUVxS1RZazNVQTI4MjdWbjdDa0JNR2E4WVMtcHhtZXRWYkJ1aHdmdENFV3lncnVRSy1EWU5SVWlwNjlqWWtzWmlHSnZjWFNLUHc3NlpYd2JUNExuQlhnV2xMc3E0ZWJtdmhxd1NMVWIxVGtnZlJfdw?oc=5",
+        "publisher_name": "Athlon Sports",
+        "publisher_url": "https://athlonsports.com",
+        "published_at": "2026-12-12T15:14:00+00:00",
+        "indicative_usd": 4200000
+      }
+    ]
+  },
+  {
     "group_id": "743b7a66de9fa60f",
     "title": "New Bedford's United Fishermen’s Club property sold for $1 million at foreclosure auction - Fall River Herald News",
     "category_hint": "other",
@@ -4624,38 +4604,6 @@
         "publisher_name": "FOX 5 New York",
         "publisher_url": "https://www.fox5ny.com",
         "published_at": "2026-12-10T18:47:15+00:00",
-        "indicative_usd": 3400000
-      }
-    ]
-  },
-  {
-    "group_id": "7ff8860c84a6f446",
-    "title": "Sword Napoleon carried into battle on his path to becoming emperor sells for $3.4 million - Boston Herald",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      3400000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-10T17:48:47+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "3c8c5fa997547ab6"
-    ],
-    "links": [
-      {
-        "candidate_id": "3c8c5fa997547ab6",
-        "title": "Sword Napoleon carried into battle on his path to becoming emperor sells for $3.4 million - Boston Herald",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ycGV4TFVPUnlsVXBxY0Z0Sk52eVVUTGtNMEwwVy1hd3NObVlqZTVzekdaRjgzRGhSZXR3S1N0QWRTTV9ScnVCanY5NnZZMXRSRklHb0hPNkcwM3pIYVFKbjZGZWVPQXFPTU44dFhHUjE?oc=5",
-        "publisher_name": "Boston Herald",
-        "publisher_url": "https://www.bostonherald.com",
-        "published_at": "2026-12-10T17:48:47+00:00",
         "indicative_usd": 3400000
       }
     ]
@@ -7896,6 +7844,38 @@
     ]
   },
   {
+    "group_id": "b8486e47fc0c1a36",
+    "title": "Brazil awards all 8 transmission lots for R$ 8.8 billion and achieves a 50% discount - Energía Estratégica",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      8800000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-02T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "5d62275e089da421"
+    ],
+    "links": [
+      {
+        "candidate_id": "5d62275e089da421",
+        "title": "Brazil awards all 8 transmission lots for R$ 8.8 billion and achieves a 50% discount - Energía Estratégica",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZDhiOTFjS2VwZUt5ZXlxQ196b2lPU0l6c19vTUMxdWNycndzUnVUcGVUZkY3d1Q2NXJfeUxtYUo1bHNiczBJVVN1WHNNRXZkc2FkUWZ6ZC1QMDBMeUd6ZHNWN1EwUDBMM0pqWkpBZV85c0pkUHg5RUxZZnY2dVRpWW1JV2VFb2VzczZNZ2tucXZvNTUyeXh2ZkZRRENMYTRPbTdYRDdhZmtRcmZxSlo0djFTTFNsSFM0ZGVlWmtJZlZKMk5INmlyYlI2RmVLSUItMG9HX2U5a3QyRzMxelRBMWFSRQ?oc=5",
+        "publisher_name": "Energía Estratégica",
+        "publisher_url": "https://www.energiaestrategica.com",
+        "published_at": "2026-11-02T08:00:00+00:00",
+        "indicative_usd": 8800000000
+      }
+    ]
+  },
+  {
     "group_id": "b4cf7ad35d320fbe",
     "title": "Ferrari Daytona SP3 sells for $18.5 million at auction in Las Vegas - The Supercar Blog",
     "category_hint": "cars",
@@ -9948,16 +9928,16 @@
     ]
   },
   {
-    "group_id": "8c651019ac41445b",
-    "title": "15 Rare Banknotes That Sold for Serious Money (One Sold for Over $3 Million) - 24/7 Wall St.",
-    "category_hint": "coins",
+    "group_id": "14c6f6feb23ece2d",
+    "title": "Diego Maradona's 'Hand of God' ball falls short of breaking records, but sells for $3.35 million at auction - Yahoo Sports",
+    "category_hint": "other",
     "articles": 1,
     "publishers": 1,
     "indicative_usd_values": [
-      3000000
+      3350000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-20T07:00:00+00:00",
+    "last_publication_at": "2026-08-23T07:00:00+00:00",
     "priority": 1,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -9965,49 +9945,17 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "2d90759e70d45475"
+      "64ad410e630ed6e4"
     ],
     "links": [
       {
-        "candidate_id": "2d90759e70d45475",
-        "title": "15 Rare Banknotes That Sold for Serious Money (One Sold for Over $3 Million) - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUDg3U0dLNUVBMnpzamNGRlF4cmJJN1VZRWVURFB3cGRzcE5WWjBDS1hjYlJIN2t6UmVXcHNseTlSaWZFNGhiSV9pVTBBNmFBbXc1WExKTE04QlhDa2FwbjBteHJFQnR3Z3ZKdWZuY2ZfaWVaOEdWRTRBLTMwT1hHaURLNGNXM3BEMzZ0NmxCZlEwMzhEclhZdkpsYmo2cVlvNmxKMXZaa253STQ4dzdKNVoxUy1TOGhf?oc=5",
-        "publisher_name": "24/7 Wall St.",
-        "publisher_url": "https://247wallst.com",
-        "published_at": "2026-08-20T07:00:00+00:00",
-        "indicative_usd": 3000000
-      }
-    ]
-  },
-  {
-    "group_id": "34593aaeb1183217",
-    "title": "Exclusive model of Ferrari’s first electric car, Luce, sells for record $40 million - CNN",
-    "category_hint": "cars",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      40000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-08-17T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "90fa659587b64a32"
-    ],
-    "links": [
-      {
-        "candidate_id": "90fa659587b64a32",
-        "title": "Exclusive model of Ferrari’s first electric car, Luce, sells for record $40 million - CNN",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2ZGb3JYbVZLN0pOaW56ektqSHFiTkdoLUh5YkNEWnhSalFZQmprMGVxam9idVp3SmdXX2dyYThXazZMTWVNeTVUcmRYd0JCRHg4RktZWm03NDVybC1HYzdkNVJMNU9fcDhtaGlDS21ad0ZqeEpFeVlMaktPS0NzdnVHb19Ldw?oc=5",
-        "publisher_name": "CNN",
-        "publisher_url": "https://www.cnn.com",
-        "published_at": "2026-08-17T07:00:00+00:00",
-        "indicative_usd": 40000000
+        "candidate_id": "64ad410e630ed6e4",
+        "title": "Diego Maradona's 'Hand of God' ball falls short of breaking records, but sells for $3.35 million at auction - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYkt3ZlNGVG5qNTBxZEZLak54V0o5MGVoTnNwb3Z0RDg1aDBZZGR0VEIxT0JwbmFwWEdjck1kMFhqTU5SVFVaLThDY2RJd1AydEh3ZG1rU0pNaUEyWlZqX0pwWXZUNnpodGpiVFRJdWotSlhURF9vdjNrVjhTb2cxR2NqRk94ejNlZlViNFU2akQyT3A3UkVWenNBaXVnTjRBM0xJLUJjMmQ3OUwtWmFPaFNmTEFqY2NHWUp1UGhlRVpaZExwcHZSWEpyMGJZYnZXRWQ2N1pyRzlLSnZCX044WDNFMmJRYXdOR1NYOVN4dVZHVWtM?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-08-23T07:00:00+00:00",
+        "indicative_usd": 3350000
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-12-15T08:24:54.335410+00:00",
+  "last_attempt_utc": "2026-12-15T14:08:16.605097+00:00",
   "sources_checked": 10,
   "sources_ok": 10,
   "candidates_count": 500,
@@ -9,31 +9,31 @@
       "name": "Google News: auction \"sold for\" \"million\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 0
+      "new_candidates": 3
     },
     {
       "name": "Google News: collectible auction \"sells for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 35
+      "new_candidates": 36
     },
     {
       "name": "Google News: auction \"achieves\" \"$\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 22
+      "new_candidates": 24
     },
     {
       "name": "Google News: private sale art collectible \"million\"",
       "status": "ok",
-      "articles_seen": 78,
-      "new_candidates": 16
+      "articles_seen": 77,
+      "new_candidates": 17
     },
     {
       "name": "Google News: vintage car auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 3
+      "new_candidates": 4
     },
     {
       "name": "Google News: rare coin auction \"sold\"",
@@ -45,25 +45,25 @@
       "name": "Google News: jewelry diamond auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 15
+      "new_candidates": 14
     },
     {
       "name": "Google News: sports card collectible auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 11
+      "new_candidates": 10
     },
     {
       "name": "Google News: comic book auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 19
+      "new_candidates": 20
     },
     {
       "name": "Google News: watch auction \"sold for\" million",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 8
+      "new_candidates": 14
     }
   ],
   "notice": "RSS-публикации являются кандидатами, не подтверждёнными продажами."
