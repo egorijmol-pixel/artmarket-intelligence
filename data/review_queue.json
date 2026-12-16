@@ -1,18 +1,19 @@
 [
   {
-    "group_id": "092efc142010f503",
-    "title": "Diana’s ‘revenge dress’ sells for record $7.2 million at New York auction - Lifestyle.INQ",
+    "group_id": "74d27f0efd5aef97",
+    "title": "Princess Diana’s Revenge Dress Sells for a Record $7.2 Million - Antique Trader",
     "category_hint": "other",
-    "articles": 37,
-    "publishers": 36,
+    "articles": 44,
+    "publishers": 42,
     "indicative_usd_values": [
+      7000000,
       7190000,
       7196000,
       7200000,
       8700000
     ],
-    "amount_variation_pct": 17.4,
-    "last_publication_at": "2026-12-12T22:36:00+00:00",
+    "amount_variation_pct": 19.5,
+    "last_publication_at": "2026-12-16T14:48:20+00:00",
     "priority": 2,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника",
@@ -21,6 +22,10 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
+      "2b6b94ea0d26c61b",
+      "9f36f986b9719d2b",
+      "075291dcfef7a458",
+      "47443a5d64d0106b",
       "2da9fa75d821c625",
       "3edf2d8bc8258a78",
       "323d85e8488dc295",
@@ -30,6 +35,8 @@
       "90740c4fa8eae72f",
       "8f6ae58cef1c4e1d",
       "3b5b054ff8f6f6b5",
+      "26e1b5d6e5560c54",
+      "1a14560e8b88ea8d",
       "00ce3589b941737d",
       "ac8c1d16cf688f03",
       "bdf624f0d55411f8",
@@ -48,6 +55,7 @@
       "665ab93eceb678e0",
       "ad48f234eb4dca2f",
       "973c11e00e76fc13",
+      "1307e1ae84d10556",
       "697ca735ba5ee9d4",
       "94b3a93596d7671e",
       "a0c807dd8436ad36",
@@ -60,6 +68,42 @@
       "a0c4f24c5a8a25d8"
     ],
     "links": [
+      {
+        "candidate_id": "2b6b94ea0d26c61b",
+        "title": "Princess Diana’s Revenge Dress Sells for a Record $7.2 Million - Antique Trader",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XQmVqeHVqUWljWEM0STNWbjlSZFQzRHowSXM5UU5kS0dHd2JtQW9JTTBHc0xVY29CUUdqR0Rxb250akhJTzBmSm1ZYTlCZExRemdUdVhDZHpIa2hLbHpwQVR0TnZYcUxxeVN0Tk1LVFJuR2F2MkpaanlyQ0ZlZw?oc=5",
+        "publisher_name": "Antique Trader",
+        "publisher_url": "https://www.antiquetrader.com",
+        "published_at": "2026-12-16T14:48:20+00:00",
+        "indicative_usd": 7200000
+      },
+      {
+        "candidate_id": "9f36f986b9719d2b",
+        "title": "Princess Diana's Revenge Dress Auction Sold for $7.2 Million · EIA - eia.media",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ0FnUnFjcWYyUkhVZlF2ZGNZaVJvbXYtbDNNX2VDaERuVUZoOXN5MHk2SDFiY195YzBqTDMzR3ZNYVdWelpDQWd4d2pjR2x0TmNRNDJqbmtwLVR2dGM2cnJHcVk0OGZHWDl4Z2lydnNzZnh3NTBqY091OWlLMC1pdy1jZmxERi1kZ3ZodFNBUWVNMjZTX0Rn?oc=5",
+        "publisher_name": "eia.media",
+        "publisher_url": "https://eia.media",
+        "published_at": "2026-12-15T18:07:15+00:00",
+        "indicative_usd": 7200000
+      },
+      {
+        "candidate_id": "075291dcfef7a458",
+        "title": "Princess Diana’s legendary dress sells for $7.2 million, breaking luxury auction record - dukagjini.com",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVzgtdTVmX0d3UTh6NHZqR0pMZkd0eGc1Q0Q0RlpOeVVhSG9WWFlFemsxU0NrcXJXa0x5amxDVHVwa0toVHJtYTJZS1ZvUDdkOHViR2pCckxjejF0ZUNVeEVWOVZCRGxXWkthN2JxWlg1OTAteDdfbzlLbUVFSFYtaHBLZ1FyX1U4WjhCNUU2dk9taEdISWJnblpIdmhobzhvMlNqMm05TEU1Sm9UcVlj?oc=5",
+        "publisher_name": "dukagjini.com",
+        "publisher_url": "https://www.dukagjini.com",
+        "published_at": "2026-12-15T13:26:55+00:00",
+        "indicative_usd": 7200000
+      },
+      {
+        "candidate_id": "47443a5d64d0106b",
+        "title": "Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction - KXAN Austin",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3BOMUkxVXZ4R1l0SW1kZF9VVnZrMlN4V0dhalNwVzVTSnBjbWtUWGFSNFNVaDc1Q0JlLVhIamhsdVAzUFQtQ0p3dUpoUnZza2RrU0plaVI1WU9JTW9qTWc0WWNCT3lnbG1JcUVoUGQtbzUxRG1SbFBidnpvWTVKZHUzNVhSa3ZZbkFCNFVUeUtiQ0JUb2VRQlBsX3jSAaIBQVVfeXFMTjlKNnAyUmN6Qkp4TTN0Ymw1TnN5RWZObXJIQzgyZjBERDcyYTYwaFA1MHZBM2ZXcFVwNDh1TEVLVVVkeDh6RkdGdEdHYVhJWTMtMy13LXQ4SWFJREprd2h2eDFzdFlKTG1YLW5WbFRCcU9KbEF6ZjFlczFSZGsxS3pERjBhdVhLQ0hhSXN0WjVYWmdmOThJQk1VNno4LVI4VVln?oc=5",
+        "publisher_name": "KXAN Austin",
+        "publisher_url": "https://www.kxan.com",
+        "published_at": "2026-12-13T21:54:11+00:00",
+        "indicative_usd": 7200000
+      },
       {
         "candidate_id": "2da9fa75d821c625",
         "title": "Diana’s ‘revenge dress’ sells for record $7.2 million at New York auction - Lifestyle.INQ",
@@ -142,6 +186,24 @@
         "indicative_usd": 7200000
       },
       {
+        "candidate_id": "26e1b5d6e5560c54",
+        "title": "Princess Diana's historic dress sold at auction for over $7 million - LIGA.net",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMktuekFPb21fajJ2YXVmVDhTbG9XeW03TGs4d05zRlp5ZzMxUjBLdUZhbTJJVXNfUlVYQUdXdlB5WVhmeVVDa2x2dHJ2dFJzS3hLTjlmSjY0WGJMR1BuTWdUYjVGTjRuLVJaemp2M0ZUaVVaRFZmczNqamd0OWZ4X3I1NUthb0xmYXZheXFsLTdIdEd0VG9oWjRud0dBNm9QTkM4cV930gGrAUFVX3lxTFBNUHFCWVVmSVpjNWNuTHN5ckQ5Z3l2a0pKT0E2NlNYODFTWmVjWWdFWkJyTTE4bUQ5eml3cG5wRmktRFdVcnI3Vm1hdHRiczVTcExCRFBCSVpLenZFbkZvbWdnNDhTRi1oMXloajZrMl9rSWgxRzNFMlNNR0hnWlFnaEFEMUtjbFJqdjRteDdGYWpJTjFiRzhZakd2ZklEdWE1VjBrUTlVcWdSYw?oc=5",
+        "publisher_name": "LIGA.net",
+        "publisher_url": "https://life.liga.net",
+        "published_at": "2026-12-10T10:44:46+00:00",
+        "indicative_usd": 7000000
+      },
+      {
+        "candidate_id": "1a14560e8b88ea8d",
+        "title": "Princess Diana's 'revenge dress' sold at auction for $7.2 million to museum in Chile - ABC11 News",
+        "url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxOYlZ1Qk03V3g1ZkFWa25GWjBsZW81dU5YYlRKN0NmME1NTHNNak82Tklqak9ORW44a2ZMMmhfNUNfN3NDSmRiakt5emhJYURza1U5Y1VtUlh5MUJmSUh6SGtGUWJvVkhZNFhaRWVtcUVjemRQUjI5VmhhZlAtRzZlWWVMV01Oa3lnT1V2VzNVS2FOX21RbEJYcUFYY1FCV2gxcGlRYW1CZGZMOF92SERFNVFZWVltZW1JemV1QVhnUzVJR3VRRkRjZkVnT2lka1Exd0Z2d21PY0FoZUFwdXBwLTR5YUhqTDBGTUJ4alBlX1JVMllXbEdqdkFDb1draHZTNGFGLVp3Yy1pQTdwM1dyM3A4aDF6bFdXNUJKdGNjc3B1UG54U3RmNGd4MDFCWVVTQWcyRzZhemd1bG0wRVdYY1kteGg3WjhiendlN2tac0V6UEtXdGJ2STBscTItdlRXVnZseVZ2bXBGQnZSV3VNRm8zd2hqc2lhMllxRlp3Vl9ld1NHMU9IOXV6ZU9wXy1NdjMzcUxiUDEzN3ZsVG9pbm5MM0dlVEZfeWpkMHdWWEhFeWRXMXRjNnFJTHIxS1RvdWNCTXJLUnNhWmszUjdqRzE2MHpvanhqeHhJVVBVYk1tZF9iTkx3UUZxWXMtNWJDaHA1bkY3N18zUW90ajgyb1FpMFJrajV3ZXozejZ1b1phd2w5REZRWE84Y1JnZERmWWdfaVRxZjd4RHV5bEU0NGVBZjByTDJDeTFTbUJ4NXNodEEtd2lxd001Z3Vqbjg4eGNNRW9xd1dUSHZBa01WZEktQXBRVjVHeGlDWVFZWDVjZ2FhSllvalJBRUM1aDNEN09pcWdBZnFEcXI3Z1FYLV9uYjlKMzB2UXpnempTSGZhUWRRcVBMM3VPQnF5R0stTXlQS2x0c3lHTEhxSHFfODd6NkJrZndVbkFpQ2RCR1FCZFd6ZjdOQ0JJWjVBUnRsT1Q5VVFFa05YZnl5LVJCTXBwQ0RnWS03clh1RjVYVEhIRUc2ay1sUG5jaVZPOTVvcTN2QklMZHY4a0IteGpjV0MwMVZ6b05xMExDeE9OUlFZSGk3UUQ5Z2htLXlpZkJkc1o5eDNXcjg3aU9aellQQ1NXVUdnN0hjMlF3emhTRjk3azh0eHJ1MjNrbDJCNTFvUURpM2Y4TGk0WEl2TE1uOHNNdXBRZWFOQVJxNUxIMjdzSERsUTJHaVNGVUZpajRJd0hQNjVMNjZ0dGRwSGRoR2s0RXRab0hneE1sOG1WOG1JV1A4R0t1RUJhb1JhNWkyTnhtandzZFNlaXpKNC1pdmxXNlVzNk9SY3o3YjJIVzZkdkhKYWlSSjd4UkpDOVlnMnJfWnhvc2RZN2ZkTEc4V19lSXA?oc=5",
+        "publisher_name": "ABC11 News",
+        "publisher_url": "https://abc11.com",
+        "published_at": "2026-12-10T08:00:00+00:00",
+        "indicative_usd": 7200000
+      },
+      {
         "candidate_id": "00ce3589b941737d",
         "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record - CNBC",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDBPS1Z0WVkwd2lVMjFKUGtTY19iU0M3blh6dUNpN2QtSnYxTDYyTGhQZWFRdEtOLWpmTHpxVVlCbXp3dUkxZFBpRGdjYkNFdV9Hd01YbkFXOTZwNzY4aDdBM3NHcS1PT3FISnlQRmRvUVhLRkpNMk5WMHBUTDZJeTlhOGRzRmfSAYwBQVVfeXFMTUVfbXFKcDB2MU11bXcwMTdOcXJvc1o5Y3hGV1FyWmJ1bU83YjMyWkhOT0ZBQ1J1UEFYVmdzRTRQWUZxWVRLdUxkUDdCR1BSSWxjbFY1Tm1lWEloc3Azdm1iUEx0MHM2NExaaDMycHJzWmE5blQwYzZBcWIyODhBMGJjZkpVek84RW5wWFI?oc=5",
@@ -185,60 +247,6 @@
         "publisher_url": "https://www.news8000.com",
         "published_at": "2026-12-09T22:09:46+00:00",
         "indicative_usd": 7190000
-      },
-      {
-        "candidate_id": "bb6d32950c0d08d8",
-        "title": "The New York Times. . Princess Diana’s famous “revenge dress” was sold for $5.8 million, or a total of $7.2 million including the buyer’s premium. The price set a world record for any fashion garment sold at auction. Vanessa Friedman, our chief fashion critic, explains why the dress resonates. https",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXdBZm9vMTJNcUpqRDgwMjRBR1FmQjlKRFdqYzRURnNXRVRQR0lLLXdhdUctRlV1ZUxCWVVEcmJxM1pHUVR3SGU5bFotNzBDN0hoNTFfaDdvTlJfNUNCMzFLODlHb1ZUUmUtWU5CbmhWRE5kUlgybVlSbVpzM19tNWJydl9JaXhqSjZHcXRYbVY3V2RKTjZLRHJvQnZjenROaWNNTV9MalR4dFJUN0RjZ3Qxdw?oc=5",
-        "publisher_name": "Facebook",
-        "publisher_url": "https://www.facebook.com",
-        "published_at": "2026-12-09T19:50:06+00:00",
-        "indicative_usd": 7200000
-      },
-      {
-        "candidate_id": "d36f6cde2b5f7558",
-        "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - KVUE",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdFJtRjJaOF9GRzF5Q0xtQjhSY2dtdVJVc3lsZURlMWNMdkcxMHVGVXdMbGRTeHVzYlpUY1lMWmktVnVXUld6UXFKbGxBWWtlZ1p1T05ET2R0cndOTXIyd3hFdHZnYkVmS3dLb3BKdmNfYUFSdjI0VnRiVnpBNHc4UnF6R0QxeU13Zk9BeGdUdmw1cjJfT3VMcmRHNHVWTG1hckxKbzkzcXVTLUd2RTQ0U3A3WGxGS2xfUE8xVHc0YnVCckRWX283NHZVX1FIWFkwYWJR?oc=5",
-        "publisher_name": "KVUE",
-        "publisher_url": "https://www.kvue.com",
-        "published_at": "2026-12-09T19:47:48+00:00",
-        "indicative_usd": 7200000
-      },
-      {
-        "candidate_id": "7788d99dbfa3c094",
-        "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - wwltv.com",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0xqUEtkWEtlb0p1Zks5TjRHLTl4Mmc1U1BFakZ4UlBRV1BlODVKeFJSN0FVWHgwR2Y2WWNNMHJmQUkwZXo1SWpKYkwwWkptMGhLM093eGFjOHJscXZNOXBSSW5qalNBeFk2VllZZ1VzLXE4dG5FbmswalNXcm0xekpjaE5ETklDNUNNVVBSclNyMFNjZW1XM3VRQTI4cHZYVHhSSzBVR25HS0FHai1TRUY3U2tuOW8xdG1na0hCMEdBOWs2cmhmTDVreE1XWTRJVG9oZA?oc=5",
-        "publisher_name": "wwltv.com",
-        "publisher_url": "https://www.wwltv.com",
-        "published_at": "2026-12-09T19:46:28+00:00",
-        "indicative_usd": 7200000
-      },
-      {
-        "candidate_id": "819ab41eadbf7b51",
-        "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - WBIR",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSl9DNVp1SERUNE81MHI0SU9QbzNienZFWkJjN0hqQjhPT3dIRjR0NDdhZkRXckF4WTZ3S2JRVW9QX0FXYVJjOVo1akZydURsbWZCaXdyVEJZdVR3QTVVNktLYUh5TXR2UGNtanJxVlIyX0xFR3BRdzByN3JSYWI3MzBYSzRsN3ZDeWlEdVI0OEwxRkpZYUF2el9ZZUJ6cU9GRUd0cTRRR0RjTTZhOHgzYVVyX0ZJWElJTGw1RW82NVB3a0NTd0hRT0l6V19BV3FSc3lF?oc=5",
-        "publisher_name": "WBIR",
-        "publisher_url": "https://www.wbir.com",
-        "published_at": "2026-12-09T19:44:00+00:00",
-        "indicative_usd": 7200000
-      },
-      {
-        "candidate_id": "11b7c2763bf92efd",
-        "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - WUSA9",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN0FUTENNQm1tbXZKM2NWY1dWZlZxcDNNRGNOTmhuTE9EMEVGYXVSa0VsbGpJQkNHYTRENXJMQUZzQ3RtQVhBUXZLSzJadWRsZFdZTG9ITkpRaEg2SUZENnJ4aVVTWk9nRmJLVDhtMTVqcVVyOXpjMDE4TmRrTnltd0tDOVdPbkMwX2dFRzRPZTNNcl92eUpqejNZOGlMQjZwODlNWkFkMGdfcFdwSmxORHdLVVZvLTd1STIzTFBRTWo1Wm94eVhzRTlWM2ZSY1E0U2E1RA?oc=5",
-        "publisher_name": "WUSA9",
-        "publisher_url": "https://www.wusa9.com",
-        "published_at": "2026-12-09T19:44:00+00:00",
-        "indicative_usd": 7200000
-      },
-      {
-        "candidate_id": "031d3a18af26adfb",
-        "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - KGW",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHMzejBTbU1XaURnUXAyUFRGd3JENlVydmVsZUViQWVpZTlJSG41ekI4bXp1WFItMEtwSk5PWURmZkZISmdnRmVUTFl0NWdEcFItT3BRZGdFeDdkbVk5R0dRVWU4VGk4bXR3ejZoY0ZYSHFVNGd3VV9mUmo4b2loT1JucGVnZEhOUzRaaC1MZnBobFgxRVN0cHoxd3hrMFJIMVJzM09Wc2VONENzU01KTFpmYTcyZHRTOUZPd201MVQ4eHRJYXVmYkt1bzdSdnRkMGc?oc=5",
-        "publisher_name": "KGW",
-        "publisher_url": "https://www.kgw.com",
-        "published_at": "2026-12-09T19:44:00+00:00",
-        "indicative_usd": 7200000
       }
     ]
   },
@@ -474,6 +482,231 @@
     ]
   },
   {
+    "group_id": "e24c79398e978d3a",
+    "title": "Princess Diana's 'revenge dress' has sold for $5.8 million. Here are 30 other expensive celeb items sold at auction. - Business Insider",
+    "category_hint": "other",
+    "articles": 23,
+    "publishers": 21,
+    "indicative_usd_values": [
+      5800000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-10T17:58:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "82be8e991e9371e4",
+      "fd48c074e7406380",
+      "4a150c3aff72c8b9",
+      "53c6a41e5da14388",
+      "35ffab52b12b625d",
+      "bb1d82b64e38e767",
+      "ac2f088dc23f2812",
+      "961cf68921320468",
+      "d0a4fc9928582f19",
+      "2b034b1b01e08605",
+      "51d9400ebb60dcef",
+      "8cbba62f3569c7b2",
+      "8bf8099140f0df43",
+      "8dc09c9f2c3340ab",
+      "6f9ded0a656baf77",
+      "8198fe392cdc8f2f",
+      "b0deb3f39ff1e449",
+      "ea0db903db50ddc8",
+      "7ff8f5a09d9ef2b3",
+      "091a915e21ea569f",
+      "a2249d04d0b0c983",
+      "0bb2916e0d1c5a4f",
+      "7572c5f6235b3b3b"
+    ],
+    "links": [
+      {
+        "candidate_id": "82be8e991e9371e4",
+        "title": "Princess Diana's 'revenge dress' has sold for $5.8 million. Here are 30 other expensive celeb items sold at auction. - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc05VaklwOUI5ak85THVOLWpCdE4zalZrVEZoY29Qb0FfUFE4eldadmRESlVCelFKVjZ6SF9YZ1NQTHlyOWxhVHJleGFfWUYwdFBGazE2SWFYVWJRQ1FLelRDdU5oY0pLT2NOQ1g4V2N6N1JqQnkwUUZXcW5Cb09wN3hfNXZnMDJaVC1pNnlXcVRHU0U?oc=5",
+        "publisher_name": "Business Insider",
+        "publisher_url": "https://www.businessinsider.com",
+        "published_at": "2026-12-10T17:58:00+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "fd48c074e7406380",
+        "title": "Princess Diana’s Revenge Dress Sold for $5.8 Million. Here Are Her 8 Most Expensive Items Ever Sold at Auction - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2JnblYyaW9rNXBsS2h3VW9Qc1pETkpWZjlrc25Sazd2ZHhhOE01TzhLLThkUk5aT29zcXVIVjZ2Q3hJNVR5SjdFa3BrQTVyanp4blIzWjFXUENHVnpTazdxOHF0LWJJUVJPMFY3TnhfUEh6WkRJcEJyWGpYMGs1YnlPeHlXUWZFMno3dWlzMGY4THdaV2dqQ0lxclNRZEVmTkhJWUYwSWRGTWhWNFBYUA?oc=5",
+        "publisher_name": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "published_at": "2026-12-10T16:50:33+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "4a150c3aff72c8b9",
+        "title": "Princess Diana’s Revenge Dress Sold for $5.8 Million. Here Are Her 8 Most Expensive Items Ever Sold at Auction - People.com",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWUU0QVY1aHZvZFFtNDd1M1QzZXpjZzZpWkdfZHZMUFljcHFtaDFnZnNVbXdjY0wzQXBBNExIcDhpMkprR19hN1BmSzlWYkdSd1N1ZjB6WUR5WkxKcVRxWlFZa1lHNE1sN3lyUDNxT2N6OFZoRnpOaTUzZGszMkVrb0R3?oc=5",
+        "publisher_name": "People.com",
+        "publisher_url": "https://people.com",
+        "published_at": "2026-12-10T16:50:33+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "53c6a41e5da14388",
+        "title": "Princess Diana’s ‘revenge dress’ sells for record $5.8 million at auction - Washington Times",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHZ2QlIxYXNmUUdUNUpSZkQ3Yl85YUdXLXg5YUZyUG1kaUhBQi01cGtzbk8xRTR2ZE9kMlhzNEdFc0o0Z1M5ZERqX29oUDRicGx2WXdVdjNmMEs4TlFzcTFlcGdia2pIcGJSNjR4WnAwazhISWtXdHNuSWhlSXJxc1paRm9SMEdfWUtFMFVYYXFXR0lTYlRkX3dBUVVJb0lUb2FzbC1tTWpieWxxRm4wRw?oc=5",
+        "publisher_name": "Washington Times",
+        "publisher_url": "https://www.washingtontimes.com",
+        "published_at": "2026-12-10T14:52:00+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "35ffab52b12b625d",
+        "title": "Diana’s revenge dress sells for $5.8 million at Sotheby’s - 5050 Markets Kenya",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNVU5qaEd0b1ZhTVZZUVlFWkdLeGU5QUQxUldVa0hjNF9sME9KdE92cEhsaHFPTWt0S3FTRzB3MVlSWkpxNXE1VTJhbVBYZHQ1ckd1LVdaQXlNWkhCOWNFSnREZzdLXzJSLXgybzVn?oc=5",
+        "publisher_name": "5050 Markets Kenya",
+        "publisher_url": "https://5050markets.com",
+        "published_at": "2026-12-10T05:41:11+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "bb1d82b64e38e767",
+        "title": "Princess Diana’s Revenge Dress sells for record $5.8 million at auction - The American Bazaar",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWhGeXVxWWhpRjhRWXVjQUVMeFFaSGlfX3FNMFRwcEJQOWIwX1Zpc3RsbkVtUlBhR0xHY0JQWERMSHZxWUV5T2JlUFdtd1R1WlJ0VGkyOEs3Q1hudzl5U0hzX1dDNGpFVnlkUXBuRkFsTVJvVF8wdlJHX3dFd2M5aGlDdlM3blh1blpERE5tRDJrdE5FWEU3VzlOelhPX2tXMUNjMjZtRm9LbUk?oc=5",
+        "publisher_name": "The American Bazaar",
+        "publisher_url": "https://americanbazaaronline.com",
+        "published_at": "2026-12-09T23:43:51+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "ac2f088dc23f2812",
+        "title": "Princess Diana’s ‘revenge dress’ sold for $64,000 in 1997. It just fetched $5.8 million at auction - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnVVbEJzTV92YnZnR29kVkpOWUlhbjkzMWFQa0dia2lsM29hNjJnUXluYWRDSWEzMUs2eXNnR2Q3VVYzaGJ3cHZvalBvNjFOQkpIai1GNjFLMkxCUlhxQkd4VVJsZEd5dHV6N2ttWXVKX2RnVjJSRDhzWHdrMEl5cm1lcVl0bnVqLTQ1cWh1YS1vN2VQeERuaWlENkkxQlQ1Rk9PaTNEQUs0VDJZWUpFN0x3?oc=5",
+        "publisher_name": "Fortune",
+        "publisher_url": "https://fortune.com",
+        "published_at": "2026-12-09T21:54:00+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "961cf68921320468",
+        "title": "Princess Diana's iconic 'revenge dress' sells for record $5.8M at auction - Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGJ1ZURUR296SW95XzZ3ZDlvcVlSOHZIT3RvaUpzcXRoQVZ4SWlxU3lNZjR4VDZsNWJjSXl4U2dvUzVzVzRBZWVuWlJnU0VfdHZlLVQ2akEyclctYTdIeDBqdnlVRHFJQkFsTmFXWllTdmZmNDBvTld5UlcyQ0RvR1BLcG42Q0daTGhISmlrRTVBY2ZubHgteDM3ZjdBbUdjQk5zTWZUZUtSXzA?oc=5",
+        "publisher_name": "Anadolu Ajansı",
+        "publisher_url": "https://www.aa.com.tr",
+        "published_at": "2026-12-09T19:48:49+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "d0a4fc9928582f19",
+        "title": "Princess Diana’s ‘revenge dress’ sold for $5.8M - NewsNation",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVNJV3dOYjBYaEJFbVJNSk84b0RqYVh0YzJ4SmlmVWc5eVI3b2dlaFBxLXdvUVNIVEI4NVlaN29LUFdIY1lQNU16QkZMOU9aVmQ2U1Vwa042ZVUzeEJJSVpDZmVlakh0S2NBWVlISzlTeE9DWnQ2TnlaQUlfZUhHUWVMSXBzaG1TM2xhMHRHONIBlAFBVV95cUxNV0xUamljeHZaRVBrZHVzSzM1YzBCWDlBRmxodUo4MGo2ck5lSlBLdUhWMld3ZXNBc1ozLUE4YjZfTWF5bmNwZzVoUjI3VFV0cFBIVHFSMkVnQTBpTzV2TTJuTGJVVUhyRXZuQk9wUlBOMlM1NWZDSEZFMHhyYlZpMDlqNG96eEw3TXk5bFpta0g0eGcx?oc=5",
+        "publisher_name": "NewsNation",
+        "publisher_url": "https://www.newsnationnow.com",
+        "published_at": "2026-12-09T17:59:28+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "2b034b1b01e08605",
+        "title": "Princess Diana’s ‘Revenge Dress’ Sold for a Record $5.8 Million - The Business of Fashion",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbml1ZzZlQ1Y0UExjXzBkb2ZOUEQta1V6NnpqQTk3eUFaVHc2aGp3XzlfdVhCNndIeFdiQWFpT2VBN2cxN2J4bzdFTEdQM241QVZZTkVnQXgxd1dZNjFMQVNPRXFUVFNUZ1Y2SzZXZ0hnY2diQ2Rpd2lReHBEbFp1dFRpbW84ZFJ3eGN6enFzbmVLakRndm9vWXAza3ZKWDJKNC1DV3lfbHp5VkNXOXktbnZ3?oc=5",
+        "publisher_name": "The Business of Fashion",
+        "publisher_url": "https://www.businessoffashion.com",
+        "published_at": "2026-12-09T17:54:01+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "51d9400ebb60dcef",
+        "title": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record - KFOX",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQanJPR0xFUnZ0cEtRLURDbW43aUMyOVhPTHZ5eG1hZ0xBSmZyd1dVQlZ4ZnpYSGZWSmxMd3dhZ056LVd1bW1tUmNVeThsN2lLU0thVG1fLUM0Ykd1S0RLMXpOOHNIT09Ka2JFX3VsdHoxRWl1WmZkbVlpc1llMGdRYlZUYThtTU1XZkh5UDNWRUNrZW5qT1dIQ1c2Qk1TXzh4aDdoclRRZzg1UzlPMEk1R0I4QlpWMHU4R3FmUHRBQl9oRVo4MHJtSHZuVlY3TnN3bmV5Tw?oc=5",
+        "publisher_name": "KFOX",
+        "publisher_url": "https://kfoxtv.com",
+        "published_at": "2026-12-09T17:53:24+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "8cbba62f3569c7b2",
+        "title": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record - WXLV",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOHpjLVFFNFNFclFiSmQ3c0RtRlJyVzB3OHBkVTFYYmFzV05TMkRCREpiOHFXZktxcnJaNkdiUTZfWlVyd25lMTMyUmlHTU8zV2lCckE4dWtmNkt2TU5NeldQYko4MXhnTkNNX05wbWZBT3hpaFN5eGpPZGo2WXRndkxwQktBaWhyVjNLUFRTMWJ1MDFlenFqLTVmR3g1cnVYekNXc09CRms1cmNENlhZRmVXRQ?oc=5",
+        "publisher_name": "WXLV",
+        "publisher_url": "https://abc45.com",
+        "published_at": "2026-12-09T17:49:46+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "8bf8099140f0df43",
+        "title": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record - KOMO",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVJGZWVpRlNNak5MUnJpSUxtQmdzel9maEFIRVZHVzNBRE1EdUtaQzV0UF9FUFZ4R2xfclJNQkNMM25xOU8zY0lkLXdPYjR2ODNUTS1Lck9fUE9CQ2JXNzM3M3FxQnJvU1BRMkE5REtFUkx0a3R6OUV3U3lwRF9PNFBkRE1rSDA1R2xDbVp1OV8yeVZsTEVhaUpHS0VsSUZPZjhTdVB1VEpLUzRhQ25nQkpkei1IVkU?oc=5",
+        "publisher_name": "KOMO",
+        "publisher_url": "https://komonews.com",
+        "published_at": "2026-12-09T17:49:20+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "8dc09c9f2c3340ab",
+        "title": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record - KFOX",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa1gzZUlRcHhxdDJlSDgzWWRFcWs0SDlvOERhMEhKUURyOFNCcXZsbGpnc2dDYnd6RUdXX0MtTk00N0ptUk9yUFJXNlpLUHJRSEppZlliV0oyeXAxMVU4QWRwejViWUpFSHNtYkVscDE5bmtFbktySWE5MnZUWjk0SC1OX3ViQmdtXzFOTV9NYTlGTVBpcldmdUxLaXJpM1JRSG8zWW5meXRIWE9ON29wbW1uS2I?oc=5",
+        "publisher_name": "KFOX",
+        "publisher_url": "https://kfoxtv.com",
+        "published_at": "2026-12-09T17:48:30+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "6f9ded0a656baf77",
+        "title": "Moment Diana's 'revenge dress' sells for $5.8 million at auction - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EenYwUVk3cnFhUm9yMVlhSWxnMVhZSzg2WDdObzBsMjFjc3ktcVdxc1c4bHoySmtscGNTM1drYVY4cmF0dUZFYmZDZlFvZTdES3h0NjdLdF8?oc=5",
+        "publisher_name": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "published_at": "2026-12-09T17:35:04+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "8198fe392cdc8f2f",
+        "title": "Princess Diana's 'revenge dress' sells for $5.8 million at auction - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR19GZm0yeHlkU1g2Z0NjZ1AyTGQ2bWQxRDlNVzFpdThZR1ZDYi0zTGdDaGVILWxYeXFUYzdUT0J0NmxsWnVOWGc0dkZDaklpQS1aUjZCMWYtODB1S09fcjBtdEdEaXFmLUZXUEI5MFdrN1pUbnoxMXc4NTFpcXBVUHFPV2Q2amFjX3BXOEtqblZVVzFfUlVFSHI4dkYzLWVGU3lBdWxhenlrTWlva0JZUXRPVDd2MzhWNjdaUXhaVE15LVVmb1ptWE1R?oc=5",
+        "publisher_name": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "published_at": "2026-12-09T17:34:36+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "b0deb3f39ff1e449",
+        "title": "Princess Diana’s dress sold at auction for a record $5.8 million — The Independent - UA.NEWS",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS25IWGpUWE1ydWkxQVlPSWhVZVN3MXJsWHpLaGNKZXB2d1ZvRi1CRGNyR2FtTWh0TFNkS3NmOUU2b0RqWVJLR1pSenN2U054ZHkzbTZHeWxmSXlLREhzaThBY0xJWlVEb2d6Q29SR0lXd0s1b3BVZWpVZmN5b0JGVzh4ZExGZGxjUjAxbFpNTThaV08zSmQ3Q25zRXlKeDdmcXRBZlZ1WFNLVjJOVG9ZRGdB?oc=5",
+        "publisher_name": "UA.NEWS",
+        "publisher_url": "https://ua.news",
+        "published_at": "2026-12-09T17:21:04+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "ea0db903db50ddc8",
+        "title": "Princess Diana’s ‘revenge dress’ sells for record $5.8 million in Sotheby’s auction - Boston 25 News",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX3dQTkUzdWF2YTRROW96dVlMcGRhZTZRMzlndkY5OUJTV3pyUlFFY1FxaUprZHNSUkZzck1rZXc1cWJTWGlTcVN6M1BkR29GamM5Z0wzZVJuVHJkN01iV0VXeGctNURxaEVoTmdUNDQtQTdaeGlTMm1Qbld5VWFVcUFIQzJZVVFqT3ZKU3N6a3M3NEhTWG81TGZieWl3NDFoY015M0paRXVsaldfU2pXbkZXaG1hSVBwTXlKdGxqYWI3RlUyeHFhVFZxYlAwLTJnOS1XQ2xkWjfSAewBQVVfeXFMTk53Zm5hZ2tWR1QwdkpsQzZWeTY0UEJ3ZWVER2hlUHFIb05KQlhOemFDcHFKandPSHdBR1JYSFBHMkluZW1zSXZ2TEdOU3BMLTc5SDZHY2dCdEFmVmd2YmtzYk9Zekg3SUlrZkVjdFdRcUYwdDJoSmJERUhnRjVCVTIxNlFINkxEQ3FHd19yTWFiUy1uTmxiWFRPTzJsekotdDB5TUJlSkoyM005VzEzVko3ZFFKSHp1aDNzOXFqdUNwdDdpX2d6S3JGQlc4Mzk3N3NCOWNOY3JIV0ZvNmpaNGhiVW1TZHdBdnIxOHM?oc=5",
+        "publisher_name": "Boston 25 News",
+        "publisher_url": "https://www.boston25news.com",
+        "published_at": "2026-12-09T17:08:17+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "7ff8f5a09d9ef2b3",
+        "title": "Princess Diana’s ‘revenge dress’ sells for record $5.8 million in Sotheby’s auction - 95.5 WSB",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNk9iQkNUSFY4Z0ZSVDl2YjRIVS0yMUlJeWVGS05pOS1RdWR1RXBJcmw0ZXFTMlo5OF9xbnFJSkNpclhGaGJ2U1AyaTh2cnphUU5FWHNQNXdlRmRKVjI4SEJEX3pCeWNLbHRPeXN0ZmVZNGJzNFdzeTdYdzVzVjFkTXh1bWt6cVVoS0N0OG8xYXVldjB2Nmx0STNKams1NFVLYWtZSGxoa1ZVeUJGN0lJOFhuMWFKcjg3azd4dEJBUi14SnJoT0R0bW1SWXZKVm5RanQw0gHnAUFVX3lxTFBFTmxwa1l3aUsyYTlQVGFpeFNVMU84NHFjSTQtLXFzZXNTVnp0MlNTdTNieTZyT0xCTTFEX0Z2eG5hU1pILTkyOGJuS2tVT0Q4SmtGSFp5S2hmZ0NaTVd1U2JhOWNLQk9ESllxNWdsN1BSeXNiU2NnNEw4ZGxrNUh3bjlRU1FCM2FvUUtwRkc1R3J6bFlQdG1HZWNCY2ZSZEw2RTZSTDJvNW5waENUQTgwWUloM0xlOGZSUXJyWE9SYW1HdmROX0tLSmNIT0o1WVM2dEg4UFlEa0VHT3g3c09JeHlmYlYtZw?oc=5",
+        "publisher_name": "95.5 WSB",
+        "publisher_url": "https://www.wsbradio.com",
+        "published_at": "2026-12-09T17:08:17+00:00",
+        "indicative_usd": 5800000
+      },
+      {
+        "candidate_id": "091a915e21ea569f",
+        "title": "Princess Diana’s ‘revenge dress’ sells for record $5.8 million in Sotheby’s auction - WHIO TV",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcmtrMlJYb3VyYUxUN09WMk92d0pPcU1MWEJHdUluWjJ0TUdiY1ZLNVNTVHNyX0hmak0yTlJlb1RlaFNpLWU2YzNyc2MwaGg4enFNRVZtcjJKNjNOclNEeFh2LVVVclFyel9PVWxNdzRlZnB6SGV1Q3BJelN5NFd6dEhmTXc5Z21SVlVNZHREeWNOcnNaUmJtVURPVG9INkV2RU1wUFlBbUlXSW1mamVUSFBCRW0wNUllWVgyU1kwZFl3Z3YwS2M0eU5OdE0wZFFJSUhMdzR4QmNELWJsLTdiTlln0gHiAUFVX3lxTE1ya2syUlhvdXJhTFQ3T1YyT3Z3Sk9xTUxYQkd1SW5aMnRNR2JjVks1U1NUc3JfSGZqTTJOUmVvVGVoU2ktZTZjM3JzYzBoaDh6cU1FVm1yMko2M05yU0R4WHYtVVVyUXJ6X09VbE13NGVmcHpIZXVDcEl6U3k0V3p0SGZNdzlnbVJWVU1kdER5Y05yc1pSYm1VRE9Ub0g2RXZFTXBQWUFtSVdJbWZqZVRIUEJFbTA1SWVZWDJTWTBkWXdndjBLYzR5Tk50TTBkUUlJSEx3NHhCY0QtYmwtN2JOWWc?oc=5",
+        "publisher_name": "WHIO TV",
+        "publisher_url": "https://www.whio.com",
+        "published_at": "2026-12-09T17:08:17+00:00",
+        "indicative_usd": 5800000
+      }
+    ]
+  },
+  {
     "group_id": "4ad9f45fdd1c5abb",
     "title": "Over 40 years after ‘Thriller’, why Michael Jackson’s iconic jacket sold for $13 million - The Indian Express",
     "category_hint": "other",
@@ -696,230 +929,6 @@
         "publisher_url": "https://www.kgw.com",
         "published_at": "2026-12-07T19:20:00+00:00",
         "indicative_usd": 13300000
-      }
-    ]
-  },
-  {
-    "group_id": "883d2c226691f69b",
-    "title": "Princess Diana's 'revenge dress' has sold for $5.8 million. Here are 30 other expensive celeb items sold at auction. - Business Insider",
-    "category_hint": "other",
-    "articles": 22,
-    "publishers": 20,
-    "indicative_usd_values": [
-      5800000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-10T17:58:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "82be8e991e9371e4",
-      "fd48c074e7406380",
-      "4a150c3aff72c8b9",
-      "53c6a41e5da14388",
-      "35ffab52b12b625d",
-      "bb1d82b64e38e767",
-      "ac2f088dc23f2812",
-      "961cf68921320468",
-      "d0a4fc9928582f19",
-      "2b034b1b01e08605",
-      "51d9400ebb60dcef",
-      "8cbba62f3569c7b2",
-      "8dc09c9f2c3340ab",
-      "6f9ded0a656baf77",
-      "8198fe392cdc8f2f",
-      "b0deb3f39ff1e449",
-      "ea0db903db50ddc8",
-      "7ff8f5a09d9ef2b3",
-      "091a915e21ea569f",
-      "a2249d04d0b0c983",
-      "0bb2916e0d1c5a4f",
-      "7572c5f6235b3b3b"
-    ],
-    "links": [
-      {
-        "candidate_id": "82be8e991e9371e4",
-        "title": "Princess Diana's 'revenge dress' has sold for $5.8 million. Here are 30 other expensive celeb items sold at auction. - Business Insider",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc05VaklwOUI5ak85THVOLWpCdE4zalZrVEZoY29Qb0FfUFE4eldadmRESlVCelFKVjZ6SF9YZ1NQTHlyOWxhVHJleGFfWUYwdFBGazE2SWFYVWJRQ1FLelRDdU5oY0pLT2NOQ1g4V2N6N1JqQnkwUUZXcW5Cb09wN3hfNXZnMDJaVC1pNnlXcVRHU0U?oc=5",
-        "publisher_name": "Business Insider",
-        "publisher_url": "https://www.businessinsider.com",
-        "published_at": "2026-12-10T17:58:00+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "fd48c074e7406380",
-        "title": "Princess Diana’s Revenge Dress Sold for $5.8 Million. Here Are Her 8 Most Expensive Items Ever Sold at Auction - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2JnblYyaW9rNXBsS2h3VW9Qc1pETkpWZjlrc25Sazd2ZHhhOE01TzhLLThkUk5aT29zcXVIVjZ2Q3hJNVR5SjdFa3BrQTVyanp4blIzWjFXUENHVnpTazdxOHF0LWJJUVJPMFY3TnhfUEh6WkRJcEJyWGpYMGs1YnlPeHlXUWZFMno3dWlzMGY4THdaV2dqQ0lxclNRZEVmTkhJWUYwSWRGTWhWNFBYUA?oc=5",
-        "publisher_name": "Yahoo",
-        "publisher_url": "https://www.yahoo.com",
-        "published_at": "2026-12-10T16:50:33+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "4a150c3aff72c8b9",
-        "title": "Princess Diana’s Revenge Dress Sold for $5.8 Million. Here Are Her 8 Most Expensive Items Ever Sold at Auction - People.com",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWUU0QVY1aHZvZFFtNDd1M1QzZXpjZzZpWkdfZHZMUFljcHFtaDFnZnNVbXdjY0wzQXBBNExIcDhpMkprR19hN1BmSzlWYkdSd1N1ZjB6WUR5WkxKcVRxWlFZa1lHNE1sN3lyUDNxT2N6OFZoRnpOaTUzZGszMkVrb0R3?oc=5",
-        "publisher_name": "People.com",
-        "publisher_url": "https://people.com",
-        "published_at": "2026-12-10T16:50:33+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "53c6a41e5da14388",
-        "title": "Princess Diana’s ‘revenge dress’ sells for record $5.8 million at auction - Washington Times",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHZ2QlIxYXNmUUdUNUpSZkQ3Yl85YUdXLXg5YUZyUG1kaUhBQi01cGtzbk8xRTR2ZE9kMlhzNEdFc0o0Z1M5ZERqX29oUDRicGx2WXdVdjNmMEs4TlFzcTFlcGdia2pIcGJSNjR4WnAwazhISWtXdHNuSWhlSXJxc1paRm9SMEdfWUtFMFVYYXFXR0lTYlRkX3dBUVVJb0lUb2FzbC1tTWpieWxxRm4wRw?oc=5",
-        "publisher_name": "Washington Times",
-        "publisher_url": "https://www.washingtontimes.com",
-        "published_at": "2026-12-10T14:52:00+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "35ffab52b12b625d",
-        "title": "Diana’s revenge dress sells for $5.8 million at Sotheby’s - 5050 Markets Kenya",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNVU5qaEd0b1ZhTVZZUVlFWkdLeGU5QUQxUldVa0hjNF9sME9KdE92cEhsaHFPTWt0S3FTRzB3MVlSWkpxNXE1VTJhbVBYZHQ1ckd1LVdaQXlNWkhCOWNFSnREZzdLXzJSLXgybzVn?oc=5",
-        "publisher_name": "5050 Markets Kenya",
-        "publisher_url": "https://5050markets.com",
-        "published_at": "2026-12-10T05:41:11+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "bb1d82b64e38e767",
-        "title": "Princess Diana’s Revenge Dress sells for record $5.8 million at auction - The American Bazaar",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWhGeXVxWWhpRjhRWXVjQUVMeFFaSGlfX3FNMFRwcEJQOWIwX1Zpc3RsbkVtUlBhR0xHY0JQWERMSHZxWUV5T2JlUFdtd1R1WlJ0VGkyOEs3Q1hudzl5U0hzX1dDNGpFVnlkUXBuRkFsTVJvVF8wdlJHX3dFd2M5aGlDdlM3blh1blpERE5tRDJrdE5FWEU3VzlOelhPX2tXMUNjMjZtRm9LbUk?oc=5",
-        "publisher_name": "The American Bazaar",
-        "publisher_url": "https://americanbazaaronline.com",
-        "published_at": "2026-12-09T23:43:51+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "ac2f088dc23f2812",
-        "title": "Princess Diana’s ‘revenge dress’ sold for $64,000 in 1997. It just fetched $5.8 million at auction - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnVVbEJzTV92YnZnR29kVkpOWUlhbjkzMWFQa0dia2lsM29hNjJnUXluYWRDSWEzMUs2eXNnR2Q3VVYzaGJ3cHZvalBvNjFOQkpIai1GNjFLMkxCUlhxQkd4VVJsZEd5dHV6N2ttWXVKX2RnVjJSRDhzWHdrMEl5cm1lcVl0bnVqLTQ1cWh1YS1vN2VQeERuaWlENkkxQlQ1Rk9PaTNEQUs0VDJZWUpFN0x3?oc=5",
-        "publisher_name": "Fortune",
-        "publisher_url": "https://fortune.com",
-        "published_at": "2026-12-09T21:54:00+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "961cf68921320468",
-        "title": "Princess Diana's iconic 'revenge dress' sells for record $5.8M at auction - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGJ1ZURUR296SW95XzZ3ZDlvcVlSOHZIT3RvaUpzcXRoQVZ4SWlxU3lNZjR4VDZsNWJjSXl4U2dvUzVzVzRBZWVuWlJnU0VfdHZlLVQ2akEyclctYTdIeDBqdnlVRHFJQkFsTmFXWllTdmZmNDBvTld5UlcyQ0RvR1BLcG42Q0daTGhISmlrRTVBY2ZubHgteDM3ZjdBbUdjQk5zTWZUZUtSXzA?oc=5",
-        "publisher_name": "Anadolu Ajansı",
-        "publisher_url": "https://www.aa.com.tr",
-        "published_at": "2026-12-09T19:48:49+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "d0a4fc9928582f19",
-        "title": "Princess Diana’s ‘revenge dress’ sold for $5.8M - NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVNJV3dOYjBYaEJFbVJNSk84b0RqYVh0YzJ4SmlmVWc5eVI3b2dlaFBxLXdvUVNIVEI4NVlaN29LUFdIY1lQNU16QkZMOU9aVmQ2U1Vwa042ZVUzeEJJSVpDZmVlakh0S2NBWVlISzlTeE9DWnQ2TnlaQUlfZUhHUWVMSXBzaG1TM2xhMHRHONIBlAFBVV95cUxNV0xUamljeHZaRVBrZHVzSzM1YzBCWDlBRmxodUo4MGo2ck5lSlBLdUhWMld3ZXNBc1ozLUE4YjZfTWF5bmNwZzVoUjI3VFV0cFBIVHFSMkVnQTBpTzV2TTJuTGJVVUhyRXZuQk9wUlBOMlM1NWZDSEZFMHhyYlZpMDlqNG96eEw3TXk5bFpta0g0eGcx?oc=5",
-        "publisher_name": "NewsNation",
-        "publisher_url": "https://www.newsnationnow.com",
-        "published_at": "2026-12-09T17:59:28+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "2b034b1b01e08605",
-        "title": "Princess Diana’s ‘Revenge Dress’ Sold for a Record $5.8 Million - The Business of Fashion",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbml1ZzZlQ1Y0UExjXzBkb2ZOUEQta1V6NnpqQTk3eUFaVHc2aGp3XzlfdVhCNndIeFdiQWFpT2VBN2cxN2J4bzdFTEdQM241QVZZTkVnQXgxd1dZNjFMQVNPRXFUVFNUZ1Y2SzZXZ0hnY2diQ2Rpd2lReHBEbFp1dFRpbW84ZFJ3eGN6enFzbmVLakRndm9vWXAza3ZKWDJKNC1DV3lfbHp5VkNXOXktbnZ3?oc=5",
-        "publisher_name": "The Business of Fashion",
-        "publisher_url": "https://www.businessoffashion.com",
-        "published_at": "2026-12-09T17:54:01+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "51d9400ebb60dcef",
-        "title": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record - KFOX",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQanJPR0xFUnZ0cEtRLURDbW43aUMyOVhPTHZ5eG1hZ0xBSmZyd1dVQlZ4ZnpYSGZWSmxMd3dhZ056LVd1bW1tUmNVeThsN2lLU0thVG1fLUM0Ykd1S0RLMXpOOHNIT09Ka2JFX3VsdHoxRWl1WmZkbVlpc1llMGdRYlZUYThtTU1XZkh5UDNWRUNrZW5qT1dIQ1c2Qk1TXzh4aDdoclRRZzg1UzlPMEk1R0I4QlpWMHU4R3FmUHRBQl9oRVo4MHJtSHZuVlY3TnN3bmV5Tw?oc=5",
-        "publisher_name": "KFOX",
-        "publisher_url": "https://kfoxtv.com",
-        "published_at": "2026-12-09T17:53:24+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "8cbba62f3569c7b2",
-        "title": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record - WXLV",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOHpjLVFFNFNFclFiSmQ3c0RtRlJyVzB3OHBkVTFYYmFzV05TMkRCREpiOHFXZktxcnJaNkdiUTZfWlVyd25lMTMyUmlHTU8zV2lCckE4dWtmNkt2TU5NeldQYko4MXhnTkNNX05wbWZBT3hpaFN5eGpPZGo2WXRndkxwQktBaWhyVjNLUFRTMWJ1MDFlenFqLTVmR3g1cnVYekNXc09CRms1cmNENlhZRmVXRQ?oc=5",
-        "publisher_name": "WXLV",
-        "publisher_url": "https://abc45.com",
-        "published_at": "2026-12-09T17:49:46+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "8dc09c9f2c3340ab",
-        "title": "Princess Diana’s 'revenge dress' sells for $5.8 million, shattering auction record - KFOX",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa1gzZUlRcHhxdDJlSDgzWWRFcWs0SDlvOERhMEhKUURyOFNCcXZsbGpnc2dDYnd6RUdXX0MtTk00N0ptUk9yUFJXNlpLUHJRSEppZlliV0oyeXAxMVU4QWRwejViWUpFSHNtYkVscDE5bmtFbktySWE5MnZUWjk0SC1OX3ViQmdtXzFOTV9NYTlGTVBpcldmdUxLaXJpM1JRSG8zWW5meXRIWE9ON29wbW1uS2I?oc=5",
-        "publisher_name": "KFOX",
-        "publisher_url": "https://kfoxtv.com",
-        "published_at": "2026-12-09T17:48:30+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "6f9ded0a656baf77",
-        "title": "Moment Diana's 'revenge dress' sells for $5.8 million at auction - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EenYwUVk3cnFhUm9yMVlhSWxnMVhZSzg2WDdObzBsMjFjc3ktcVdxc1c4bHoySmtscGNTM1drYVY4cmF0dUZFYmZDZlFvZTdES3h0NjdLdF8?oc=5",
-        "publisher_name": "BBC",
-        "publisher_url": "https://www.bbc.com",
-        "published_at": "2026-12-09T17:35:04+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "8198fe392cdc8f2f",
-        "title": "Princess Diana's 'revenge dress' sells for $5.8 million at auction - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR19GZm0yeHlkU1g2Z0NjZ1AyTGQ2bWQxRDlNVzFpdThZR1ZDYi0zTGdDaGVILWxYeXFUYzdUT0J0NmxsWnVOWGc0dkZDaklpQS1aUjZCMWYtODB1S09fcjBtdEdEaXFmLUZXUEI5MFdrN1pUbnoxMXc4NTFpcXBVUHFPV2Q2amFjX3BXOEtqblZVVzFfUlVFSHI4dkYzLWVGU3lBdWxhenlrTWlva0JZUXRPVDd2MzhWNjdaUXhaVE15LVVmb1ptWE1R?oc=5",
-        "publisher_name": "Yahoo",
-        "publisher_url": "https://www.yahoo.com",
-        "published_at": "2026-12-09T17:34:36+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "b0deb3f39ff1e449",
-        "title": "Princess Diana’s dress sold at auction for a record $5.8 million — The Independent - UA.NEWS",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS25IWGpUWE1ydWkxQVlPSWhVZVN3MXJsWHpLaGNKZXB2d1ZvRi1CRGNyR2FtTWh0TFNkS3NmOUU2b0RqWVJLR1pSenN2U054ZHkzbTZHeWxmSXlLREhzaThBY0xJWlVEb2d6Q29SR0lXd0s1b3BVZWpVZmN5b0JGVzh4ZExGZGxjUjAxbFpNTThaV08zSmQ3Q25zRXlKeDdmcXRBZlZ1WFNLVjJOVG9ZRGdB?oc=5",
-        "publisher_name": "UA.NEWS",
-        "publisher_url": "https://ua.news",
-        "published_at": "2026-12-09T17:21:04+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "ea0db903db50ddc8",
-        "title": "Princess Diana’s ‘revenge dress’ sells for record $5.8 million in Sotheby’s auction - Boston 25 News",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX3dQTkUzdWF2YTRROW96dVlMcGRhZTZRMzlndkY5OUJTV3pyUlFFY1FxaUprZHNSUkZzck1rZXc1cWJTWGlTcVN6M1BkR29GamM5Z0wzZVJuVHJkN01iV0VXeGctNURxaEVoTmdUNDQtQTdaeGlTMm1Qbld5VWFVcUFIQzJZVVFqT3ZKU3N6a3M3NEhTWG81TGZieWl3NDFoY015M0paRXVsaldfU2pXbkZXaG1hSVBwTXlKdGxqYWI3RlUyeHFhVFZxYlAwLTJnOS1XQ2xkWjfSAewBQVVfeXFMTk53Zm5hZ2tWR1QwdkpsQzZWeTY0UEJ3ZWVER2hlUHFIb05KQlhOemFDcHFKandPSHdBR1JYSFBHMkluZW1zSXZ2TEdOU3BMLTc5SDZHY2dCdEFmVmd2YmtzYk9Zekg3SUlrZkVjdFdRcUYwdDJoSmJERUhnRjVCVTIxNlFINkxEQ3FHd19yTWFiUy1uTmxiWFRPTzJsekotdDB5TUJlSkoyM005VzEzVko3ZFFKSHp1aDNzOXFqdUNwdDdpX2d6S3JGQlc4Mzk3N3NCOWNOY3JIV0ZvNmpaNGhiVW1TZHdBdnIxOHM?oc=5",
-        "publisher_name": "Boston 25 News",
-        "publisher_url": "https://www.boston25news.com",
-        "published_at": "2026-12-09T17:08:17+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "7ff8f5a09d9ef2b3",
-        "title": "Princess Diana’s ‘revenge dress’ sells for record $5.8 million in Sotheby’s auction - 95.5 WSB",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNk9iQkNUSFY4Z0ZSVDl2YjRIVS0yMUlJeWVGS05pOS1RdWR1RXBJcmw0ZXFTMlo5OF9xbnFJSkNpclhGaGJ2U1AyaTh2cnphUU5FWHNQNXdlRmRKVjI4SEJEX3pCeWNLbHRPeXN0ZmVZNGJzNFdzeTdYdzVzVjFkTXh1bWt6cVVoS0N0OG8xYXVldjB2Nmx0STNKams1NFVLYWtZSGxoa1ZVeUJGN0lJOFhuMWFKcjg3azd4dEJBUi14SnJoT0R0bW1SWXZKVm5RanQw0gHnAUFVX3lxTFBFTmxwa1l3aUsyYTlQVGFpeFNVMU84NHFjSTQtLXFzZXNTVnp0MlNTdTNieTZyT0xCTTFEX0Z2eG5hU1pILTkyOGJuS2tVT0Q4SmtGSFp5S2hmZ0NaTVd1U2JhOWNLQk9ESllxNWdsN1BSeXNiU2NnNEw4ZGxrNUh3bjlRU1FCM2FvUUtwRkc1R3J6bFlQdG1HZWNCY2ZSZEw2RTZSTDJvNW5waENUQTgwWUloM0xlOGZSUXJyWE9SYW1HdmROX0tLSmNIT0o1WVM2dEg4UFlEa0VHT3g3c09JeHlmYlYtZw?oc=5",
-        "publisher_name": "95.5 WSB",
-        "publisher_url": "https://www.wsbradio.com",
-        "published_at": "2026-12-09T17:08:17+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "091a915e21ea569f",
-        "title": "Princess Diana’s ‘revenge dress’ sells for record $5.8 million in Sotheby’s auction - WHIO TV",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcmtrMlJYb3VyYUxUN09WMk92d0pPcU1MWEJHdUluWjJ0TUdiY1ZLNVNTVHNyX0hmak0yTlJlb1RlaFNpLWU2YzNyc2MwaGg4enFNRVZtcjJKNjNOclNEeFh2LVVVclFyel9PVWxNdzRlZnB6SGV1Q3BJelN5NFd6dEhmTXc5Z21SVlVNZHREeWNOcnNaUmJtVURPVG9INkV2RU1wUFlBbUlXSW1mamVUSFBCRW0wNUllWVgyU1kwZFl3Z3YwS2M0eU5OdE0wZFFJSUhMdzR4QmNELWJsLTdiTlln0gHiAUFVX3lxTE1ya2syUlhvdXJhTFQ3T1YyT3Z3Sk9xTUxYQkd1SW5aMnRNR2JjVks1U1NUc3JfSGZqTTJOUmVvVGVoU2ktZTZjM3JzYzBoaDh6cU1FVm1yMko2M05yU0R4WHYtVVVyUXJ6X09VbE13NGVmcHpIZXVDcEl6U3k0V3p0SGZNdzlnbVJWVU1kdER5Y05yc1pSYm1VRE9Ub0g2RXZFTXBQWUFtSVdJbWZqZVRIUEJFbTA1SWVZWDJTWTBkWXdndjBLYzR5Tk50TTBkUUlJSEx3NHhCY0QtYmwtN2JOWWc?oc=5",
-        "publisher_name": "WHIO TV",
-        "publisher_url": "https://www.whio.com",
-        "published_at": "2026-12-09T17:08:17+00:00",
-        "indicative_usd": 5800000
-      },
-      {
-        "candidate_id": "a2249d04d0b0c983",
-        "title": "Princess Diana’s Revenge Dress Sells for $5.8 Million - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzM4eXNNNlZrOTBZV0Z2TS05YTlVVlFic2lCejU5QXlXWDlxQXRGQWhQZW9QdXFiWW5vVk1VeGdzZUIxZmtSa0UzX3J3ZElhWGh3VGdnQ3gyMTUwR0NpbHFqOXoxaXRiWnltaGR4RVFKTm93b1EyY01aWUNjakMycFJzSUNRaDFvbnc?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "published_at": "2026-12-09T16:31:34+00:00",
-        "indicative_usd": 5800000
       }
     ]
   },
@@ -1518,6 +1527,101 @@
     ]
   },
   {
+    "group_id": "5671d742e7bd4f2a",
+    "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
+    "category_hint": "watch",
+    "articles": 7,
+    "publishers": 7,
+    "indicative_usd_values": [
+      4800000,
+      5100000,
+      5180000
+    ],
+    "amount_variation_pct": 7.3,
+    "last_publication_at": "2026-12-15T00:06:46+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника",
+      "Различающиеся суммы из публикаций — проверить округление и комиссию"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "07c04109ed5ca229",
+      "d95db665e5fe1808",
+      "d0969c1035a16083",
+      "d50b2d48df61b1bf",
+      "7a15b861cb55dbb3",
+      "8037e4cb26c667eb",
+      "e34405f759b61c71"
+    ],
+    "links": [
+      {
+        "candidate_id": "07c04109ed5ca229",
+        "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTdaSlpWck50N3NKXzZ2ZlFNamM1LXh3R2diVzlDQjB0Q28ycVRYNGZ3VS13ck5Ea2EwcldYRGhYdFdjbGo1bmZkVjN1enFiSS1HT1FtNFJpckg1OE5XRms4ZjRydDFEejRXNU5qV3dTNF9TUFhRV1JXWml2dDdzSXdOOTk3NTVYbVRLbXYxMXNJUi0xczFsTmRLckU4V2FKV3AtdGluc0ZzVjNTN1d5SWNMYTNUbmkzSDExX3lDbWR4OGZ6N0I3VmFsdGpiVW5lTXJKcGVucm0xQQ?oc=5",
+        "publisher_name": "Centurion Jewelry Show",
+        "publisher_url": "https://news.centurionjewelry.com",
+        "published_at": "2026-12-15T00:06:46+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "d95db665e5fe1808",
+        "title": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record - Forbes Australia",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVRXU1RwYTFITm9PbEVRRzgwRTR1cHRUYjgyUzVLMXFuVUljYkFycm9VXzhXeERJNGkxU2lPYjlUZGpxSTB3MDROUGlrajU5ckUzc2hXNU1YN3loWV80QkczcHE1czNGdVBIbUhyaUo3QnpCVWhWS3NmVmRHRk9QdV82NTlFXzJTSjItRGh0cW9ZeHJhZ1VTaGJobk4xRVdfWGUtZ3htQWI?oc=5",
+        "publisher_name": "Forbes Australia",
+        "publisher_url": "https://www.forbes.com.au",
+        "published_at": "2026-12-06T02:00:32+00:00",
+        "indicative_usd": 5100000
+      },
+      {
+        "candidate_id": "d0969c1035a16083",
+        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nc1E4U1JuVlhZaHYzbHZFTVh1dEdGU3BpQVJMMEhvMy1lTEd1b3UtWmtwX0s0NEJFWFlyNlY1N2pDTERzNnZhZGFuckxCSWpYWUl3?oc=5",
+        "publisher_name": "شبكة تواصل الإخبارية",
+        "publisher_url": "https://twaslnews1.twaslnews.com",
+        "published_at": "2026-12-05T01:13:56+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "d50b2d48df61b1bf",
+        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - People.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXZIR2lmQjRpZlRLT09qNTg2a21PcGxNSURDNGN4eTBZNlRBMXFxNDFxRlpXanpYSmJyaHFLSGNaLUtRLW9oT3N5Sm1rUHRVNkJTSGJTZEVCVGR6eUdvWlpPLWlaQ0VGUDRxeldxckFPc1dVQlkyTnBQMFpxQWJWZnNFVG1pN2JCUVc2eDBwS09VSThuSkdwT2ZDb2JzSXdDSWc?oc=5",
+        "publisher_name": "People.com",
+        "publisher_url": "https://people.com",
+        "published_at": "2026-12-05T01:12:37+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "7a15b861cb55dbb3",
+        "title": "Rare Patek Philippe Fetches $5.1 Million, A Christie’s New York Record - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmpZR2lzZWh5eHdUS1NQZnhDdF9jOGl0R1Q2Q2ZGaGxYRlJQTEJQS3B1YVFiSVd6MlJDTUpXQU9FV242bHg0VUdSbWo5c3lQOW5QUS05QXNhbmpNMWxJQW5UaGxSUEZwMVRCdHZtN2ZvanhIS3k1S3JJbkR3RXdVczdzaEo1TGxHd1BkclZFQ0pZUW85WEFKNFI0WjFFQTF6TmgyUHgyMEFZcjFhSTlfb1ZpS0cyUGFSY1c3STVIRQ?oc=5",
+        "publisher_name": "Forbes",
+        "publisher_url": "https://www.forbes.com",
+        "published_at": "2026-12-04T20:27:16+00:00",
+        "indicative_usd": 5100000
+      },
+      {
+        "candidate_id": "8037e4cb26c667eb",
+        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - AOL.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNam95c0hXc2t2N0UzUm55cEI2TUpsMU4xX0xSV2tYUTdfRE00Tjc0dnoyQmZqMkVHMzVjZzhCM0E5QTEzOC01NjVPeDdwTGRCYTUzOEJWYzFpQ0syMUxJRkg0b0JsZ0xtTHF0XzhuZFo1YmhKTTlYNFRsMWRqTWhzXw?oc=5",
+        "publisher_name": "AOL.co.uk",
+        "publisher_url": "https://www.aol.co.uk",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "e34405f759b61c71",
+        "title": "Patek Philippe Watch Fetches Record $4.8M at Christie’s Sale - Rapaport",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVVCMzZxQ05YYUV3RFhNUkVidlVqZ1Q0N3h3QmxCMFZfYkVOMXpyTkhudjhVS0V6UF8xT29XNFlrWDZQRkZpcUVrVENuRENUM2hESE5hVUZxVm5BN2t2X0FWMzhvSmt3MVBQV3BZaW01aW9wLWt3MTZ1Z19jZ3h0Z2E4d2RhM20tQlQ2OE13?oc=5",
+        "publisher_name": "Rapaport",
+        "publisher_url": "https://rapaport.com",
+        "published_at": "2026-11-30T08:00:00+00:00",
+        "indicative_usd": 4800000
+      }
+    ]
+  },
+  {
     "group_id": "63f4a655e83e8f59",
     "title": "Van Gogh’s Châtaigniers en fleurs sells at auction for record $190.4 million - BusinessWorld Online",
     "category_hint": "other",
@@ -1699,89 +1803,6 @@
         "publisher_url": "https://www.ottumwacourier.com",
         "published_at": "2026-11-10T20:56:26+00:00",
         "indicative_usd": 14600000
-      }
-    ]
-  },
-  {
-    "group_id": "8347c30435081806",
-    "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
-    "category_hint": "watch",
-    "articles": 6,
-    "publishers": 6,
-    "indicative_usd_values": [
-      5100000,
-      5180000
-    ],
-    "amount_variation_pct": 1.5,
-    "last_publication_at": "2026-12-15T00:06:46+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "07c04109ed5ca229",
-      "d95db665e5fe1808",
-      "d0969c1035a16083",
-      "d50b2d48df61b1bf",
-      "7a15b861cb55dbb3",
-      "8037e4cb26c667eb"
-    ],
-    "links": [
-      {
-        "candidate_id": "07c04109ed5ca229",
-        "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTdaSlpWck50N3NKXzZ2ZlFNamM1LXh3R2diVzlDQjB0Q28ycVRYNGZ3VS13ck5Ea2EwcldYRGhYdFdjbGo1bmZkVjN1enFiSS1HT1FtNFJpckg1OE5XRms4ZjRydDFEejRXNU5qV3dTNF9TUFhRV1JXWml2dDdzSXdOOTk3NTVYbVRLbXYxMXNJUi0xczFsTmRLckU4V2FKV3AtdGluc0ZzVjNTN1d5SWNMYTNUbmkzSDExX3lDbWR4OGZ6N0I3VmFsdGpiVW5lTXJKcGVucm0xQQ?oc=5",
-        "publisher_name": "Centurion Jewelry Show",
-        "publisher_url": "https://news.centurionjewelry.com",
-        "published_at": "2026-12-15T00:06:46+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "d95db665e5fe1808",
-        "title": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record - Forbes Australia",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVRXU1RwYTFITm9PbEVRRzgwRTR1cHRUYjgyUzVLMXFuVUljYkFycm9VXzhXeERJNGkxU2lPYjlUZGpxSTB3MDROUGlrajU5ckUzc2hXNU1YN3loWV80QkczcHE1czNGdVBIbUhyaUo3QnpCVWhWS3NmVmRHRk9QdV82NTlFXzJTSjItRGh0cW9ZeHJhZ1VTaGJobk4xRVdfWGUtZ3htQWI?oc=5",
-        "publisher_name": "Forbes Australia",
-        "publisher_url": "https://www.forbes.com.au",
-        "published_at": "2026-12-06T02:00:32+00:00",
-        "indicative_usd": 5100000
-      },
-      {
-        "candidate_id": "d0969c1035a16083",
-        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - شبكة تواصل الإخبارية",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nc1E4U1JuVlhZaHYzbHZFTVh1dEdGU3BpQVJMMEhvMy1lTEd1b3UtWmtwX0s0NEJFWFlyNlY1N2pDTERzNnZhZGFuckxCSWpYWUl3?oc=5",
-        "publisher_name": "شبكة تواصل الإخبارية",
-        "publisher_url": "https://twaslnews1.twaslnews.com",
-        "published_at": "2026-12-05T01:13:56+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "d50b2d48df61b1bf",
-        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - People.com",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXZIR2lmQjRpZlRLT09qNTg2a21PcGxNSURDNGN4eTBZNlRBMXFxNDFxRlpXanpYSmJyaHFLSGNaLUtRLW9oT3N5Sm1rUHRVNkJTSGJTZEVCVGR6eUdvWlpPLWlaQ0VGUDRxeldxckFPc1dVQlkyTnBQMFpxQWJWZnNFVG1pN2JCUVc2eDBwS09VSThuSkdwT2ZDb2JzSXdDSWc?oc=5",
-        "publisher_name": "People.com",
-        "publisher_url": "https://people.com",
-        "published_at": "2026-12-05T01:12:37+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "7a15b861cb55dbb3",
-        "title": "Rare Patek Philippe Fetches $5.1 Million, A Christie’s New York Record - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmpZR2lzZWh5eHdUS1NQZnhDdF9jOGl0R1Q2Q2ZGaGxYRlJQTEJQS3B1YVFiSVd6MlJDTUpXQU9FV242bHg0VUdSbWo5c3lQOW5QUS05QXNhbmpNMWxJQW5UaGxSUEZwMVRCdHZtN2ZvanhIS3k1S3JJbkR3RXdVczdzaEo1TGxHd1BkclZFQ0pZUW85WEFKNFI0WjFFQTF6TmgyUHgyMEFZcjFhSTlfb1ZpS0cyUGFSY1c3STVIRQ?oc=5",
-        "publisher_name": "Forbes",
-        "publisher_url": "https://www.forbes.com",
-        "published_at": "2026-12-04T20:27:16+00:00",
-        "indicative_usd": 5100000
-      },
-      {
-        "candidate_id": "8037e4cb26c667eb",
-        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - AOL.co.uk",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNam95c0hXc2t2N0UzUm55cEI2TUpsMU4xX0xSV2tYUTdfRE00Tjc0dnoyQmZqMkVHMzVjZzhCM0E5QTEzOC01NjVPeDdwTGRCYTUzOEJWYzFpQ0syMUxJRkg0b0JsZ0xtTHF0XzhuZFo1YmhKTTlYNFRsMWRqTWhzXw?oc=5",
-        "publisher_name": "AOL.co.uk",
-        "publisher_url": "https://www.aol.co.uk",
-        "published_at": "2026-12-04T08:00:00+00:00",
-        "indicative_usd": 5180000
       }
     ]
   },
@@ -2229,69 +2250,6 @@
     ]
   },
   {
-    "group_id": "d47d1ab760147bdd",
-    "title": "Princess Diana’s legendary dress sells for $7.2 million, breaking luxury auction record - dukagjini.com",
-    "category_hint": "other",
-    "articles": 4,
-    "publishers": 4,
-    "indicative_usd_values": [
-      7000000,
-      7200000
-    ],
-    "amount_variation_pct": 2.8,
-    "last_publication_at": "2026-12-15T13:26:55+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "075291dcfef7a458",
-      "47443a5d64d0106b",
-      "26e1b5d6e5560c54",
-      "1307e1ae84d10556"
-    ],
-    "links": [
-      {
-        "candidate_id": "075291dcfef7a458",
-        "title": "Princess Diana’s legendary dress sells for $7.2 million, breaking luxury auction record - dukagjini.com",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVzgtdTVmX0d3UTh6NHZqR0pMZkd0eGc1Q0Q0RlpOeVVhSG9WWFlFemsxU0NrcXJXa0x5amxDVHVwa0toVHJtYTJZS1ZvUDdkOHViR2pCckxjejF0ZUNVeEVWOVZCRGxXWkthN2JxWlg1OTAteDdfbzlLbUVFSFYtaHBLZ1FyX1U4WjhCNUU2dk9taEdISWJnblpIdmhobzhvMlNqMm05TEU1Sm9UcVlj?oc=5",
-        "publisher_name": "dukagjini.com",
-        "publisher_url": "https://www.dukagjini.com",
-        "published_at": "2026-12-15T13:26:55+00:00",
-        "indicative_usd": 7200000
-      },
-      {
-        "candidate_id": "47443a5d64d0106b",
-        "title": "Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction - KXAN Austin",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3BOMUkxVXZ4R1l0SW1kZF9VVnZrMlN4V0dhalNwVzVTSnBjbWtUWGFSNFNVaDc1Q0JlLVhIamhsdVAzUFQtQ0p3dUpoUnZza2RrU0plaVI1WU9JTW9qTWc0WWNCT3lnbG1JcUVoUGQtbzUxRG1SbFBidnpvWTVKZHUzNVhSa3ZZbkFCNFVUeUtiQ0JUb2VRQlBsX3jSAaIBQVVfeXFMTjlKNnAyUmN6Qkp4TTN0Ymw1TnN5RWZObXJIQzgyZjBERDcyYTYwaFA1MHZBM2ZXcFVwNDh1TEVLVVVkeDh6RkdGdEdHYVhJWTMtMy13LXQ4SWFJREprd2h2eDFzdFlKTG1YLW5WbFRCcU9KbEF6ZjFlczFSZGsxS3pERjBhdVhLQ0hhSXN0WjVYWmdmOThJQk1VNno4LVI4VVln?oc=5",
-        "publisher_name": "KXAN Austin",
-        "publisher_url": "https://www.kxan.com",
-        "published_at": "2026-12-13T21:54:11+00:00",
-        "indicative_usd": 7200000
-      },
-      {
-        "candidate_id": "26e1b5d6e5560c54",
-        "title": "Princess Diana's historic dress sold at auction for over $7 million - LIGA.net",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMktuekFPb21fajJ2YXVmVDhTbG9XeW03TGs4d05zRlp5ZzMxUjBLdUZhbTJJVXNfUlVYQUdXdlB5WVhmeVVDa2x2dHJ2dFJzS3hLTjlmSjY0WGJMR1BuTWdUYjVGTjRuLVJaemp2M0ZUaVVaRFZmczNqamd0OWZ4X3I1NUthb0xmYXZheXFsLTdIdEd0VG9oWjRud0dBNm9QTkM4cV930gGrAUFVX3lxTFBNUHFCWVVmSVpjNWNuTHN5ckQ5Z3l2a0pKT0E2NlNYODFTWmVjWWdFWkJyTTE4bUQ5eml3cG5wRmktRFdVcnI3Vm1hdHRiczVTcExCRFBCSVpLenZFbkZvbWdnNDhTRi1oMXloajZrMl9rSWgxRzNFMlNNR0hnWlFnaEFEMUtjbFJqdjRteDdGYWpJTjFiRzhZakd2ZklEdWE1VjBrUTlVcWdSYw?oc=5",
-        "publisher_name": "LIGA.net",
-        "publisher_url": "https://life.liga.net",
-        "published_at": "2026-12-10T10:44:46+00:00",
-        "indicative_usd": 7000000
-      },
-      {
-        "candidate_id": "1307e1ae84d10556",
-        "title": "Princess Diana's 'revenge dress' sold at auction for $7.2 million - ABC11 News",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXp0Zk5kTkhVVWROcVZYSnJCNzlfLWI0RFdWZVNNU3NkRl9HZ1R3WXYyUHY2cWpSc3JJM0FkZVptNmlEbUgtNWZLSTFxb0trM3lvZ1EtVExscXAyNGlEM2xUazM2X0x4cGhkdFQ3dGJkVUd0ekxtLVV6ZGx2NkhwS1U5OXp3WmdPa0VUTHVPLTE?oc=5",
-        "publisher_name": "ABC11 News",
-        "publisher_url": "https://abc11.com",
-        "published_at": "2026-12-09T18:00:29+00:00",
-        "indicative_usd": 7200000
-      }
-    ]
-  },
-  {
     "group_id": "7b8acf46dad6a0f0",
     "title": "Van Gogh painting sells for record $190.4 million after Nazi-era restitution dispute resolved - The Jerusalem Post",
     "category_hint": "art",
@@ -2476,68 +2434,6 @@
         "publisher_url": "https://www.artnews.com",
         "published_at": "2026-11-17T02:08:00+00:00",
         "indicative_usd": 15100000
-      }
-    ]
-  },
-  {
-    "group_id": "d554ece8ebea83b3",
-    "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
-    "category_hint": "cars",
-    "articles": 4,
-    "publishers": 4,
-    "indicative_usd_values": [
-      2700000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "f278094df69f41c6",
-      "8674283aa79e191e",
-      "e6959b577625e286",
-      "e015a66d6d613316"
-    ],
-    "links": [
-      {
-        "candidate_id": "f278094df69f41c6",
-        "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10N1pSZjl2My1NYVVGZFM5Y0tUdlBvZ3VDekN0aUVCRHRzT2x2bFpBcGZFREV6MHZ6eGpNYTFUNEFFaWJmejR0VFhmNmllMUFxY2JSTE1XZkxYSy1wanBYMHRKNVJMSnZLVE5xNzc5NjAzY2NkZjZWZQ?oc=5",
-        "publisher_name": "Motor1.com",
-        "publisher_url": "https://www.motor1.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 2700000
-      },
-      {
-        "candidate_id": "8674283aa79e191e",
-        "title": "Michael Jordan’s Ferrari 550 Maranello Sold for a Record $2.7 Million - Robb Report",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTk4yQVZBU21TVVctR3UwZ1dNallFMTZ3ckhhQUdXSDBuX085SVEzak1nRFRYdnFad1VVYXRqRFM4a2MwdFVGZng1eFVjX2ZXR1VjMnV1MXA2eUY3UU5EaDVQWGtXdkphdXh2QnV3T0l2N3lpOWZrMFJOOUtZMnpfQzJ6UWhHT2lJd2RpeDFzbHp5QlB5?oc=5",
-        "publisher_name": "Robb Report",
-        "publisher_url": "https://robbreport.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 2700000
-      },
-      {
-        "candidate_id": "e6959b577625e286",
-        "title": "Michael Jordan’s custom 1997 Ferrari Maranello sells for $2.7 million - The Athletic - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDNnQ05hR2k4SWprSHNEWG1lMDg5bDdmM1czNGRYWmtKOGJIOVhoTS1VYVZwb0RvX2pLaUQtX1FZajZ6SVlTaXN1aTMzVnlyRXRVRnVENGU2SzlLQWxqQnMzSGctYkpiQkZPWGswdXNPYVpwa0pwcmlVOUJIeG56R3N1cVFqMzg?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "published_at": "2026-09-30T07:00:00+00:00",
-        "indicative_usd": 2700000
-      },
-      {
-        "candidate_id": "e015a66d6d613316",
-        "title": "Michael Jordan's Ferrari 550 Maranello Sold for a Record $2.7 Million on Pharrell’s Auction Site - Car and Driver",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRm50MXNxS1N4Y0swMDUxOTI1RWd3d3VoWGZTOG9nd255bXJRdkZ1M3B3cjZOME1wenptOFdxX3dYUk9iZmZOcnpPX3dndEJxTW13RHVCWnZ5bjFhVktsUG9Fb3FKZlREbHZJQUdvQXZuQmhHcExQWmpYSUZmR1ZWVVVnSk1jd2Vna3BWZWxMVklTc2wwWlpwTTZpQmo?oc=5",
-        "publisher_name": "Car and Driver",
-        "publisher_url": "https://www.caranddriver.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 2700000
       }
     ]
   },
@@ -3077,6 +2973,58 @@
     ]
   },
   {
+    "group_id": "ae4f4ea69212cfb8",
+    "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
+    "category_hint": "cars",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      2700000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-01T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "f278094df69f41c6",
+      "8674283aa79e191e",
+      "e6959b577625e286"
+    ],
+    "links": [
+      {
+        "candidate_id": "f278094df69f41c6",
+        "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10N1pSZjl2My1NYVVGZFM5Y0tUdlBvZ3VDekN0aUVCRHRzT2x2bFpBcGZFREV6MHZ6eGpNYTFUNEFFaWJmejR0VFhmNmllMUFxY2JSTE1XZkxYSy1wanBYMHRKNVJMSnZLVE5xNzc5NjAzY2NkZjZWZQ?oc=5",
+        "publisher_name": "Motor1.com",
+        "publisher_url": "https://www.motor1.com",
+        "published_at": "2026-10-01T07:00:00+00:00",
+        "indicative_usd": 2700000
+      },
+      {
+        "candidate_id": "8674283aa79e191e",
+        "title": "Michael Jordan’s Ferrari 550 Maranello Sold for a Record $2.7 Million - Robb Report",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTk4yQVZBU21TVVctR3UwZ1dNallFMTZ3ckhhQUdXSDBuX085SVEzak1nRFRYdnFad1VVYXRqRFM4a2MwdFVGZng1eFVjX2ZXR1VjMnV1MXA2eUY3UU5EaDVQWGtXdkphdXh2QnV3T0l2N3lpOWZrMFJOOUtZMnpfQzJ6UWhHT2lJd2RpeDFzbHp5QlB5?oc=5",
+        "publisher_name": "Robb Report",
+        "publisher_url": "https://robbreport.com",
+        "published_at": "2026-10-01T07:00:00+00:00",
+        "indicative_usd": 2700000
+      },
+      {
+        "candidate_id": "e6959b577625e286",
+        "title": "Michael Jordan’s custom 1997 Ferrari Maranello sells for $2.7 million - The Athletic - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDNnQ05hR2k4SWprSHNEWG1lMDg5bDdmM1czNGRYWmtKOGJIOVhoTS1VYVZwb0RvX2pLaUQtX1FZajZ6SVlTaXN1aTMzVnlyRXRVRnVENGU2SzlLQWxqQnMzSGctYkpiQkZPWGswdXNPYVpwa0pwcmlVOUJIeG56R3N1cVFqMzg?oc=5",
+        "publisher_name": "The New York Times",
+        "publisher_url": "https://www.nytimes.com",
+        "published_at": "2026-09-30T07:00:00+00:00",
+        "indicative_usd": 2700000
+      }
+    ]
+  },
+  {
     "group_id": "3d8b0053206ec4c5",
     "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
     "category_hint": "watch",
@@ -3125,58 +3073,6 @@
         "publisher_url": "https://www.lifestyleasia.com",
         "published_at": "2026-09-29T07:00:00+00:00",
         "indicative_usd": 49500000
-      }
-    ]
-  },
-  {
-    "group_id": "b2968ef8cd55ac62",
-    "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - Boston 25 News",
-    "category_hint": "other",
-    "articles": 3,
-    "publishers": 3,
-    "indicative_usd_values": [
-      1250000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-03T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "a390df0681849b5a",
-      "a2e7d7cf8a0116f1",
-      "7deaad045a2971bc"
-    ],
-    "links": [
-      {
-        "candidate_id": "a390df0681849b5a",
-        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - Boston 25 News",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEdpOWxESVlBYVBBbk9JeG5oV2NiSzhEVmViblNqSW5URTJSNDBaQlBpNGlhcVBmMjZvYnJvZTc3bXgzTFBJRjRFaFlTUlhucFNMTnFnQjVEdXZqamkxTFNiTVZiUHc2THBtLUl2VU90RUczLWVpQlhaT3VvdVB2YS1WbWFxcmduWHc4MDMwc1lLMmlHU2xRdWxYSEtRSUx3UHRmOGQxR3ZiSUFiT05seGQxc3RPSHY4RllFeNIB0AFBVV95cUxNSDJWZTlic3lJdmU5UV96MmhRRm9nRUtvZWltMWFQd1BhTkk0U3Vfd0c5VmNYUnpaTEpjSVBkSDEwZ09BOWQwWHA4bm9iTkVtb1I0Nm1ZZk9icEVCLW5mZGZWS25mQlNpVENrcnpRN29MQTRxMFRQc0VNYXVsakJiVUN2dHFfU0NRZld0Y2FkY0czX1NPM1lNakE4VTc2VmdnN1BNdU5oQzNiSDZ5XzI5a05RNU1OVXNLbEZHMDkyNFpZZk1oUWNYTmVtWnNMaGlJ?oc=5",
-        "publisher_name": "Boston 25 News",
-        "publisher_url": "https://www.boston25news.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 1250000
-      },
-      {
-        "candidate_id": "a2e7d7cf8a0116f1",
-        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - WGAU Radio | Athens, GA",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ09MS0hHNkMxb00zZG1aT2NldzRwejR1UHpOOHF1dHBjY2xTXzNCb2lyZll4OXY2enpCV3BSc3JZYmk1NnlkMHVheHZTSFJBOHV5bm96cGtPV21nblJKNDFlUlExTXNOUEUtb0FpWDFrSWNxSUZmcUtxN1I3MmJJbU9Fb0d3YUUza05sTlF4NWV5TkZfaV9zelV1V1hzOEZ4TUE5cHUwaTZtVS1Ddzh5cG1tQnk2emg30gHMAUFVX3lxTE1RTENBdmxoYzh0ZmlIUFRjSW5HaU9WVHYwSThqcWNDcjJneF9JVXhoY0JqODkxMUthdW9vZkl6NlRwNWgtMl95a0NPR05STnNOS1dZR0dpTlE0aklqemFGd2ppbXdTN01rbUZ0Rzl0VVZYZ2xHZWwydTVlclJrUHhDckp1cElNQUVvZWlXN25JZTNCNmlJNmE2OENZV3k1dUxxWUlTcmFWMDFiaERYUTMzY3dfNktMY0VOYjgwSWN1SEdlRDNDZTRFWWJySw?oc=5",
-        "publisher_name": "WGAU Radio | Athens, GA",
-        "publisher_url": "https://www.wgauradio.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 1250000
-      },
-      {
-        "candidate_id": "7deaad045a2971bc",
-        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - WFTV",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmhoV1NrRTNKUnBYNk5hbHBpM0hKZl9YT1BFNmxrRFlZMXpsVFFtdEZDNTk1S2thU0RnNWdkc3hFTFJOWU5ucktvRi04N19RZ0ZiNzFXUkF1VTVRWXdGaXFxSDNvbEsyT3R1QUh1ZWJZWjlzaFAyQjY1d013Y0hTUDhnbGJuMFlPYW5iZ09ISXo5WnJsdjVwMk1GanBTUU9hOWN4Qi1aY095RWplbmE3TFd30gHGAUFVX3lxTFBhVkJDa19ISTZvR2VfVENpSEFPaVU1UENNc2FxYjRzN0xEcWVmTm8wOE40eFV4bG5tYkVRLXg5MHFhU1ZXMGg1U28tTHhFOFhZTjlVS1hpcklSdUoyTWl2eWRVNzVjN2w5RFZUR3dNWXlZZzZNSFZfVnRmN0ctZmZvV2h0RENhdW50RkNDUHRJUFZMa05KOUtNZldhSEdnOXQyeURLZDZRcFJtWWJ4OWpadjcyTk1WSDZPWUFXak91Mm53N3E1UQ?oc=5",
-        "publisher_name": "WFTV",
-        "publisher_url": "https://www.wftv.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 1250000
       }
     ]
   },
@@ -3767,6 +3663,48 @@
         "publisher_url": "https://www.wsj.com",
         "published_at": "2026-11-18T23:57:00+00:00",
         "indicative_usd": 190400000
+      }
+    ]
+  },
+  {
+    "group_id": "fc4e3303c804abb4",
+    "title": "In 2017, Kobe Bryant's game-worn No. 8 Lakers jersey sold in a $20,000 lot; nine years later, it alone brought $1.83 million at The Realest - Yahoo Sports",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      1830000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-17T19:34:08+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "c69d8086062f7df5",
+      "1a874c91dfbccfc3"
+    ],
+    "links": [
+      {
+        "candidate_id": "c69d8086062f7df5",
+        "title": "In 2017, Kobe Bryant's game-worn No. 8 Lakers jersey sold in a $20,000 lot; nine years later, it alone brought $1.83 million at The Realest - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTJyY3VMWHlEM2VveVRORVd5Nk04TTBzUWNuX25yeHMwNkFfdEFYaEpKSFluVDN1Nkh2STdva0dxU3dCNWhYZms5Z0ZkampLeXc1SnVrVUxXUmhSV3A1d3RvSHJ3VUZFVUVzemZybW1WOVU3blF3enVGc3NqZVJNN1dn?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-11-17T19:34:08+00:00",
+        "indicative_usd": 1830000
+      },
+      {
+        "candidate_id": "1a874c91dfbccfc3",
+        "title": "Kobe Bryant's Signed Lakers Jersey Sells for Record $1.83M - Sports Illustrated",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVpRa2ZoaldOSFVfWmFHbUp6QW9qMVJEbDZEMXRzdGtXZlBXZnVIdGR3ZXdyakpvMlR2QmMtemlrM1ppTWVzc1VHc0tBSWpRWG01UVROOG5ZV2ZTUDFDVVJWSXBKWDBiNnQ5M2E3VnRzYlM4WXlUakNIRklieDRqUmZ3V2p5UVo4V2c?oc=5",
+        "publisher_name": "Sports Illustrated",
+        "publisher_url": "https://www.si.com",
+        "published_at": "2026-11-09T08:00:00+00:00",
+        "indicative_usd": 1830000
       }
     ]
   },
@@ -4445,6 +4383,38 @@
     ]
   },
   {
+    "group_id": "2ccf24dac4dd2401",
+    "title": "$3.05 million deal: Sri Lanka's Pathirana sold for all-time IPL record - Khaleej Times",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      3050000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-16T07:52:02+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "0d09ded5cb4a343d"
+    ],
+    "links": [
+      {
+        "candidate_id": "0d09ded5cb4a343d",
+        "title": "$3.05 million deal: Sri Lanka's Pathirana sold for all-time IPL record - Khaleej Times",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbVh1a0U5Zy1rbW1USDZIekt3WW1fRXp5MXVkSEN3Mm96bkdvdzVvOWRrQ3JoVkpRZktpejM3emJUTFU4LWU2U2NHOW1LVFdVZThyX2xETWlYMVo0NTM0VERHaEpkSG1QbGF0djdycjNLOXRsWHlFaVdzZ3RpNlZCdWFCR215OEQ1UXJKR2x5UHl3TWllc090Z2d4TU5RTy1aZlRRTGpkcjljRzdVdG1z0gG3AUFVX3lxTE1WQ19vZlQ0SThiT2gwRHF2c3kwWEtLUDh4QWl3ZTIzNENYWURoOEpfaTRUVDFxZ1ZoTVhBUU5rOGgzSDdoR3FHczNQOWhXUjBNV2k3ZndIUHlyRG9RUVMxaHRiMnpleEtreW5JTng1aHozRTVKMXhCVzNDc0FEVGRzZ0FjdnZLaFdCTXMzNWc0X3lIN3UwcTNoNmZMNFpWeHE0dm1uNE9mbkU5dDJxOGtWcktUMXdHTQ?oc=5",
+        "publisher_name": "Khaleej Times",
+        "publisher_url": "https://www.khaleejtimes.com",
+        "published_at": "2026-12-16T07:52:02+00:00",
+        "indicative_usd": 3050000
+      }
+    ]
+  },
+  {
     "group_id": "c29a9eebd2287d2a",
     "title": "More than $16.3 Million of South Dakota Farmland Sold at Auction Last Week - Successful Farming",
     "category_hint": "other",
@@ -4601,6 +4571,38 @@
         "publisher_url": "https://sports.yahoo.com",
         "published_at": "2026-12-14T23:04:05+00:00",
         "indicative_usd": 600000
+      }
+    ]
+  },
+  {
+    "group_id": "9e7bfe91022ae745",
+    "title": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M. - ARTnews.com",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      276700000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-14T21:14:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "680daa03fdd20f21"
+    ],
+    "links": [
+      {
+        "candidate_id": "680daa03fdd20f21",
+        "title": "Sotheby’s Achieves Record Design Total for 2026 with $276.7 M. - ARTnews.com",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYVExYTZFVlJ2cXFXUmY0VlA2QmVZR3pMRnU5aGMxRVVMUDdsckFST1R5eVhWbjdXUURmUjl1Uldmbm1KOVJHWTZJMURrX0Yza1VuX1BjMjFZWThHRnktQm80LV9YZXZZcDJUMkprUjNEUW8xZEVpMnZDTG5KNVRrVGg3eU5ZS0dwazU2WEYxbUtEYS1jbUViVWE3cWZjVXJrcGhfWkpJZ0c4OVk?oc=5",
+        "publisher_name": "ARTnews.com",
+        "publisher_url": "https://www.artnews.com",
+        "published_at": "2026-12-14T21:14:00+00:00",
+        "indicative_usd": 276700000
       }
     ]
   },
@@ -6205,6 +6207,38 @@
     ]
   },
   {
+    "group_id": "a2a51ed8bcd96d51",
+    "title": "Christie’s New York Achieves More Than $1 Billion In Six Days of Cross-Category Sales - Christie's Press",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1000000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-23T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "8631ceef7f77f36b"
+    ],
+    "links": [
+      {
+        "candidate_id": "8631ceef7f77f36b",
+        "title": "Christie’s New York Achieves More Than $1 Billion In Six Days of Cross-Category Sales - Christie's Press",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcG1TM3JzeU5vWUUyOGh0Vl9SWUVObzNKR1Rtc3VEVzA1emFwemFfbVNRcFNxUnIxSkFta192QlRva1EtWUxFS01qWXBUbGtwOWNtUjRFRGtjRkdjd3VEdkZuSUUtWUtmbC1Yc255a3RUVUUyUHVScUR3ckg5bURtVmdvaG9ncjhtWDdNTzV3T2gtS1RHOHdIMURhSEZaUFRCbm1VT2hOalBkTnZnMklvWXV3?oc=5",
+        "publisher_name": "Christie's Press",
+        "publisher_url": "https://press.christies.com",
+        "published_at": "2026-11-23T08:00:00+00:00",
+        "indicative_usd": 1000000000
+      }
+    ]
+  },
+  {
     "group_id": "5bc47fab19e36790",
     "title": "Van Gogh painting sold for a record $190 million, but the deal is under threat - Судово-юридична газета",
     "category_hint": "art",
@@ -6909,6 +6943,38 @@
     ]
   },
   {
+    "group_id": "632ffd54dfdfe4cc",
+    "title": "Christie’s New York 21st Century Evening Sale Achieves $146 Million - Christie's Press",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      146000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-19T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "5857183c23c91d3e"
+    ],
+    "links": [
+      {
+        "candidate_id": "5857183c23c91d3e",
+        "title": "Christie’s New York 21st Century Evening Sale Achieves $146 Million - Christie's Press",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE1CNVBQUzhxQmpISnBfWVhMd3lJZ3pPeDFmNkphY2c5VkFQUzFZRm1hSU1uRFFOZGVJWnRRUnJ5MWZqNzBES0k1ZUducEU0U3dBRFk3SENITm9MNjNZYUxyQ0VnSTNTM3d6aXdrbDl2NXVmU3g1TTFYZnpVWkZEVGpIb2ZuRGtvQW9hUks2UW5VZ092aF9fa2RKUQ?oc=5",
+        "publisher_name": "Christie's Press",
+        "publisher_url": "https://press.christies.com",
+        "published_at": "2026-11-19T08:00:00+00:00",
+        "indicative_usd": 146000000
+      }
+    ]
+  },
+  {
     "group_id": "eb6c99bcdc15af53",
     "title": "Wassily Kandinsky's painting Betonte Ecken sold for $85.8 million at a November 17 New York auction, almo - The Times of India",
     "category_hint": "art",
@@ -7321,38 +7387,6 @@
         "publisher_url": "https://news.artnet.com",
         "published_at": "2026-11-18T00:06:08+00:00",
         "indicative_usd": 85800000
-      }
-    ]
-  },
-  {
-    "group_id": "47d8619d2c73f79a",
-    "title": "In 2017, Kobe Bryant's game-worn No. 8 Lakers jersey sold in a $20,000 lot; nine years later, it alone brought $1.83 million at The Realest - Yahoo Sports",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1830000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-11-17T19:34:08+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c69d8086062f7df5"
-    ],
-    "links": [
-      {
-        "candidate_id": "c69d8086062f7df5",
-        "title": "In 2017, Kobe Bryant's game-worn No. 8 Lakers jersey sold in a $20,000 lot; nine years later, it alone brought $1.83 million at The Realest - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTJyY3VMWHlEM2VveVRORVd5Nk04TTBzUWNuX25yeHMwNkFfdEFYaEpKSFluVDN1Nkh2STdva0dxU3dCNWhYZms5Z0ZkampLeXc1SnVrVUxXUmhSV3A1d3RvSHJ3VUZFVUVzemZybW1WOVU3blF3enVGc3NqZVJNN1dn?oc=5",
-        "publisher_name": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "published_at": "2026-11-17T19:34:08+00:00",
-        "indicative_usd": 1830000
       }
     ]
   },
@@ -9759,198 +9793,6 @@
         "publisher_url": "",
         "published_at": "2026-09-15T07:00:00+00:00",
         "indicative_usd": 390400
-      }
-    ]
-  },
-  {
-    "group_id": "88f26d8fac4eb099",
-    "title": "A ‘Legendary’ 132-Year-Old Dime Recently Sold for More Than $1.2 Million at Auction. What Makes It So Extraordinary? - Smithsonian Magazine",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-09T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "ca6f785308331cc0"
-    ],
-    "links": [
-      {
-        "candidate_id": "ca6f785308331cc0",
-        "title": "A ‘Legendary’ 132-Year-Old Dime Recently Sold for More Than $1.2 Million at Auction. What Makes It So Extraordinary? - Smithsonian Magazine",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRDlUZUVxQTY0OXB6RkhaTEREMW91bGZGWUc3VVN1ZnpCaTNyd3p1TDFJXzlQWnpWSnJDSHNHUnBCdmg2b0pPcnBjTkpfUFJXUktYNjl2ZkRqRjV3QzhtLXpJZXZBYXpTUXFsRWVqM2ZNdXlBeHZvX3BsSldabEFfRU1QamtPZEdNTFdQVGFpcGZka2ZZU1gya2w2YnRVOFZrUi1MYlpIYjlHNF9Zamtjd0ZrM3pHQnltQ3dQamwzQm9BU3RJbXQxRnpnYzhHcDUxRmZJUTdWUG9xS0JIbFo0WmhTS3FLTlFXUl9BR0Z4TTlSWEZaMXc?oc=5",
-        "publisher_name": "Smithsonian Magazine",
-        "publisher_url": "https://www.smithsonianmag.com",
-        "published_at": "2026-09-09T07:00:00+00:00",
-        "indicative_usd": 1200000
-      }
-    ]
-  },
-  {
-    "group_id": "666391a03d3dc341",
-    "title": "Rare coin fetches nearly $2 million at auction - AL.com",
-    "category_hint": "coins",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      2000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-08T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "fa617a72d1d7c6f5"
-    ],
-    "links": [
-      {
-        "candidate_id": "fa617a72d1d7c6f5",
-        "title": "Rare coin fetches nearly $2 million at auction - AL.com",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd1hUWGQ2Nk9jOHhIQWNBQU96cUI0VFR4Y0wyRzBySE4yZGU1S2hYZGpVSmM1d0RBR3A0cVM1TFJiWmNkWUVYWVYzSGlaejFhRHVJaTJJekxhSTI1ZkNIQ2o1cnNXdF9JR0lKVmd2NzVpTkFha2FQY3J5a3VtVXdBX0Q3bWtINzBKUHfSAZ4BQVVfeXFMT05IY2h0ZWNsT2RaMHQ2Sy1JNkxoZTJzZV83andzZ3V6aExBc0R5UktFM29BLXNLY0ZGWWlvZzNlblBLZ3FJcnRNbS11ZUNHRW9OWlJxYVk5eDJvcTE0OVFvMlRsS1UtVDdjLUNfUUNZSVJFdktVdXRfYTZQSHRVNzZpSDRyWWJvSXpYTC1rTmNnVDRqdE1xaDhmSXFSR0E?oc=5",
-        "publisher_name": "AL.com",
-        "publisher_url": "https://www.al.com",
-        "published_at": "2026-09-08T07:00:00+00:00",
-        "indicative_usd": 2000000
-      }
-    ]
-  },
-  {
-    "group_id": "421520c7f156f87e",
-    "title": "Check your change as rare silver dollar sells for $1.18 million thanks to unique mint mark detail - The Sun",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1180000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-07T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "668dfa144b58e9b9"
-    ],
-    "links": [
-      {
-        "candidate_id": "668dfa144b58e9b9",
-        "title": "Check your change as rare silver dollar sells for $1.18 million thanks to unique mint mark detail - The Sun",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbVpMZkswWjU3VnZlNnRIeERJU1BuRXJHX0VxWGdtUGRuY0xhSTJ0cXFtZnRDQUhfR2l3cGNGZllWUEQ4QXJEbUtWVnlaXzFGU1NpSVZzNkc4YXV4ZldBaDRKb05XWS1HbUduaEpvc05JMXRRVEhPWVNqTDhoXzI4VDFwNTNJQk9qd3NRa1lDZ2hYTklmX3RnRW1R?oc=5",
-        "publisher_name": "The Sun",
-        "publisher_url": "https://www.the-sun.com",
-        "published_at": "2026-09-07T07:00:00+00:00",
-        "indicative_usd": 1180000
-      }
-    ]
-  },
-  {
-    "group_id": "76fc7b3a6deca7c4",
-    "title": "‘Legendary’ Rare Dime Just Sold for $1.2 Million at an Auction. Here’s Why It’s So Special - People.com",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-05T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "f46430ce491c0a2c"
-    ],
-    "links": [
-      {
-        "candidate_id": "f46430ce491c0a2c",
-        "title": "‘Legendary’ Rare Dime Just Sold for $1.2 Million at an Auction. Here’s Why It’s So Special - People.com",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGVoOHcxX0IzU2FHVG1ya254OGY3cXhuN1NDemhEakRRMjdaMGxaWXN1TERYSmxkT0RpV1VkZExKUmEwczlSZWtZYkNhYU9rUERZTmp5ZmY0N2tMQzNvMUM4bG5STHEtcUJGdjl4ZmhDSDRqZzM5WElIbmdfdUxuUHRFejVrdWhvTUhhWFE2bk55SGpTMHYxUE5iOVR1b3RvZGxjMXN3?oc=5",
-        "publisher_name": "People.com",
-        "publisher_url": "https://people.com",
-        "published_at": "2026-09-05T07:00:00+00:00",
-        "indicative_usd": 1200000
-      }
-    ]
-  },
-  {
-    "group_id": "b7ea59a9fe8756a3",
-    "title": "Rare 1893-S Morgan Silver Dollar Sells for $1.18 Million at GreatCollections - CoinNews",
-    "category_hint": "coins",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1180000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-04T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "b361852dc0714249"
-    ],
-    "links": [
-      {
-        "candidate_id": "b361852dc0714249",
-        "title": "Rare 1893-S Morgan Silver Dollar Sells for $1.18 Million at GreatCollections - CoinNews",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40ejdsOThveVlmTC1XTGVMR01GYkxLNk4wRHo4YUktV0FyV3hkcGFsVVdBdUhDN1RGc0dZeTZMeDh2dDNJaG52bnQyMjRDTmlIZ1NvWVVmaXA4MkVlRlhzd2tfMTJsQ3YxUzE3Y2J5b1N1QQ?oc=5",
-        "publisher_name": "CoinNews",
-        "publisher_url": "https://www.coinnews.net",
-        "published_at": "2026-09-04T07:00:00+00:00",
-        "indicative_usd": 1180000
-      }
-    ]
-  },
-  {
-    "group_id": "34420d87244c989e",
-    "title": "Entrepreneur Paul Newman's Rolex Daytona Sold for $17.8 Million. The Record-Breaking Price Wasn't Its Biggest Legacy - Inc.com",
-    "category_hint": "watch",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      17800000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-03T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c713eb9885c32f71"
-    ],
-    "links": [
-      {
-        "candidate_id": "c713eb9885c32f71",
-        "title": "Entrepreneur Paul Newman's Rolex Daytona Sold for $17.8 Million. The Record-Breaking Price Wasn't Its Biggest Legacy - Inc.com",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFc0X0Q1X3FUUkZ5aDZXZWl5Qm02eXFaWlNUZGZhUnREWVlwclRuRGIwRTAwMktSSTNCRXRfZEVqWVBNczEzenFaVWlwLVJMbm9YUHBXNVZESTNpTHVHTkdkbGlDUURzNFFsd1lScFdQb1lKQVFwQi05bkNXdjAySFZiVm10UVpaYlMtdHRSeDBGcU5HRGRCZ2N2QzQxOVN5OEtKMEVJM3BqMjJkcGJmaDhvT3RLMUFZRG1TcG9OZkE5NFdwdXdB?oc=5",
-        "publisher_name": "Inc.com",
-        "publisher_url": "https://www.inc.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 17800000
       }
     ]
   },

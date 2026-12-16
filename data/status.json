@@ -1,7 +1,7 @@
 {
-  "last_attempt_utc": "2026-12-16T01:32:57.464353+00:00",
+  "last_attempt_utc": "2026-12-16T17:25:26.511510+00:00",
   "sources_checked": 10,
-  "sources_ok": 9,
+  "sources_ok": 10,
   "candidates_count": 500,
   "verified_automatic": 0,
   "checks": [
@@ -9,18 +9,19 @@
       "name": "Google News: auction \"sold for\" \"million\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 4
+      "new_candidates": 6
     },
     {
       "name": "Google News: collectible auction \"sells for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 37
+      "new_candidates": 39
     },
     {
       "name": "Google News: auction \"achieves\" \"$\"",
-      "status": "error",
-      "reason": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "articles_seen": 100,
+      "new_candidates": 22
     },
     {
       "name": "Google News: private sale art collectible \"million\"",
@@ -32,19 +33,19 @@
       "name": "Google News: vintage car auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 4
+      "new_candidates": 3
     },
     {
       "name": "Google News: rare coin auction \"sold\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 19
+      "new_candidates": 20
     },
     {
       "name": "Google News: jewelry diamond auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 16
+      "new_candidates": 17
     },
     {
       "name": "Google News: sports card collectible auction \"sold for\"",
@@ -56,13 +57,13 @@
       "name": "Google News: comic book auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 43
+      "new_candidates": 19
     },
     {
       "name": "Google News: watch auction \"sold for\" million",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 9
+      "new_candidates": 8
     }
   ],
   "notice": "RSS-публикации являются кандидатами, не подтверждёнными продажами."
