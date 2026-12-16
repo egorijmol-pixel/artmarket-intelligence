@@ -1703,6 +1703,89 @@
     ]
   },
   {
+    "group_id": "8347c30435081806",
+    "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
+    "category_hint": "watch",
+    "articles": 6,
+    "publishers": 6,
+    "indicative_usd_values": [
+      5100000,
+      5180000
+    ],
+    "amount_variation_pct": 1.5,
+    "last_publication_at": "2026-12-15T00:06:46+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "07c04109ed5ca229",
+      "d95db665e5fe1808",
+      "d0969c1035a16083",
+      "d50b2d48df61b1bf",
+      "7a15b861cb55dbb3",
+      "8037e4cb26c667eb"
+    ],
+    "links": [
+      {
+        "candidate_id": "07c04109ed5ca229",
+        "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTdaSlpWck50N3NKXzZ2ZlFNamM1LXh3R2diVzlDQjB0Q28ycVRYNGZ3VS13ck5Ea2EwcldYRGhYdFdjbGo1bmZkVjN1enFiSS1HT1FtNFJpckg1OE5XRms4ZjRydDFEejRXNU5qV3dTNF9TUFhRV1JXWml2dDdzSXdOOTk3NTVYbVRLbXYxMXNJUi0xczFsTmRLckU4V2FKV3AtdGluc0ZzVjNTN1d5SWNMYTNUbmkzSDExX3lDbWR4OGZ6N0I3VmFsdGpiVW5lTXJKcGVucm0xQQ?oc=5",
+        "publisher_name": "Centurion Jewelry Show",
+        "publisher_url": "https://news.centurionjewelry.com",
+        "published_at": "2026-12-15T00:06:46+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "d95db665e5fe1808",
+        "title": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record - Forbes Australia",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVRXU1RwYTFITm9PbEVRRzgwRTR1cHRUYjgyUzVLMXFuVUljYkFycm9VXzhXeERJNGkxU2lPYjlUZGpxSTB3MDROUGlrajU5ckUzc2hXNU1YN3loWV80QkczcHE1czNGdVBIbUhyaUo3QnpCVWhWS3NmVmRHRk9QdV82NTlFXzJTSjItRGh0cW9ZeHJhZ1VTaGJobk4xRVdfWGUtZ3htQWI?oc=5",
+        "publisher_name": "Forbes Australia",
+        "publisher_url": "https://www.forbes.com.au",
+        "published_at": "2026-12-06T02:00:32+00:00",
+        "indicative_usd": 5100000
+      },
+      {
+        "candidate_id": "d0969c1035a16083",
+        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - شبكة تواصل الإخبارية",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nc1E4U1JuVlhZaHYzbHZFTVh1dEdGU3BpQVJMMEhvMy1lTEd1b3UtWmtwX0s0NEJFWFlyNlY1N2pDTERzNnZhZGFuckxCSWpYWUl3?oc=5",
+        "publisher_name": "شبكة تواصل الإخبارية",
+        "publisher_url": "https://twaslnews1.twaslnews.com",
+        "published_at": "2026-12-05T01:13:56+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "d50b2d48df61b1bf",
+        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - People.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXZIR2lmQjRpZlRLT09qNTg2a21PcGxNSURDNGN4eTBZNlRBMXFxNDFxRlpXanpYSmJyaHFLSGNaLUtRLW9oT3N5Sm1rUHRVNkJTSGJTZEVCVGR6eUdvWlpPLWlaQ0VGUDRxeldxckFPc1dVQlkyTnBQMFpxQWJWZnNFVG1pN2JCUVc2eDBwS09VSThuSkdwT2ZDb2JzSXdDSWc?oc=5",
+        "publisher_name": "People.com",
+        "publisher_url": "https://people.com",
+        "published_at": "2026-12-05T01:12:37+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "7a15b861cb55dbb3",
+        "title": "Rare Patek Philippe Fetches $5.1 Million, A Christie’s New York Record - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmpZR2lzZWh5eHdUS1NQZnhDdF9jOGl0R1Q2Q2ZGaGxYRlJQTEJQS3B1YVFiSVd6MlJDTUpXQU9FV242bHg0VUdSbWo5c3lQOW5QUS05QXNhbmpNMWxJQW5UaGxSUEZwMVRCdHZtN2ZvanhIS3k1S3JJbkR3RXdVczdzaEo1TGxHd1BkclZFQ0pZUW85WEFKNFI0WjFFQTF6TmgyUHgyMEFZcjFhSTlfb1ZpS0cyUGFSY1c3STVIRQ?oc=5",
+        "publisher_name": "Forbes",
+        "publisher_url": "https://www.forbes.com",
+        "published_at": "2026-12-04T20:27:16+00:00",
+        "indicative_usd": 5100000
+      },
+      {
+        "candidate_id": "8037e4cb26c667eb",
+        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - AOL.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNam95c0hXc2t2N0UzUm55cEI2TUpsMU4xX0xSV2tYUTdfRE00Tjc0dnoyQmZqMkVHMzVjZzhCM0E5QTEzOC01NjVPeDdwTGRCYTUzOEJWYzFpQ0syMUxJRkg0b0JsZ0xtTHF0XzhuZFo1YmhKTTlYNFRsMWRqTWhzXw?oc=5",
+        "publisher_name": "AOL.co.uk",
+        "publisher_url": "https://www.aol.co.uk",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 5180000
+      }
+    ]
+  },
+  {
     "group_id": "cb017add030497b5",
     "title": "A long-lost Georgia O’Keeffe painting was buried in a New York apartment closet. It just sold for $4.8 million - KCRA",
     "category_hint": "art",
@@ -1781,79 +1864,6 @@
         "publisher_url": "https://apnews.com",
         "published_at": "2026-11-17T08:00:00+00:00",
         "indicative_usd": 4800000
-      }
-    ]
-  },
-  {
-    "group_id": "a7381292a86284c0",
-    "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
-    "category_hint": "watch",
-    "articles": 5,
-    "publishers": 5,
-    "indicative_usd_values": [
-      5100000,
-      5180000
-    ],
-    "amount_variation_pct": 1.5,
-    "last_publication_at": "2026-12-15T00:06:46+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "07c04109ed5ca229",
-      "d95db665e5fe1808",
-      "d0969c1035a16083",
-      "d50b2d48df61b1bf",
-      "7a15b861cb55dbb3"
-    ],
-    "links": [
-      {
-        "candidate_id": "07c04109ed5ca229",
-        "title": "Patek Philippe Dual-Time Ref. 3452/1 Sells for $5.18 Million, a Christie’s New York Watch Record - Centurion Jewelry Show",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTdaSlpWck50N3NKXzZ2ZlFNamM1LXh3R2diVzlDQjB0Q28ycVRYNGZ3VS13ck5Ea2EwcldYRGhYdFdjbGo1bmZkVjN1enFiSS1HT1FtNFJpckg1OE5XRms4ZjRydDFEejRXNU5qV3dTNF9TUFhRV1JXWml2dDdzSXdOOTk3NTVYbVRLbXYxMXNJUi0xczFsTmRLckU4V2FKV3AtdGluc0ZzVjNTN1d5SWNMYTNUbmkzSDExX3lDbWR4OGZ6N0I3VmFsdGpiVW5lTXJKcGVucm0xQQ?oc=5",
-        "publisher_name": "Centurion Jewelry Show",
-        "publisher_url": "https://news.centurionjewelry.com",
-        "published_at": "2026-12-15T00:06:46+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "d95db665e5fe1808",
-        "title": "Rare Patek Philippe fetches US$5.1 million in Christie’s New York record - Forbes Australia",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVRXU1RwYTFITm9PbEVRRzgwRTR1cHRUYjgyUzVLMXFuVUljYkFycm9VXzhXeERJNGkxU2lPYjlUZGpxSTB3MDROUGlrajU5ckUzc2hXNU1YN3loWV80QkczcHE1czNGdVBIbUhyaUo3QnpCVWhWS3NmVmRHRk9QdV82NTlFXzJTSjItRGh0cW9ZeHJhZ1VTaGJobk4xRVdfWGUtZ3htQWI?oc=5",
-        "publisher_name": "Forbes Australia",
-        "publisher_url": "https://www.forbes.com.au",
-        "published_at": "2026-12-06T02:00:32+00:00",
-        "indicative_usd": 5100000
-      },
-      {
-        "candidate_id": "d0969c1035a16083",
-        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - شبكة تواصل الإخبارية",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nc1E4U1JuVlhZaHYzbHZFTVh1dEdGU3BpQVJMMEhvMy1lTEd1b3UtWmtwX0s0NEJFWFlyNlY1N2pDTERzNnZhZGFuckxCSWpYWUl3?oc=5",
-        "publisher_name": "شبكة تواصل الإخبارية",
-        "publisher_url": "https://twaslnews1.twaslnews.com",
-        "published_at": "2026-12-05T01:13:56+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "d50b2d48df61b1bf",
-        "title": "Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction - People.com",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXZIR2lmQjRpZlRLT09qNTg2a21PcGxNSURDNGN4eTBZNlRBMXFxNDFxRlpXanpYSmJyaHFLSGNaLUtRLW9oT3N5Sm1rUHRVNkJTSGJTZEVCVGR6eUdvWlpPLWlaQ0VGUDRxeldxckFPc1dVQlkyTnBQMFpxQWJWZnNFVG1pN2JCUVc2eDBwS09VSThuSkdwT2ZDb2JzSXdDSWc?oc=5",
-        "publisher_name": "People.com",
-        "publisher_url": "https://people.com",
-        "published_at": "2026-12-05T01:12:37+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "7a15b861cb55dbb3",
-        "title": "Rare Patek Philippe Fetches $5.1 Million, A Christie’s New York Record - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmpZR2lzZWh5eHdUS1NQZnhDdF9jOGl0R1Q2Q2ZGaGxYRlJQTEJQS3B1YVFiSVd6MlJDTUpXQU9FV242bHg0VUdSbWo5c3lQOW5QUS05QXNhbmpNMWxJQW5UaGxSUEZwMVRCdHZtN2ZvanhIS3k1S3JJbkR3RXdVczdzaEo1TGxHd1BkclZFQ0pZUW85WEFKNFI0WjFFQTF6TmgyUHgyMEFZcjFhSTlfb1ZpS0cyUGFSY1c3STVIRQ?oc=5",
-        "publisher_name": "Forbes",
-        "publisher_url": "https://www.forbes.com",
-        "published_at": "2026-12-04T20:27:16+00:00",
-        "indicative_usd": 5100000
       }
     ]
   },
@@ -2215,78 +2225,6 @@
         "publisher_url": "https://www.aa.com.tr",
         "published_at": "2026-10-27T07:00:00+00:00",
         "indicative_usd": 47300000
-      }
-    ]
-  },
-  {
-    "group_id": "1aa886ce7425723b",
-    "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - Boston 25 News",
-    "category_hint": "other",
-    "articles": 5,
-    "publishers": 5,
-    "indicative_usd_values": [
-      1250000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-03T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "a390df0681849b5a",
-      "a2e7d7cf8a0116f1",
-      "7deaad045a2971bc",
-      "67bf603647e2dfce",
-      "081aafc8e111cd6e"
-    ],
-    "links": [
-      {
-        "candidate_id": "a390df0681849b5a",
-        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - Boston 25 News",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEdpOWxESVlBYVBBbk9JeG5oV2NiSzhEVmViblNqSW5URTJSNDBaQlBpNGlhcVBmMjZvYnJvZTc3bXgzTFBJRjRFaFlTUlhucFNMTnFnQjVEdXZqamkxTFNiTVZiUHc2THBtLUl2VU90RUczLWVpQlhaT3VvdVB2YS1WbWFxcmduWHc4MDMwc1lLMmlHU2xRdWxYSEtRSUx3UHRmOGQxR3ZiSUFiT05seGQxc3RPSHY4RllFeNIB0AFBVV95cUxNSDJWZTlic3lJdmU5UV96MmhRRm9nRUtvZWltMWFQd1BhTkk0U3Vfd0c5VmNYUnpaTEpjSVBkSDEwZ09BOWQwWHA4bm9iTkVtb1I0Nm1ZZk9icEVCLW5mZGZWS25mQlNpVENrcnpRN29MQTRxMFRQc0VNYXVsakJiVUN2dHFfU0NRZld0Y2FkY0czX1NPM1lNakE4VTc2VmdnN1BNdU5oQzNiSDZ5XzI5a05RNU1OVXNLbEZHMDkyNFpZZk1oUWNYTmVtWnNMaGlJ?oc=5",
-        "publisher_name": "Boston 25 News",
-        "publisher_url": "https://www.boston25news.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 1250000
-      },
-      {
-        "candidate_id": "a2e7d7cf8a0116f1",
-        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - WGAU Radio | Athens, GA",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ09MS0hHNkMxb00zZG1aT2NldzRwejR1UHpOOHF1dHBjY2xTXzNCb2lyZll4OXY2enpCV3BSc3JZYmk1NnlkMHVheHZTSFJBOHV5bm96cGtPV21nblJKNDFlUlExTXNOUEUtb0FpWDFrSWNxSUZmcUtxN1I3MmJJbU9Fb0d3YUUza05sTlF4NWV5TkZfaV9zelV1V1hzOEZ4TUE5cHUwaTZtVS1Ddzh5cG1tQnk2emg30gHMAUFVX3lxTE1RTENBdmxoYzh0ZmlIUFRjSW5HaU9WVHYwSThqcWNDcjJneF9JVXhoY0JqODkxMUthdW9vZkl6NlRwNWgtMl95a0NPR05STnNOS1dZR0dpTlE0aklqemFGd2ppbXdTN01rbUZ0Rzl0VVZYZ2xHZWwydTVlclJrUHhDckp1cElNQUVvZWlXN25JZTNCNmlJNmE2OENZV3k1dUxxWUlTcmFWMDFiaERYUTMzY3dfNktMY0VOYjgwSWN1SEdlRDNDZTRFWWJySw?oc=5",
-        "publisher_name": "WGAU Radio | Athens, GA",
-        "publisher_url": "https://www.wgauradio.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 1250000
-      },
-      {
-        "candidate_id": "7deaad045a2971bc",
-        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - WFTV",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmhoV1NrRTNKUnBYNk5hbHBpM0hKZl9YT1BFNmxrRFlZMXpsVFFtdEZDNTk1S2thU0RnNWdkc3hFTFJOWU5ucktvRi04N19RZ0ZiNzFXUkF1VTVRWXdGaXFxSDNvbEsyT3R1QUh1ZWJZWjlzaFAyQjY1d013Y0hTUDhnbGJuMFlPYW5iZ09ISXo5WnJsdjVwMk1GanBTUU9hOWN4Qi1aY095RWplbmE3TFd30gHGAUFVX3lxTFBhVkJDa19ISTZvR2VfVENpSEFPaVU1UENNc2FxYjRzN0xEcWVmTm8wOE40eFV4bG5tYkVRLXg5MHFhU1ZXMGg1U28tTHhFOFhZTjlVS1hpcklSdUoyTWl2eWRVNzVjN2w5RFZUR3dNWXlZZzZNSFZfVnRmN0ctZmZvV2h0RENhdW50RkNDUHRJUFZMa05KOUtNZldhSEdnOXQyeURLZDZRcFJtWWJ4OWpadjcyTk1WSDZPWUFXak91Mm53N3E1UQ?oc=5",
-        "publisher_name": "WFTV",
-        "publisher_url": "https://www.wftv.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 1250000
-      },
-      {
-        "candidate_id": "67bf603647e2dfce",
-        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - WHIO TV",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkVxenU1MlNrR3gtQ2dvb1l5ek53SE41a0M1SU1fZzh1cURhV2oycXRNem0wQm0yRldFdlQ0MGVUY3RzUkNzbkY4UXV2d2tLRldzWDh1VUY3ZjhRaXljUU1saHloTUw0WGRFVTNDOG5uZUhjN0NNYTQxSlVVWmJrQlZ3a1RsWkktenFQUzloMWFlY0k1WUN3dHRBdnpXMkNqSEN2dUgyREpDYWNVejdyVklB0gHGAUFVX3lxTE51ZWVkYjNZd1JqdGlXRnBqaWNvMmV3elhfUGttR0laVzJkSUQ4QVpzc3FvVHhtSDAtLUtMeUJVZDluRm9oZFhOdHd0bUJuX3RLZ3BWaXBVNWVTUFpvQ1pDT0JvZUtFYnA2N0dRcThqeHNLYlBSVFhxQUJ4bW83dm5BNk00UXU3NmpFZ3oxNzM0eHVHTVAxdzZSenhGYklaMTNaQ25KUXVxd0FGZDVuLVg0eDRtUVRpMkxMWHgzZjhlQWJKQ3Fwdw?oc=5",
-        "publisher_name": "WHIO TV",
-        "publisher_url": "https://www.whio.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 1250000
-      },
-      {
-        "candidate_id": "081aafc8e111cd6e",
-        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - WSB-TV",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWdoU29NQzJFME5BdDVka1A0WDJZWWdWdEVocnZmd2FJa3RuM05GUldoTE9jcWdPUTU2RVUwYjdmRl9faWp4d3pTb2hVRUZMYWVHSXBEWWFYWV9YUUFpYnhrck96LUxNeVhfTDNGY1hvb016bTI4a2Y3N1JUWHFhWks3eG55STdVbUZCYlJmQmx2U2ttT3FyYVhWR1ZQS2h2ZWlXQ19oQlVlQ0RxcFRsay1LQdIBxwFBVV95cUxQZWRBNWVMMUtsOVRXQjhkeWNNNVpZQk9DY1p6YURsYS1LeEc5dF9OWUFjQ29BR1VhcHN6TXVMaDFUTjVqcWd6SGYzT2dtMzRQeDlUQUJJWnM1bUJJYWxha3RIZlFJVFl0eU9JX3BvQjk2ZTZIRzAxMDBSdm0xNVFLX0dseWI0dVBETUNWTDFvSlRpaVNJNHJlWTY5VFlWZ3ZERThlaklpYmRZQkVjX2VuRVpxcWFMV3ZfaEMxeVo3cTBLVDR0RTdJ?oc=5",
-        "publisher_name": "WSB-TV",
-        "publisher_url": "https://www.wsbtv.com",
-        "published_at": "2026-09-03T07:00:00+00:00",
-        "indicative_usd": 1250000
       }
     ]
   },
@@ -3187,6 +3125,58 @@
         "publisher_url": "https://www.lifestyleasia.com",
         "published_at": "2026-09-29T07:00:00+00:00",
         "indicative_usd": 49500000
+      }
+    ]
+  },
+  {
+    "group_id": "b2968ef8cd55ac62",
+    "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - Boston 25 News",
+    "category_hint": "other",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      1250000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-09-03T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "a390df0681849b5a",
+      "a2e7d7cf8a0116f1",
+      "7deaad045a2971bc"
+    ],
+    "links": [
+      {
+        "candidate_id": "a390df0681849b5a",
+        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - Boston 25 News",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEdpOWxESVlBYVBBbk9JeG5oV2NiSzhEVmViblNqSW5URTJSNDBaQlBpNGlhcVBmMjZvYnJvZTc3bXgzTFBJRjRFaFlTUlhucFNMTnFnQjVEdXZqamkxTFNiTVZiUHc2THBtLUl2VU90RUczLWVpQlhaT3VvdVB2YS1WbWFxcmduWHc4MDMwc1lLMmlHU2xRdWxYSEtRSUx3UHRmOGQxR3ZiSUFiT05seGQxc3RPSHY4RllFeNIB0AFBVV95cUxNSDJWZTlic3lJdmU5UV96MmhRRm9nRUtvZWltMWFQd1BhTkk0U3Vfd0c5VmNYUnpaTEpjSVBkSDEwZ09BOWQwWHA4bm9iTkVtb1I0Nm1ZZk9icEVCLW5mZGZWS25mQlNpVENrcnpRN29MQTRxMFRQc0VNYXVsakJiVUN2dHFfU0NRZld0Y2FkY0czX1NPM1lNakE4VTc2VmdnN1BNdU5oQzNiSDZ5XzI5a05RNU1OVXNLbEZHMDkyNFpZZk1oUWNYTmVtWnNMaGlJ?oc=5",
+        "publisher_name": "Boston 25 News",
+        "publisher_url": "https://www.boston25news.com",
+        "published_at": "2026-09-03T07:00:00+00:00",
+        "indicative_usd": 1250000
+      },
+      {
+        "candidate_id": "a2e7d7cf8a0116f1",
+        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - WGAU Radio | Athens, GA",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ09MS0hHNkMxb00zZG1aT2NldzRwejR1UHpOOHF1dHBjY2xTXzNCb2lyZll4OXY2enpCV3BSc3JZYmk1NnlkMHVheHZTSFJBOHV5bm96cGtPV21nblJKNDFlUlExTXNOUEUtb0FpWDFrSWNxSUZmcUtxN1I3MmJJbU9Fb0d3YUUza05sTlF4NWV5TkZfaV9zelV1V1hzOEZ4TUE5cHUwaTZtVS1Ddzh5cG1tQnk2emg30gHMAUFVX3lxTE1RTENBdmxoYzh0ZmlIUFRjSW5HaU9WVHYwSThqcWNDcjJneF9JVXhoY0JqODkxMUthdW9vZkl6NlRwNWgtMl95a0NPR05STnNOS1dZR0dpTlE0aklqemFGd2ppbXdTN01rbUZ0Rzl0VVZYZ2xHZWwydTVlclJrUHhDckp1cElNQUVvZWlXN25JZTNCNmlJNmE2OENZV3k1dUxxWUlTcmFWMDFiaERYUTMzY3dfNktMY0VOYjgwSWN1SEdlRDNDZTRFWWJySw?oc=5",
+        "publisher_name": "WGAU Radio | Athens, GA",
+        "publisher_url": "https://www.wgauradio.com",
+        "published_at": "2026-09-03T07:00:00+00:00",
+        "indicative_usd": 1250000
+      },
+      {
+        "candidate_id": "7deaad045a2971bc",
+        "title": "Rare 1894-S Barber dime sells for $1.25 million at auction - WFTV",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNmhoV1NrRTNKUnBYNk5hbHBpM0hKZl9YT1BFNmxrRFlZMXpsVFFtdEZDNTk1S2thU0RnNWdkc3hFTFJOWU5ucktvRi04N19RZ0ZiNzFXUkF1VTVRWXdGaXFxSDNvbEsyT3R1QUh1ZWJZWjlzaFAyQjY1d013Y0hTUDhnbGJuMFlPYW5iZ09ISXo5WnJsdjVwMk1GanBTUU9hOWN4Qi1aY095RWplbmE3TFd30gHGAUFVX3lxTFBhVkJDa19ISTZvR2VfVENpSEFPaVU1UENNc2FxYjRzN0xEcWVmTm8wOE40eFV4bG5tYkVRLXg5MHFhU1ZXMGg1U28tTHhFOFhZTjlVS1hpcklSdUoyTWl2eWRVNzVjN2w5RFZUR3dNWXlZZzZNSFZfVnRmN0ctZmZvV2h0RENhdW50RkNDUHRJUFZMa05KOUtNZldhSEdnOXQyeURLZDZRcFJtWWJ4OWpadjcyTk1WSDZPWUFXak91Mm53N3E1UQ?oc=5",
+        "publisher_name": "WFTV",
+        "publisher_url": "https://www.wftv.com",
+        "published_at": "2026-09-03T07:00:00+00:00",
+        "indicative_usd": 1250000
       }
     ]
   },
@@ -4487,6 +4477,70 @@
     ]
   },
   {
+    "group_id": "74b02ff824a541ff",
+    "title": "Legendary Japanese artist Hokusai was 70 and broke when he made The Great Wave. Now, nearly two centuries later, one early print has sold for a record $2.9 million at auction - Luxurylaunches",
+    "category_hint": "art",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      2900000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-15T13:54:22+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "e65af573a8b8fa30"
+    ],
+    "links": [
+      {
+        "candidate_id": "e65af573a8b8fa30",
+        "title": "Legendary Japanese artist Hokusai was 70 and broke when he made The Great Wave. Now, nearly two centuries later, one early print has sold for a record $2.9 million at auction - Luxurylaunches",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CS19TNEU2MnVsX0VUb3hVRGNxbFd2V2EzdTJoSUZNVmI2enpxQnRZdy03eWV6ei1XYlJPaEs3M0VGS0RpQWtaUllIUnM1aHFFRkloSnVKNHB3UzdBb0hSV3BJbk5wNkpZbkkyZDZpZDhKSFh5NmdN?oc=5",
+        "publisher_name": "Luxurylaunches",
+        "publisher_url": "https://luxurylaunches.com",
+        "published_at": "2026-12-15T13:54:22+00:00",
+        "indicative_usd": 2900000
+      }
+    ]
+  },
+  {
+    "group_id": "9e2703a02e928da9",
+    "title": "Thanos's \"Infinity Gauntlet\" sold at auction for $6.22 million - Radar Armenia",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      6220000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-15T11:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "59a0cfb7f7bf0bb0"
+    ],
+    "links": [
+      {
+        "candidate_id": "59a0cfb7f7bf0bb0",
+        "title": "Thanos's \"Infinity Gauntlet\" sold at auction for $6.22 million - Radar Armenia",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mVlFNOHlQZFpiLTc3RXYxNEJLV3UyTUFwSGN1aGIzSFl6bmRzOVVqeDd6UWJSVW1jaFBtMXpsYUdMTnNjamk4eUJ6SE1MZWp2X2llVzNoLWhjb3libTMw?oc=5",
+        "publisher_name": "Radar Armenia",
+        "publisher_url": "https://radar.am",
+        "published_at": "2026-12-15T11:00:00+00:00",
+        "indicative_usd": 6220000
+      }
+    ]
+  },
+  {
     "group_id": "710e416aca8f3b61",
     "title": "Sweden’s king buys back royal jewels sold at auction for $1.5 million - Nine.com.au",
     "category_hint": "jewelry",
@@ -4547,6 +4601,38 @@
         "publisher_url": "https://sports.yahoo.com",
         "published_at": "2026-12-14T23:04:05+00:00",
         "indicative_usd": 600000
+      }
+    ]
+  },
+  {
+    "group_id": "e678ee74d41b7e13",
+    "title": "A Baseball Signed by Babe Ruth and 10 Legends Sold for Over $620,000 - Yahoo Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      620000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-14T20:13:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "05e9675febd962f9"
+    ],
+    "links": [
+      {
+        "candidate_id": "05e9675febd962f9",
+        "title": "A Baseball Signed by Babe Ruth and 10 Legends Sold for Over $620,000 - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON0ExaC1sX29FUUwzRUxYTWRyaFROWGdpQV8zaUV6N0MyQjYtRC1rdUg3YjRqLU1wT1JoYVpYaDZ5RjhkMTNzOW9IMHVJaXVLZ1h0eFllaWF0WThqb2RvZjBNdWlnYXBBMGJnS3BUVWxkQkdxZmItbGJ5QmthcEZzb0NCelotd2E2d0VQMmVCbFJMa1E2?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-14T20:13:00+00:00",
+        "indicative_usd": 620000
       }
     ]
   },
@@ -9865,70 +9951,6 @@
         "publisher_url": "https://www.inc.com",
         "published_at": "2026-09-03T07:00:00+00:00",
         "indicative_usd": 17800000
-      }
-    ]
-  },
-  {
-    "group_id": "8394e8e8c6a331ac",
-    "title": "Thieves steal Egyptian queen’s 673-diamond necklace, last sold for $4.3 million, in Vienna museum raid - Business Insider Africa",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      4300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-02T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "b6974fa1235a7c7c"
-    ],
-    "links": [
-      {
-        "candidate_id": "b6974fa1235a7c7c",
-        "title": "Thieves steal Egyptian queen’s 673-diamond necklace, last sold for $4.3 million, in Vienna museum raid - Business Insider Africa",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTTF0RW9GSEFoZ2pIWG5DTmpSSERoLXRtMmUyR1ZxcHA4akdadFNMdDRRQ0xwSTVvM1pkTzcyRlJvQVNsTzJyVF9zbWRoZ1h2RVpKZVB1V212Nmt0RC1EQzh3RDA2Y1RfUnZlcXlObTd4YlExbGpCZWRMRDYwcm03S1pyRDVNd3BNSjFOSVNSRE1QTFpGNTF3OTNsRll5YXhIWVpTWVN3a01jZlBlVEVJTENLcGpURkhoWTh4NlZZSE1mdm5FOUhQdktEcFRPemhYWEVDYXVnZzU?oc=5",
-        "publisher_name": "Business Insider Africa",
-        "publisher_url": "https://africa.businessinsider.com",
-        "published_at": "2026-09-02T07:00:00+00:00",
-        "indicative_usd": 4300000
-      }
-    ]
-  },
-  {
-    "group_id": "4f620922d03d4a19",
-    "title": "This dime sold for $1.2 million. The story behind its extraordinary value - NBC Bay Area",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-02T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "825b9b8aaf9eec61"
-    ],
-    "links": [
-      {
-        "candidate_id": "825b9b8aaf9eec61",
-        "title": "This dime sold for $1.2 million. The story behind its extraordinary value - NBC Bay Area",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM19mQ0VyN3BBNy14QVdZZ2dMQV9RYk5QeFNFS0lfX1lON1ZHUVlWZlpDQjZwVFN4R1FsYmJBcnVIVVNzVGQyaXJBTTYzLVYyaGY1MkszUUJiLXJzU0JMU2trRzNMbzhpWkVhM1MyakZ0Qk1Oa1I0NEZycjJSMjFuN1BCTzRIcEZWVnA0Nm5vc0ltVC05aVBRLdIBoAFBVV95cUxNTC1ic01LV2ZvSXl2ZWdFVVN4Q1FLcHljd3lxbkNJbjlMOUJtUFY1RmJkZzlKaE8weHdtaUlUa1ljcGVfRDlGOUhkTlMzZUlpUjF3Y3M1S0NZM1h1WmFZXzlZM0lvYXRZTnRHRTY4aVJ5Z1g4SGY4SndiUWV6TjRVaE1PZkItbHMzMWNNdlhBTkVfTkhVLVpHMmdISEhfQUtR?oc=5",
-        "publisher_name": "NBC Bay Area",
-        "publisher_url": "https://www.nbcbayarea.com",
-        "published_at": "2026-09-02T07:00:00+00:00",
-        "indicative_usd": 1200000
       }
     ]
   },
