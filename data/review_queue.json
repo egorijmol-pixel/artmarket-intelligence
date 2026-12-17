@@ -7938,6 +7938,38 @@
     ]
   },
   {
+    "group_id": "36e825cf415a1bbf",
+    "title": "India-linked Bulgari pink diamond fetches $14 million as Romanov sapphire sells for $4.9 million at Geneva auctions - The American Bazaar",
+    "category_hint": "jewelry",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      14000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-12T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "ec929f5910da85b5"
+    ],
+    "links": [
+      {
+        "candidate_id": "ec929f5910da85b5",
+        "title": "India-linked Bulgari pink diamond fetches $14 million as Romanov sapphire sells for $4.9 million at Geneva auctions - The American Bazaar",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHZnbmVBQTE5REVwNDJ1ejlvM1Q4UHgybW5CWV9SX2lkdW5KbEUxaFk5NDE1bTIwTmZZSUgzMmM5ZFlvVzYxR2FTQVFQLWMzRkVCRDMwRlpkSlJqQlhTUm1MYTcyeGlTN1hsTXJEeGhRMk90dDV5djUxMVFMZl9MZjdRczFKUFJLbnkyWTZDZzFKU1VVakIxNERlOW9UZjVvLTZXZ1RQaw?oc=5",
+        "publisher_name": "The American Bazaar",
+        "publisher_url": "https://americanbazaaronline.com",
+        "published_at": "2026-11-12T08:00:00+00:00",
+        "indicative_usd": 14000000
+      }
+    ]
+  },
+  {
     "group_id": "da02a1847975621a",
     "title": "Romanov sapphire worn by Russian empress fetches $4.9M at auction - NBC News",
     "category_hint": "jewelry",
@@ -8030,6 +8062,70 @@
         "publisher_url": "https://timesofindia.indiatimes.com",
         "published_at": "2026-11-10T14:00:00+00:00",
         "indicative_usd": 10590000
+      }
+    ]
+  },
+  {
+    "group_id": "6d4f15511cdb3efe",
+    "title": "The first Patek Philippe 3970 carrying the magic 000 serial number sold for $2.5 million, eight times what Tom Brady's nearly identical watch fetched - Luxurylaunches",
+    "category_hint": "watch",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      2500000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-10T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "3f762be9dbf923a7"
+    ],
+    "links": [
+      {
+        "candidate_id": "3f762be9dbf923a7",
+        "title": "The first Patek Philippe 3970 carrying the magic 000 serial number sold for $2.5 million, eight times what Tom Brady's nearly identical watch fetched - Luxurylaunches",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdG9NUW1BZ1JHRlRBTHJ6R0g4UFRoLTJsRUdaM2lmaEg0a0lUdm9mLU5vQzJMR0xzckI5U2JRWFFETzB6Yng3c1BidnZVeS0weEdEbmk2WUZYRTdzNVlwb2U3QTI5TVA0ZnhDWHBjVFVsbjh1d0NsNDZlNVM3VERhalEtbzYyZw?oc=5",
+        "publisher_name": "Luxurylaunches",
+        "publisher_url": "https://luxurylaunches.com",
+        "published_at": "2026-11-10T08:00:00+00:00",
+        "indicative_usd": 2500000
+      }
+    ]
+  },
+  {
+    "group_id": "e0217338fa8e64d8",
+    "title": "Beau Jangles sells for USD$3.7 million at auction - Harnesslink",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      3700000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-07T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "f7093d6bde5de5ad"
+    ],
+    "links": [
+      {
+        "candidate_id": "f7093d6bde5de5ad",
+        "title": "Beau Jangles sells for USD$3.7 million at auction - Harnesslink",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaNWtjTW9NdjRsaTRaNjFEN0VyT25LRlYzS3FuR3ZFeEltdzE1S1FDbjRkXzJLY1lHTldST25NVDRTaDF6OGFGd3Y2M0VTYnk1RWUwbkpILXEzRGgzRXdTLTNaZlFCOER0aWR0VTZZSmlUb3d5YzVNX3BB?oc=5",
+        "publisher_name": "Harnesslink",
+        "publisher_url": "https://harnesslink.com",
+        "published_at": "2026-11-07T08:00:00+00:00",
+        "indicative_usd": 3700000
       }
     ]
   },
@@ -9695,102 +9791,6 @@
         "publisher_url": "https://www.nytimes.com",
         "published_at": "2026-09-22T07:00:00+00:00",
         "indicative_usd": 500200
-      }
-    ]
-  },
-  {
-    "group_id": "70b39c76c5a511a0",
-    "title": "Rare $500 bill sells for nearly $500,000 - AL.com",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      500000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-21T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "7d233dd044e550b8"
-    ],
-    "links": [
-      {
-        "candidate_id": "7d233dd044e550b8",
-        "title": "Rare $500 bill sells for nearly $500,000 - AL.com",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxclNJVmlJVHNBMzFXM1VJUkhQc1loQV9EckVUelF1ZFpDcm9JSzh4bVUzT3NienlOSnpPeEFWT0VBSWZUTC1abmhybzlkWmFnTm5sSzFBZVZYYk95Q1h2VTVFZll5U1JCc05EX1NIYmpEczdwdDIyUGQ5bkZmdGfSAZMBQVVfeXFMTjFNczdRaDZRSUozcVRKNFJoUTExczAwc05rYVNnTUVJWjdXdThURDBPbGl4LXRhejdvcnBjeWRwZk9aX0xxQ1poNmhKeEFadVNyMk9VcGVWRlBDWk1UNEZoNVRzMHhUcE9aT3VZRG9rQVZ6dE1VcjJoUUlST0lJWFhYdUJvNTRvMVFXTERoaS1nTXVz?oc=5",
-        "publisher_name": "AL.com",
-        "publisher_url": "https://www.al.com",
-        "published_at": "2026-09-21T07:00:00+00:00",
-        "indicative_usd": 500000
-      }
-    ]
-  },
-  {
-    "group_id": "8b2eaa6e622ccf83",
-    "title": "Ultra-Rare Cartier Cheich Watch Sells for $3.4M - nationaljeweler.com",
-    "category_hint": "watch",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      3400000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-21T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "5d30a72a2bae2983"
-    ],
-    "links": [
-      {
-        "candidate_id": "5d30a72a2bae2983",
-        "title": "Ultra-Rare Cartier Cheich Watch Sells for $3.4M - nationaljeweler.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFVOVURqQXIwNDJpWndoLVZ6blBVYVQ4M2JDeFRGTWFKbzV3V2dDT21mMUxSdlRHSmNsOE9TZi1vN1RNRGx5b1RPT1VNdTN4YUdLUHhOWmhEd3RRZ0tBMXpYcXFJak8xQ2xjSXJBcGN2NFY4SDNIUlVFMmtsT21oU1h2ekNXWVJWWkFKOHhFY0RpNGc?oc=5",
-        "publisher_name": "nationaljeweler.com",
-        "publisher_url": "https://nationaljeweler.com",
-        "published_at": "2026-09-21T07:00:00+00:00",
-        "indicative_usd": 3400000
-      }
-    ]
-  },
-  {
-    "group_id": "345744d97355e7d5",
-    "title": "7.52-Carat Unheated Paraíba Tourmaline Sells for $1.3M at Sotheby’s - nationaljeweler.com",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-18T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "b69ff0a3f7708600"
-    ],
-    "links": [
-      {
-        "candidate_id": "b69ff0a3f7708600",
-        "title": "7.52-Carat Unheated Paraíba Tourmaline Sells for $1.3M at Sotheby’s - nationaljeweler.com",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTJhUkI0b0xpTG4tMUdrU2lqM21sTjVwSWNRdlhackduWkdfNFk1d0VFNUk5MjFhdThESHk1ZDJmbkxOdHB1ZGFIb3lwY0hLRW8wV05PRjRYdDJ0QWg5b01vZ29QLU1kbzJpRzJ5ZTQ5dVY3ZnZkcVpENTJ6YkpERHU0Y3ljU2ZXbGpIdzhESm1zWjVBakdyV29Ja0ttcTRMM3UydlB1UFRwcVh2aUE?oc=5",
-        "publisher_name": "nationaljeweler.com",
-        "publisher_url": "https://nationaljeweler.com",
-        "published_at": "2026-09-18T07:00:00+00:00",
-        "indicative_usd": 1300000
       }
     ]
   },
