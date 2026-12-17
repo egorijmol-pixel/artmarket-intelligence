@@ -1,9 +1,9 @@
 {
-  "checked_utc": "2026-12-17T13:29:12.681395+00:00",
+  "checked_utc": "2026-12-17T22:16:57.263589+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
   "sources_ok": 8,
-  "new_rss_candidates": 76,
+  "new_rss_candidates": 75,
   "total_rss_review_leads": 102,
   "confirmed_sales_added": 0,
   "minimum_sale_price_usd": 300000,
@@ -20,13 +20,13 @@
       "status": "ok",
       "rss_articles_seen": 100,
       "new_candidates": 20,
-      "previously_known": 0
+      "previously_known": 1
     },
     {
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 30,
+      "new_candidates": 29,
       "previously_known": 6
     },
     {
