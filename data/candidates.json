@@ -5506,6 +5506,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "e3adabbba411a6bd",
+    "title": "Darth Vader’s Lightsaber Sells for $4.875 Million at Heritage Auctions, Setting World... - Heritage Auctions",
+    "summary": "Darth Vader’s Lightsaber Sells for $4.875 Million at Heritage Auctions, Setting World... Heritage Auctions",
+    "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQdVFMak9WVXAzc1BRSlVQQlZBRExEQWc0aVZPRmwtRDdWT0RlZzloeDhNbVZIQV9EbFlpSXh4dzRsQkVjVURLUU5oX25PVjVORklnTWRGOVdRZFBuLUZGb2RadHZST1BCRW00dllucTZ5OEp1ZEpmTzdYOXkwd0dLSVJBUmsyR19mUkxNa3U3Ynl1REhfUzQtQnVCd3I0b1ZTNVh1UzQ0cXBDV013dzI3b2Rwb1lXWk5ETFRlNWRKTEkzQ2FMUXBTeFc3TDNReDRFSmxRZ0ZBS1VhTzFRN3EwLVVta2g4Ul9zb29oSkEyWnFwSU5ZcWh1eE9IVHI1TUJWblVkOExrc2RIaHhPalIyVnJ3OWxPX0JYOWJ5TXhQN0xLUTdKVE9JU2FPcjVmQlRFX252MWZKcVBuNHZrZER0SlhvWUFmS1E?oc=5",
+    "published_at": "2026-11-12T08:00:00+00:00",
+    "indicative_usd": 4875000,
+    "category_hint": "other",
+    "source_name": "Google News (official publisher): Heritage Auctions",
+    "publisher_name": "Heritage Auctions",
+    "publisher_url": "https://entertainment.ha.com",
+    "status": "candidate",
+    "note": "Заголовок источника, проверка полного текста, суммы за лот и даты торгов ещё требуется."
+  },
+  {
     "id": "bbdd141ca74392e2",
     "title": "A Romanov sapphire bracelet sells for $4.9 million at a Geneva auction - Boston Herald",
     "summary": "A Romanov sapphire bracelet sells for $4.9 million at a Geneva auction    Boston Herald",
@@ -6924,20 +6938,6 @@
     "source_name": "Google News: watch auction \"sold for\" million",
     "publisher_name": "Luxurylaunches",
     "publisher_url": "https://luxurylaunches.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "17fe6aedba439784",
-    "title": "Jaxson Dart rookie card sold for $500,200 a day before he got hurt - The New York Times",
-    "summary": "Jaxson Dart rookie card sold for $500,200 a day before he got hurt    The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONm5RYU9NNUU4WGtXRWRjSGZGYjItWHRoeEw2Rno2MU1nY1dCcjB4MjdTa0pZaFE0N2FkZzU1c0FWUF9naW82VG1GS2ZJN3pTNVVMaXJxZjF0dDdTZFdmUk1MUmd6anhzQlFRbzZmZWlOalZuOVlVcVVCYk91MWZFaWFFQVFlWDB3SFEyVDhYWjZOU3FYTjJqY1BKdXhmWTRtZ2JJ?oc=5",
-    "published_at": "2026-09-22T07:00:00+00:00",
-    "indicative_usd": 500200,
-    "category_hint": "other",
-    "source_name": "Google News: sports card collectible auction \"sold for\"",
-    "publisher_name": "The New York Times",
-    "publisher_url": "https://www.nytimes.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
