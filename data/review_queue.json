@@ -683,11 +683,11 @@
     ]
   },
   {
-    "group_id": "f2c7cafa1dca8d90",
+    "group_id": "a57e4fb3bdbe8ad0",
     "title": "She Bought a Famous Gown at a Charity Auction in 1998 and Kept It in Storage. Princess Diana’s “Revenge Dress” Just Sold for $7.2 Million, and Medicaid Wants Her Closet Appraised - Yahoo Finance",
     "category_hint": "other",
-    "articles": 20,
-    "publishers": 20,
+    "articles": 21,
+    "publishers": 21,
     "indicative_usd_values": [
       7000000,
       7190000,
@@ -705,6 +705,7 @@
     "candidate_ids": [
       "bb47d5dc85b45d0a",
       "90918bff246eaab6",
+      "4f55052f8d4a47b6",
       "2b6b94ea0d26c61b",
       "9f36f986b9719d2b",
       "47443a5d64d0106b",
@@ -740,6 +741,15 @@
         "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPWVNMZkQ2cEtHRVFkbWRZR2JtNUZmNFNPOXNnT3E0QnNXSjl0dFhLSDlrQUVNTTgtbU9tZG5rMXp5SFl6MlRlYjhibTdmeThsck9wQlR0N21SVEphYTcwREp0bTZOcEx5d0s5d21wdkVvT0V6Wml0ekJyOXZvakVZY2pKZUlveVpIRENLSEtxMkE5NExkZ0wya0VkN1ZHUDNjTllUWXotQWV2Ums1VTNvbFp3bmNFYzdJVXlQcURsQXNEZ1F4b2RCMlVmZ0JfVmJNblVZa0pOcVpGOHhiM1dGQU05eVNnZFFoelRveXd4cUFHX1p4aHc0WGZKNmIydmx1OHd2aEk1am1ZMUpDM2N4RzRER1h1OWQxWGJiRzNxbFFRZWp0UFZfWVBMUktqQ2psREJ2c0NtSW5EVWxHLVd1YV9tQjZLdw?oc=5",
         "publisher_name": "24/7 Wall St.",
         "publisher_url": "https://247wallst.com",
+        "published_at": "2026-12-18T00:04:00+00:00",
+        "indicative_usd": 7200000
+      },
+      {
+        "candidate_id": "4f55052f8d4a47b6",
+        "title": "She Bought a Famous Gown at a Charity Auction in 1998 and Kept It in Storage. Princess Diana’s “Revenge Dress” Just Sold for $7.2 Million, and Medicaid Wants Her Closet Appraised - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vVFlhaFBaV1FyYTNaNGExUk11RzlESW94SFJiQ2x4S042X1JpLW4xaWNiSFRqaDhHVlJvN3RlemNraGFNbGlKVjYyNm5LbkIwY3RweGI4cGdNUWJWc1RHdGdPRHoxZEoxSFN2YW5TQ1B5WTNXOUx3N2xPRjA5OEU?oc=5",
+        "publisher_name": "AOL.com",
+        "publisher_url": "https://www.aol.com",
         "published_at": "2026-12-18T00:04:00+00:00",
         "indicative_usd": 7200000
       },
@@ -893,15 +903,6 @@
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9veTFhWXVZYk13OGxJRnB5Y3dGU1drWUlTZU1EcUhVdDZxeF8zbHBVLUxOeXljV0s5Q2RPTWMxWU5KVU1tdTBqMFFkUXNjQWxuSDlNbVVaZmk2c2xfTHlEUnpoeVRnS05DdXdNOEM0TXlWUkoyeUFRanh3?oc=5",
         "publisher_name": "CNN",
         "publisher_url": "https://www.cnn.com",
-        "published_at": "2026-12-09T16:39:03+00:00",
-        "indicative_usd": 7190000
-      },
-      {
-        "candidate_id": "a0c4f24c5a8a25d8",
-        "title": "Princess Diana’s ‘revenge dress’ sold at auction for a staggering $7.19 million - KVOA",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMjNXY2NoSUpIOThhVlE2VnNoNVRrLWZMeUV5Y2U3RTJlWDlncGMyYmFqaDhmZ25Zakp6dV81QnZZRWIyaUlWX2VVTXROTjNIRmE1N2EzblFEdnFOdGtMZzlPa0pwT3lzTWxtVExsZjBhVjFJZ0ctNHN2aW95MXFVbk4wdURtUW1hdDRyMURISjg3U2VxZ0JyZlBVY3VIU2UzM1dhT3RwZzBjOENvNmdYcml1TlVKcEZEajRnLWZ6emtHeWp2Umx2R2pXWXlHQTlXVFc2TnA2VlpVbVVSTVlKSV9TWTlsNUdxX3EyWkliTkhTNm8?oc=5",
-        "publisher_name": "KVOA",
-        "publisher_url": "https://www.kvoa.com",
         "published_at": "2026-12-09T16:39:03+00:00",
         "indicative_usd": 7190000
       }
@@ -3181,58 +3182,6 @@
     ]
   },
   {
-    "group_id": "3d8b0053206ec4c5",
-    "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
-    "category_hint": "watch",
-    "articles": 3,
-    "publishers": 2,
-    "indicative_usd_values": [
-      49500000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c455496726a66749",
-      "c5307f813df3f89a",
-      "248fc2e4dd6f75a4"
-    ],
-    "links": [
-      {
-        "candidate_id": "c455496726a66749",
-        "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZXEzLTJZN2pxVl9JcDFmY1RZN010eWgzdzhBTWdISHk4U0w5M1hEWU5zTjRtZ2g2Z3VpWjZZQTZGTVVVb0kyTDF6N2tlYkRXN3hVODZNaFk4SXVLUmQ2RkN5Q2I3ODNiczJZOXc2d1RmTTUtSC1SWkVLS0M0Q2VRTUlMQXVLS3hGdUxoQU50akF3VnBmWkhzbU5VT0ZpTXQ3c1EtOV9QQk5OUdIBrwFBVV95cUxNWkhxODBzVHp0cm00Z3dqOWpkLTVJTHQtMW82WDdhU2xGMXJoLTE1dFpIcFloUl9uTkhURFo2WXR6TU82dnFGMjJtS2pObnVUVnJPZUtwYjcxVHViNTN6VnlDSlJiSlFaelFGRjE2SGJQdzB2bFRTUlc5T2tUdTB5VUZNUDhjSTVobzUza1B0Q2hZOEJjWG5tNmVfRXo0dTUzUmdOaHBkSmNNb0RxWlQ0?oc=5",
-        "publisher_name": "Prestige Online - Singapore",
-        "publisher_url": "https://www.prestigeonline.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 49500000
-      },
-      {
-        "candidate_id": "c5307f813df3f89a",
-        "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Lifestyle Asia Hong Kong",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJnZkVGVk5QaHUtYy15SGt4ejlteE5rR1ZKR0pQSXVtQ3o3MjFEMVA0ekJKYlFPa3RqY0JObnNZZ2JhNS1xdVFUSFI5cDUxM2ZTbDRKb2JRZS1TQXNial9KaDRhWG5lUm5saTZSR3FnNGw4SS0ycHZGYmoybV9DaFdxMjZET19aREZPY0RnVk9MMDlDTVJjSXB4WWNjZWhTLWZfcm13?oc=5",
-        "publisher_name": "Lifestyle Asia Hong Kong",
-        "publisher_url": "https://www.lifestyleasia.com",
-        "published_at": "2026-09-29T07:00:00+00:00",
-        "indicative_usd": 49500000
-      },
-      {
-        "candidate_id": "248fc2e4dd6f75a4",
-        "title": "The Rolex Daytona “Four Seasons” set just sold for US$49.5 million - Lifestyle Asia Hong Kong",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTJnZkVGVk5QaHUtYy15SGt4ejlteE5rR1ZKR0pQSXVtQ3o3MjFEMVA0ekJKYlFPa3RqY0JObnNZZ2JhNS1xdVFUSFI5cDUxM2ZTbDRKb2JRZS1TQXNial9KaDRhWG5lUm5saTZSR3FnNGw4SS0ycHZGYmoybV9DaFdxMjZET19aREZPY0RnVk9MMDlDTVJjSXB4WWNjZWhTLWZfcm130gGrAUFVX3lxTFBYRWFvZzBDTlJyd3lTSWNHNXpCdlR6a3hPcnVfSlJiaFhxMjVxVDUwZUhBMzJSX2dQbk81eGZ3bUJiZmt5ZGUzUTJTYmF1c1BYazBITy1TOHdRRklWWFI1T1d2Tnd3cVh3MGE3OFFGZlAxY0J5T0ZuZzg0SklTakFkRUV3MGotTjlqNmlCbmFmUDlhSVBKSGI3U2RIR1hmZDRFRnh1eDhfRlNxbw?oc=5",
-        "publisher_name": "Lifestyle Asia Hong Kong",
-        "publisher_url": "https://www.lifestyleasia.com",
-        "published_at": "2026-09-29T07:00:00+00:00",
-        "indicative_usd": 49500000
-      }
-    ]
-  },
-  {
     "group_id": "1771529466e1cf88",
     "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - The Age",
     "category_hint": "other",
@@ -4576,6 +4525,102 @@
         "publisher_url": "https://www.sothebys.com",
         "published_at": "2026-11-20T23:31:28+00:00",
         "indicative_usd": 1310000000
+      }
+    ]
+  },
+  {
+    "group_id": "5060fe18221c99d3",
+    "title": "Fresno Paid $1.4 Million for an Airport Fire Truck. A Retired One Sold for $17,500 - MotorBiscuit",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1400000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-18T20:42:48+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "311437c62c3e25b8"
+    ],
+    "links": [
+      {
+        "candidate_id": "311437c62c3e25b8",
+        "title": "Fresno Paid $1.4 Million for an Airport Fire Truck. A Retired One Sold for $17,500 - MotorBiscuit",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVhlcjJ0eFF5MS1Wc0tUc095czk5SDNTbHoybkhMSER0dmtseG13WEF3cjAtTFpYQjFrTGUtaDdlN3N3am9HdGM0V0czbVJTMl83U2s1T2hRdy1qc1Y2UDFuaGFuZHVabEk1djdtQ29SLVlPb3ByMnktLXJQaXY0WkhwcXRWSzNGZTY1ZWVEMmJ5eENEU3kxbnJ6c3dfb1dqQ2U3SlJHd0ZHZl96?oc=5",
+        "publisher_name": "MotorBiscuit",
+        "publisher_url": "https://www.motorbiscuit.com",
+        "published_at": "2026-12-18T20:42:48+00:00",
+        "indicative_usd": 1400000
+      }
+    ]
+  },
+  {
+    "group_id": "a1ecbb353a5d17ae",
+    "title": "In 2010, Todd Brock paid $57,242 for Tiger Woods's Tiger Slam irons; they later sold for $5.156 million at auction, a golf memorabilia record - Athlon Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      5156000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-18T17:38:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "18c046fa21d38b34"
+    ],
+    "links": [
+      {
+        "candidate_id": "18c046fa21d38b34",
+        "title": "In 2010, Todd Brock paid $57,242 for Tiger Woods's Tiger Slam irons; they later sold for $5.156 million at auction, a golf memorabilia record - Athlon Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV1ZhbXRTUzh5SGNIU19lb1dpUC1Rb0hqTlBPYUxWZHZFR1YwQWFzT010ZmZTVHlrR0RTS29OVGdUWHExLXBDUXlYUHVyYWczV1pCU0txSm9taGF1RFgtdG5OUm9VSXJjSTl1MFBBcGxGT3RkUldGcTNZYk9POGt2ZWdob0FBbk05R2g4V0tDRUhPYUZZRHdNeUR5OFVEZEh2YnI4?oc=5",
+        "publisher_name": "Athlon Sports",
+        "publisher_url": "https://athlonsports.com",
+        "published_at": "2026-12-18T17:38:00+00:00",
+        "indicative_usd": 5156000
+      }
+    ]
+  },
+  {
+    "group_id": "5e9bcf5795596a65",
+    "title": "PSA 9 Golden Chocobo MTG Card Fetches $427,000 At Auction - TheGamer",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      427000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-17T22:30:47+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "bd78c7f3706e12cf"
+    ],
+    "links": [
+      {
+        "candidate_id": "bd78c7f3706e12cf",
+        "title": "PSA 9 Golden Chocobo MTG Card Fetches $427,000 At Auction - TheGamer",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2EyRThYWHVybWtIZ2kwOFgtVnRpRVBPeEZoRW9USjBDVFVGVGhqY1c2c2JDek5NVWdnbWJUNFp3OHdXNEtSeHdONWRpUThSaHdYblkzRmlfZWxZQVg1blJSMkFETTNXNGNhcFNXYVRnbmFNWF8wbFZQODlGNmIxVFI3QnliQTQ?oc=5",
+        "publisher_name": "TheGamer",
+        "publisher_url": "https://www.thegamer.com",
+        "published_at": "2026-12-17T22:30:47+00:00",
+        "indicative_usd": 427000
       }
     ]
   },
@@ -8551,6 +8596,38 @@
     ]
   },
   {
+    "group_id": "8a4a1a43f5d67b21",
+    "title": "Spangled Banner, Dam of Grade 1-Winning Juvenile U. S. S. Valor, Sells for $1 Million at Keeneland November Breeding Stock Sale - Keeneland",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-07T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "8b6d1599bd793cf9"
+    ],
+    "links": [
+      {
+        "candidate_id": "8b6d1599bd793cf9",
+        "title": "Spangled Banner, Dam of Grade 1-Winning Juvenile U. S. S. Valor, Sells for $1 Million at Keeneland November Breeding Stock Sale - Keeneland",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbjdIUkxFd0h1NXBORGZiQWJZQ2lUMWZWcHJyd3NKc0d2dUVXM0ZGdThvdnlfNHMwZFBXcFhWaGZHR2d4LVpDdFZVTmt4bTFJSnQ5N0w1YXRTR0FzUmVaWUJScTRlRm41YzZBV1U1MlBRTTQtQXAteUVnRWs3OERhS2QtNGJsT0VyNFhqVEtuUERienNMZnpOX25JN3o0MC02ODI0UGQxVDk5SFJRZG11elRUMU5yV1FEQlJn?oc=5",
+        "publisher_name": "Keeneland",
+        "publisher_url": "https://www.keeneland.com",
+        "published_at": "2026-11-07T08:00:00+00:00",
+        "indicative_usd": 1000000
+      }
+    ]
+  },
+  {
     "group_id": "599788bab8422aa4",
     "title": "Signorello Estate property sold to creditor for $22.3 million at foreclosure auction - The Napa Valley Register",
     "category_hint": "other",
@@ -9928,6 +10005,38 @@
     ]
   },
   {
+    "group_id": "a619483934fa824c",
+    "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
+    "category_hint": "watch",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      49500000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-01T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "c455496726a66749"
+    ],
+    "links": [
+      {
+        "candidate_id": "c455496726a66749",
+        "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZXEzLTJZN2pxVl9JcDFmY1RZN010eWgzdzhBTWdISHk4U0w5M1hEWU5zTjRtZ2g2Z3VpWjZZQTZGTVVVb0kyTDF6N2tlYkRXN3hVODZNaFk4SXVLUmQ2RkN5Q2I3ODNiczJZOXc2d1RmTTUtSC1SWkVLS0M0Q2VRTUlMQXVLS3hGdUxoQU50akF3VnBmWkhzbU5VT0ZpTXQ3c1EtOV9QQk5OUdIBrwFBVV95cUxNWkhxODBzVHp0cm00Z3dqOWpkLTVJTHQtMW82WDdhU2xGMXJoLTE1dFpIcFloUl9uTkhURFo2WXR6TU82dnFGMjJtS2pObnVUVnJPZUtwYjcxVHViNTN6VnlDSlJiSlFaelFGRjE2SGJQdzB2bFRTUlc5T2tUdTB5VUZNUDhjSTVobzUza1B0Q2hZOEJjWG5tNmVfRXo0dTUzUmdOaHBkSmNNb0RxWlQ0?oc=5",
+        "publisher_name": "Prestige Online - Singapore",
+        "publisher_url": "https://www.prestigeonline.com",
+        "published_at": "2026-10-01T07:00:00+00:00",
+        "indicative_usd": 49500000
+      }
+    ]
+  },
+  {
     "group_id": "0dec71285672c131",
     "title": "These Ultra-Rare Rolex Daytonas Just Fetched Nearly $50 Million At Auction - Maxim",
     "category_hint": "watch",
@@ -10052,102 +10161,6 @@
         "publisher_url": "https://manofmany.com",
         "published_at": "2026-09-30T07:00:00+00:00",
         "indicative_usd": 70700000
-      }
-    ]
-  },
-  {
-    "group_id": "45467988b5a7fdaa",
-    "title": "Michael Jordan ‘Last Dance’ NBA Finals jersey sells for record $12.26 million - The New York Times",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      12260000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-29T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "663d48b16a9d66aa"
-    ],
-    "links": [
-      {
-        "candidate_id": "663d48b16a9d66aa",
-        "title": "Michael Jordan ‘Last Dance’ NBA Finals jersey sells for record $12.26 million - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZG4wOGQ5bVVYc2RZd19jQnQwaXlQOUxCak1PczdJMHZkbWpUNjFpOEE3VFhHVEk4OEF4ZUZsNDdqQk9TN2lqVDhiU1NRR0JGbjlpVkpYS0RMbXNuZ0IwSE1hd0dNcmJQUVcyNERPVWE0ZkJEeU9Ya001VWcwT0p3b1hDSkdKbWx4aGhwajc0dEJ5YkZldkxKWEF0bXdBb0hrSzBhd2NrLXRJTW9fV3B6S3pVNTdwSTY4OTlNRkM4MV9vYVJjaFE?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "published_at": "2026-09-29T07:00:00+00:00",
-        "indicative_usd": 12260000
-      }
-    ]
-  },
-  {
-    "group_id": "7622cf5623a2cf0f",
-    "title": "The Wildest Rolexes of the Year Just Sold for Almost $50 Million - GQ",
-    "category_hint": "watch",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      50000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-29T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "36858ef61856c0c0"
-    ],
-    "links": [
-      {
-        "candidate_id": "36858ef61856c0c0",
-        "title": "The Wildest Rolexes of the Year Just Sold for Almost $50 Million - GQ",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwVkVMUWxaSHI3Vmt6d0VDa0ItRlQ5UGc3aG9yOHlleTdVWTFKQmV3NXNhbFRySFN0dEdlMlZ5ZEp1NUZPMEhjX3JWUXVGTGp4MklRTHhXY0NxZGFYM3Jmb0hRajRxcnV4VG5RYmY1X3VqTUx1dnc?oc=5",
-        "publisher_name": "GQ",
-        "publisher_url": "https://www.gq.com",
-        "published_at": "2026-09-29T07:00:00+00:00",
-        "indicative_usd": 50000000
-      }
-    ]
-  },
-  {
-    "group_id": "49237df854050ddc",
-    "title": "Victor Wembanyama rookie card sells for record $5.11 million - The Athletic - The New York Times",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      5110000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-09-29T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "335c682c5cb8abfa"
-    ],
-    "links": [
-      {
-        "candidate_id": "335c682c5cb8abfa",
-        "title": "Victor Wembanyama rookie card sells for record $5.11 million - The Athletic - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1k0NUJLUDdpNWFES2RhZTM3ZmFNVlNjYjhqTzQxWVJIOWstTGJmOGxqajVLQ181dFd6SHBfa2F0c1lDaXhhV1F4dzlGcFE0MmxJTklieTdrVHZ0NDNaUjFsNTdnTlRNQlZwb2tXWU8yYkV2WXNuRmlCRjlySllXVVlpaGJqQTg5dFdIcnZlS294RzBaN3c2a3FCNkdmLUdpUW9Wc2RDcThyS0ZsbUU1UE9R?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "published_at": "2026-09-29T07:00:00+00:00",
-        "indicative_usd": 5110000
       }
     ]
   },
