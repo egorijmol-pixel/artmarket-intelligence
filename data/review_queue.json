@@ -4286,45 +4286,44 @@
     ]
   },
   {
-    "group_id": "7ccb398521adbef4",
-    "title": "Rolex Four Seasons Auction: 4 One-of-a-Kind Daytonas Sold for $49.4 Million—See the Price of Each - Esquire India",
-    "category_hint": "watch",
+    "group_id": "d92e2d65cdcfdefc",
+    "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
+    "category_hint": "other",
     "articles": 2,
-    "publishers": 2,
+    "publishers": 1,
     "indicative_usd_values": [
-      49400000,
-      49500000
+      88800000
     ],
-    "amount_variation_pct": 0.2,
-    "last_publication_at": "2026-09-30T07:00:00+00:00",
-    "priority": 2,
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-17T15:44:26+00:00",
+    "priority": 1,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
     ],
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "d4c7606400c52e14",
-      "0f8bb7d6337cb0e8"
+      "60b1dd68d85c0f98",
+      "2fb19ab91ce7d989"
     ],
     "links": [
       {
-        "candidate_id": "d4c7606400c52e14",
-        "title": "Rolex Four Seasons Auction: 4 One-of-a-Kind Daytonas Sold for $49.4 Million—See the Price of Each - Esquire India",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZjM3aFh3RnRvSloxdFlzNk5fUnNNZVNfNl9YYTUtbi1jSTk4OTVTVGxNclVWTDFYbkEyR3RvVi1GejFIRjU4ektFUmFiVG5jdjc3Mkw5Y241VVBRcU04NnhISVRFNXd5dUFMMDhzdE9MTVI1N3VPaW01WjhBbGNMNlNFUkNidTlDRDlRQXhqdTZhTC1QS0t5ekRLcG13WnFmTUlOTTNoX25rRUN1MFpfNXVBejVWRS1Kb2N3OVNUUFl0NzdhSnkwaU9TVWlLSk1aaXlIdzczdFJzSGk4NkZxVzQxekVVLWNL0gH2AUFVX3lxTE1HMVBxUVRGS3pzdjhCVXNwZGdmMUthSHYyUTBiTDJpTkxiWHFBOXBCZUZkZV9aOXZTMVE5MnRSZE1KM3NQeF9uSVh1M0lUcWhQM3RrMDc2MGpaNTFQUWlXMVRZOXM4LThoaVVDYmN6WDc3X3o3bWljcmxETHM4RUp6ajN2Q242NzFjbXJyeXZjYTM3X2pBVl9GTmVHakR1S0Z5Uk5aVjNSRG5LT0Q0T1ZwMklnVWVfYWpwUDQtVDlPeGVHTW9NQ015Vkp2eVlqRTl6YUtvYkJRekd6OXVmWFg3NTMtYWhueXJFYkNMcHQxdnBsa0ZUdw?oc=5",
-        "publisher_name": "Esquire India",
-        "publisher_url": "https://www.esquireindia.co.in",
-        "published_at": "2026-09-30T07:00:00+00:00",
-        "indicative_usd": 49400000
+        "candidate_id": "60b1dd68d85c0f98",
+        "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TeC1EMUdDRHdtSHdQMkZKOUlUanhubzc3NWRHaDc5NGg4ZkFST0x4Wm9yTTdRR1Bwa0xfNzF4aWZ3QzZaVWJEclJlX3YtQQ?oc=5",
+        "publisher_name": "Christie's Press",
+        "publisher_url": "https://press.christies.com",
+        "published_at": "2026-12-17T15:44:26+00:00",
+        "indicative_usd": 88800000
       },
       {
-        "candidate_id": "0f8bb7d6337cb0e8",
-        "title": "4 One-of-a-Kind Rolex Daytonas Just Sold for $49.5 Million - Robb Report",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWkhmam9fek1sRlgxZnNacFVCS05hN2Z5VEJDZjBUaFRsX3p3T003SURIc01QbGZobFA1ekEyZldkcnotdzdGazBmMm5ZcVJ5S1VGV1J4SGhMR3czcXJTNWktMHVTY2plT1lYMUVpT1U4VWtJMmtmZnByc09MZ3BlU1FNY2RtaFEwUWdiRXhwUGhEdHJOeGVrZ1JR?oc=5",
-        "publisher_name": "Robb Report",
-        "publisher_url": "https://robbreport.com",
-        "published_at": "2026-09-29T07:00:00+00:00",
-        "indicative_usd": 49500000
+        "candidate_id": "2fb19ab91ce7d989",
+        "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWFc2U05nNnplRXBLTTRjSXJZTlBfUmtyckRYV2N0VXZtNi01OGZsb3E3azI3LXlfcEw4MzZiSnkwRFFPVjQ4NDB2R2lGYkRHek5HeTVyX0RaR2xnbDVWT2hGVlVIQW10bzlEeF9HSmFvTXFocmxIdXdFUGVrN2tEUVV3TlJZZld3MS1RTFpFcUFiYzdqQ1NsaGxLOUFOT0xN?oc=5",
+        "publisher_name": "Christie's Press",
+        "publisher_url": "https://press.christies.com",
+        "published_at": "2026-12-17T15:44:09+00:00",
+        "indicative_usd": 88800000
       }
     ]
   },
@@ -4577,38 +4576,6 @@
         "publisher_url": "https://www.sothebys.com",
         "published_at": "2026-11-20T23:31:28+00:00",
         "indicative_usd": 1310000000
-      }
-    ]
-  },
-  {
-    "group_id": "fc8bb13a6f24c4ec",
-    "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      88800000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-17T15:44:09+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "2fb19ab91ce7d989"
-    ],
-    "links": [
-      {
-        "candidate_id": "2fb19ab91ce7d989",
-        "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWFc2U05nNnplRXBLTTRjSXJZTlBfUmtyckRYV2N0VXZtNi01OGZsb3E3azI3LXlfcEw4MzZiSnkwRFFPVjQ4NDB2R2lGYkRHek5HeTVyX0RaR2xnbDVWT2hGVlVIQW10bzlEeF9HSmFvTXFocmxIdXdFUGVrN2tEUVV3TlJZZld3MS1RTFpFcUFiYzdqQ1NsaGxLOUFOT0xN?oc=5",
-        "publisher_name": "Christie's Press",
-        "publisher_url": "https://press.christies.com",
-        "published_at": "2026-12-17T15:44:09+00:00",
-        "indicative_usd": 88800000
       }
     ]
   },
@@ -10021,6 +9988,38 @@
         "publisher_url": "https://nypost.com",
         "published_at": "2026-10-01T07:00:00+00:00",
         "indicative_usd": 700000
+      }
+    ]
+  },
+  {
+    "group_id": "5dc9105e8e4ff192",
+    "title": "Rolex Four Seasons Auction: 4 One-of-a-Kind Daytonas Sold for $49.4 Million—See the Price of Each - Esquire India",
+    "category_hint": "watch",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      49400000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-09-30T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "d4c7606400c52e14"
+    ],
+    "links": [
+      {
+        "candidate_id": "d4c7606400c52e14",
+        "title": "Rolex Four Seasons Auction: 4 One-of-a-Kind Daytonas Sold for $49.4 Million—See the Price of Each - Esquire India",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZjM3aFh3RnRvSloxdFlzNk5fUnNNZVNfNl9YYTUtbi1jSTk4OTVTVGxNclVWTDFYbkEyR3RvVi1GejFIRjU4ektFUmFiVG5jdjc3Mkw5Y241VVBRcU04NnhISVRFNXd5dUFMMDhzdE9MTVI1N3VPaW01WjhBbGNMNlNFUkNidTlDRDlRQXhqdTZhTC1QS0t5ekRLcG13WnFmTUlOTTNoX25rRUN1MFpfNXVBejVWRS1Kb2N3OVNUUFl0NzdhSnkwaU9TVWlLSk1aaXlIdzczdFJzSGk4NkZxVzQxekVVLWNL0gH2AUFVX3lxTE1HMVBxUVRGS3pzdjhCVXNwZGdmMUthSHYyUTBiTDJpTkxiWHFBOXBCZUZkZV9aOXZTMVE5MnRSZE1KM3NQeF9uSVh1M0lUcWhQM3RrMDc2MGpaNTFQUWlXMVRZOXM4LThoaVVDYmN6WDc3X3o3bWljcmxETHM4RUp6ajN2Q242NzFjbXJyeXZjYTM3X2pBVl9GTmVHakR1S0Z5Uk5aVjNSRG5LT0Q0T1ZwMklnVWVfYWpwUDQtVDlPeGVHTW9NQ015Vkp2eVlqRTl6YUtvYkJRekd6OXVmWFg3NTMtYWhueXJFYkNMcHQxdnBsa0ZUdw?oc=5",
+        "publisher_name": "Esquire India",
+        "publisher_url": "https://www.esquireindia.co.in",
+        "published_at": "2026-09-30T07:00:00+00:00",
+        "indicative_usd": 49400000
       }
     ]
   },
