@@ -370,6 +370,30 @@
     ]
   },
   {
+    "id": "e13fc0111f8fc175d5de",
+    "house": "Cowley Abbott",
+    "country": "CA",
+    "domain": "cowleyabbott.ca",
+    "source_type": "house",
+    "category": "art",
+    "title": "An Iconic Tom Thomson Painting Sells for $1.5 Million at Cowley Abbott’s Spring Live Auction - Cowley Abbott Fine Art",
+    "publication_at": "2026-06-17T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGluRDVxdDFLNDEzSE9WVVpKZXROWjNrVmFyOW95NVlJZ2VfemZzcDlETjZTT25yWm9XMlpXV0xwdGFIUFNLalZ3djJsR3dDTDh5NE0xclM3M0VpWG5VSkxTcnhiLW4wemEwRzEtMGE4YVBrc0pTXzcwajA1WmUzN3lROW1zQm9scE95VmpoQXJGbkc2aGlxNFJmUVUtOC02b3RNd3h1anJ6YnRMZlM5Q0Z6MDhlUU9hbDVJ?oc=5",
+    "publisher_website": "https://cowleyabbott.ca",
+    "native_amount": 1500000,
+    "native_currency": "USD",
+    "raw_price": "$1.5 Million",
+    "indicative_usd": 1500000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "3186319a7ec18e73e12c",
     "house": "Bonhams",
     "country": "Global",
@@ -988,6 +1012,30 @@
     "native_currency": "USD",
     "raw_price": "$3.36 Million",
     "indicative_usd": 3360000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
+    "id": "4b6ccb283b86bdce9811",
+    "house": "Stack's Bowers",
+    "country": "US",
+    "domain": "stacksbowers.com",
+    "source_type": "house",
+    "category": "coins",
+    "title": "Over $212 Million Sold in Record Year at Stack’s Bowers Galleries - Stack's Bowers",
+    "publication_at": "2022-01-04T08:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTQ3NFJ3UlFoVXhGeG9yb3VNa0JXbkxlUjhHdGI0dGRFTDFqVzhsOHlQM0hMSV9mQnltS2lSTkZuNG5IWHAtOFYwLVp2NnZPdUNWYzgwX19xZy02MjFheTZ5Q0FMNTdwYjd2UU9DZURzVk9BVno5VWdnMzdXeU1Semw0cE9IY3JaWmlpbXRNa2hnQzAzQ3d1d29pMno3UEpDQThVaHNTdHY?oc=5",
+    "publisher_website": "https://stacksbowers.com",
+    "native_amount": 212000000,
+    "native_currency": "USD",
+    "raw_price": "$212 Million",
+    "indicative_usd": 212000000,
     "possible_aggregate": false,
     "status": "needs_primary_source",
     "verified_sale": false,
