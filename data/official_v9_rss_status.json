@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-18T22:12:25.569641+00:00",
+  "checked_utc": "2026-12-19T05:28:45.334753+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
   "sources_ok": 8,
@@ -26,7 +26,7 @@
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 30,
+      "new_candidates": 31,
       "previously_known": 5
     },
     {
@@ -47,7 +47,7 @@
       "source": "Christie's",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 13,
+      "new_candidates": 12,
       "previously_known": 0
     },
     {
