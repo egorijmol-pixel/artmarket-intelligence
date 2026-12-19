@@ -3762,6 +3762,48 @@
     ]
   },
   {
+    "group_id": "13e1aa968d345f27",
+    "title": "Christie's New York 20th Century Evening Sale Achieves $627 Million - ArtDependence",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      627000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-18T08:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "caf15f9b3aeeae02",
+      "02f86bc7393dceba"
+    ],
+    "links": [
+      {
+        "candidate_id": "caf15f9b3aeeae02",
+        "title": "Christie's New York 20th Century Evening Sale Achieves $627 Million - ArtDependence",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOREk3c2dzRWVtZ3BIRm1sSWpsREhoeTkwZHY2dmVDY3pIaFBaZXVER3E3LVgtMEhKeTYzWXAwa3Y2el93YnlmYzN0c1BIS1RRZ3hwNnE1QkFKSXh1b3NxZUgwTHFZanRMMkx4OE9ycEhJNVo5YmZxYWNGcndGa0s0NUVsb25BMEJ2QlR4Z3pBY3d5NkI5TG94ckpGNkJiMmNoanJ3?oc=5",
+        "publisher_name": "ArtDependence",
+        "publisher_url": "https://artdependence.com",
+        "published_at": "2026-11-18T08:00:00+00:00",
+        "indicative_usd": 627000000
+      },
+      {
+        "candidate_id": "02f86bc7393dceba",
+        "title": "Christie’s New York 20th Century Evening Sale Achieves $627 Million - Christie's Press",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV1UySHNRbjhOOTVROHluRnVsVldWd2N3aWxtWjE2VmpnaXdZaDh2NkljS0hmY3NNbWhmSl9EV0h2Zjg4OVdvNGNfdEZuZTlmbWZ1YzQ4QjFXNkRPcjZqYnROMThyazdldmY2dWRxb3hfbloybC0wbFpIaklGM2ZMdHNscDRLQkhBNGEtUDA4TkNwS0lQQ1NqVFAwYmphRi1Ka0xaQ2Q4NGxxVUx0NEtPMnpnOHA?oc=5",
+        "publisher_name": "Christie's Press",
+        "publisher_url": "https://press.christies.com",
+        "published_at": "2026-11-17T08:00:00+00:00",
+        "indicative_usd": 627000000
+      }
+    ]
+  },
+  {
     "group_id": "fc4e3303c804abb4",
     "title": "In 2017, Kobe Bryant's game-worn No. 8 Lakers jersey sold in a $20,000 lot; nine years later, it alone brought $1.83 million at The Realest - Yahoo Sports",
     "category_hint": "other",
@@ -3843,6 +3885,48 @@
         "publisher_url": "https://www.artforum.com",
         "published_at": "2026-10-23T07:00:00+00:00",
         "indicative_usd": 56000000
+      }
+    ]
+  },
+  {
+    "group_id": "254b7987912b81e5",
+    "title": "Rare 'Mona Lisa of pink diamonds' sold for $14.6 million - Central Oregon Daily",
+    "category_hint": "jewelry",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      14600000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-12T08:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "b154b43e5daeeac1",
+      "622fd953b52e6f3a"
+    ],
+    "links": [
+      {
+        "candidate_id": "b154b43e5daeeac1",
+        "title": "Rare 'Mona Lisa of pink diamonds' sold for $14.6 million - Central Oregon Daily",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdjdtdnRyczNDSGEyNUdCaUEtWlZ6NjMwaUhqSFM5ZzdmdGQ1NWFOQk5sN0NwRnU0MFFtaUdRYnUxd0UtTzR4VFFTMDhyY25TVjYzSDBDbEt1WS1MWlRHWl9iSzNFOG9JVlpSd21hYkRNMHFBNU5jU1MwSUx5M2s5NVBWNHh1MmlRWDQ1NlZ5RVdxa25BZ2x0THZZc25UVm5xQ1hjclUyOUlvSFNXWHVmcVgxQzg3Q1NBTEMwVmo1TGFVSUFoaGlQa1BxemJwbGdJRUdUNkViSnpRMWhmRWxJVnB1VTNqM2tPV0E?oc=5",
+        "publisher_name": "Central Oregon Daily",
+        "publisher_url": "https://www.centraloregondaily.com",
+        "published_at": "2026-11-12T08:00:00+00:00",
+        "indicative_usd": 14600000
+      },
+      {
+        "candidate_id": "622fd953b52e6f3a",
+        "title": "The ‘Mona Lisa of pink diamonds’ is one of the rarest on Earth — and just sold for $14.6M - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWNYSTlUYXlNUEYxRDRWbGxVQWx4VlpCa1hCTnZxbWNaVmlZRWpQc1Uzcmc2anBXZnJTUDFQTkZQeVVWRGxQYk04cjM0QzQwZ1lmZzY2YU5QOFI2NTl3TmtRd0lqY0ZUblIxa0prbVhRdDZGS0VXSzgxZURPUUlRTXJFbXZ3ZExCU3V0MExxSDR1aWdHcmkw?oc=5",
+        "publisher_name": "New York Post",
+        "publisher_url": "https://nypost.com",
+        "published_at": "2026-11-11T18:59:00+00:00",
+        "indicative_usd": 14600000
       }
     ]
   },
@@ -4183,48 +4267,6 @@
     ]
   },
   {
-    "group_id": "efe33efffbfe88ed",
-    "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
-    "category_hint": "cars",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      2700000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "f278094df69f41c6",
-      "8674283aa79e191e"
-    ],
-    "links": [
-      {
-        "candidate_id": "f278094df69f41c6",
-        "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10N1pSZjl2My1NYVVGZFM5Y0tUdlBvZ3VDekN0aUVCRHRzT2x2bFpBcGZFREV6MHZ6eGpNYTFUNEFFaWJmejR0VFhmNmllMUFxY2JSTE1XZkxYSy1wanBYMHRKNVJMSnZLVE5xNzc5NjAzY2NkZjZWZQ?oc=5",
-        "publisher_name": "Motor1.com",
-        "publisher_url": "https://www.motor1.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 2700000
-      },
-      {
-        "candidate_id": "8674283aa79e191e",
-        "title": "Michael Jordan’s Ferrari 550 Maranello Sold for a Record $2.7 Million - Robb Report",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTk4yQVZBU21TVVctR3UwZ1dNallFMTZ3ckhhQUdXSDBuX085SVEzak1nRFRYdnFad1VVYXRqRFM4a2MwdFVGZng1eFVjX2ZXR1VjMnV1MXA2eUY3UU5EaDVQWGtXdkphdXh2QnV3T0l2N3lpOWZrMFJOOUtZMnpfQzJ6UWhHT2lJd2RpeDFzbHp5QlB5?oc=5",
-        "publisher_name": "Robb Report",
-        "publisher_url": "https://robbreport.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 2700000
-      }
-    ]
-  },
-  {
     "group_id": "d92e2d65cdcfdefc",
     "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
     "category_hint": "other",
@@ -4515,6 +4557,38 @@
         "publisher_url": "https://www.sothebys.com",
         "published_at": "2026-11-20T23:31:28+00:00",
         "indicative_usd": 1310000000
+      }
+    ]
+  },
+  {
+    "group_id": "6ea908db73090152",
+    "title": "Historic Michael Jordan basketball card sells for record $5.55 million - The New York Times",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      5550000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-19T06:32:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "c7f04742d888b19b"
+    ],
+    "links": [
+      {
+        "candidate_id": "c7f04742d888b19b",
+        "title": "Historic Michael Jordan basketball card sells for record $5.55 million - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWctZlIxcV9aeV9lYUJGT04zY3pocXh4OVRHWHVyUXV0MGd4UHU3bUJyN2FYa25qUVEwcTJDcm5LNWhwTGRJU2luR05xYkxtaF93QWM5b19TWmYzdDBrd3Z3cE9MMmVqaDJuam9DZDlUV3Q2aGUwNFR6MHNJTnA4S2RLVENvd2I3c1dzLUVaT3dmQW55YkJQNGJFSQ?oc=5",
+        "publisher_name": "The New York Times",
+        "publisher_url": "https://www.nytimes.com",
+        "published_at": "2026-12-19T06:32:00+00:00",
+        "indicative_usd": 5550000
       }
     ]
   },
@@ -7911,38 +7985,6 @@
     ]
   },
   {
-    "group_id": "d29133f804cf79dc",
-    "title": "Christie's New York 20th Century Evening Sale Achieves $627 Million - ArtDependence",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      627000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-11-18T08:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "caf15f9b3aeeae02"
-    ],
-    "links": [
-      {
-        "candidate_id": "caf15f9b3aeeae02",
-        "title": "Christie's New York 20th Century Evening Sale Achieves $627 Million - ArtDependence",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOREk3c2dzRWVtZ3BIRm1sSWpsREhoeTkwZHY2dmVDY3pIaFBaZXVER3E3LVgtMEhKeTYzWXAwa3Y2el93YnlmYzN0c1BIS1RRZ3hwNnE1QkFKSXh1b3NxZUgwTHFZanRMMkx4OE9ycEhJNVo5YmZxYWNGcndGa0s0NUVsb25BMEJ2QlR4Z3pBY3d5NkI5TG94ckpGNkJiMmNoanJ3?oc=5",
-        "publisher_name": "ArtDependence",
-        "publisher_url": "https://artdependence.com",
-        "published_at": "2026-11-18T08:00:00+00:00",
-        "indicative_usd": 627000000
-      }
-    ]
-  },
-  {
     "group_id": "d322072e21af57f4",
     "title": "Kimi Antonelli breaks records as signed F1 card sells for nearly $900,000 - GPblog",
     "category_hint": "other",
@@ -8550,38 +8592,6 @@
         "publisher_url": "https://www.nbcnews.com",
         "published_at": "2026-11-12T08:00:00+00:00",
         "indicative_usd": 4900000
-      }
-    ]
-  },
-  {
-    "group_id": "10b451d61b172086",
-    "title": "The ‘Mona Lisa of pink diamonds’ is one of the rarest on Earth — and just sold for $14.6M - New York Post",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      14600000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-11-11T18:59:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "622fd953b52e6f3a"
-    ],
-    "links": [
-      {
-        "candidate_id": "622fd953b52e6f3a",
-        "title": "The ‘Mona Lisa of pink diamonds’ is one of the rarest on Earth — and just sold for $14.6M - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWNYSTlUYXlNUEYxRDRWbGxVQWx4VlpCa1hCTnZxbWNaVmlZRWpQc1Uzcmc2anBXZnJTUDFQTkZQeVVWRGxQYk04cjM0QzQwZ1lmZzY2YU5QOFI2NTl3TmtRd0lqY0ZUblIxa0prbVhRdDZGS0VXSzgxZURPUUlRTXJFbXZ3ZExCU3V0MExxSDR1aWdHcmkw?oc=5",
-        "publisher_name": "New York Post",
-        "publisher_url": "https://nypost.com",
-        "published_at": "2026-11-11T18:59:00+00:00",
-        "indicative_usd": 14600000
       }
     ]
   },
@@ -10059,6 +10069,38 @@
     ]
   },
   {
+    "group_id": "3cfffb1a2b71900d",
+    "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
+    "category_hint": "cars",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      2700000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-01T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "f278094df69f41c6"
+    ],
+    "links": [
+      {
+        "candidate_id": "f278094df69f41c6",
+        "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10N1pSZjl2My1NYVVGZFM5Y0tUdlBvZ3VDekN0aUVCRHRzT2x2bFpBcGZFREV6MHZ6eGpNYTFUNEFFaWJmejR0VFhmNmllMUFxY2JSTE1XZkxYSy1wanBYMHRKNVJMSnZLVE5xNzc5NjAzY2NkZjZWZQ?oc=5",
+        "publisher_name": "Motor1.com",
+        "publisher_url": "https://www.motor1.com",
+        "published_at": "2026-10-01T07:00:00+00:00",
+        "indicative_usd": 2700000
+      }
+    ]
+  },
+  {
     "group_id": "813e4e6921c42bf2",
     "title": "Long-lost painting by Chicago artist Gertrude Abercrombie found at estate sale sells for $1.35 million at auction - CBS News",
     "category_hint": "art",
@@ -10119,70 +10161,6 @@
         "publisher_url": "https://www.prestigeonline.com",
         "published_at": "2026-10-01T07:00:00+00:00",
         "indicative_usd": 49500000
-      }
-    ]
-  },
-  {
-    "group_id": "0dec71285672c131",
-    "title": "These Ultra-Rare Rolex Daytonas Just Fetched Nearly $50 Million At Auction - Maxim",
-    "category_hint": "watch",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      50000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "52b4b7b73d6851c1"
-    ],
-    "links": [
-      {
-        "candidate_id": "52b4b7b73d6851c1",
-        "title": "These Ultra-Rare Rolex Daytonas Just Fetched Nearly $50 Million At Auction - Maxim",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdW1odVdWZ082RTlnTnFGbE5IZkkzRGpyR1NTbWtVMVZXR2RwRTF4UWd5cU5BbktOM1VDdFhSaTg1NHV2Q1ZrTDNpQ20tOEF1VUZvRWNDQ2Jad2RpTk5xT1NlbVNqV2FmX19relkxeUpFQXBlN3N4VlJFWk12blNsNV9oT0ZlMWxjQmkzeUUzMFhwNEVBc3B0ZWwxc1dhQjV0UmhfcG5JTlluV3dyQ0RWNlhR?oc=5",
-        "publisher_name": "Maxim",
-        "publisher_url": "https://www.maxim.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 50000000
-      }
-    ]
-  },
-  {
-    "group_id": "ba5b0c60bae5fc47",
-    "title": "Captain America No. 1 sells for over $700K at comics auction - New York Post",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      700000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "20e5832fdf8f427d"
-    ],
-    "links": [
-      {
-        "candidate_id": "20e5832fdf8f427d",
-        "title": "Captain America No. 1 sells for over $700K at comics auction - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnBzOUJHLXk2NlFKUW1FbWlON2c2bTgyeF85SnYxTTR3cDVOa192UEl2Wk9JQ0lHc05OX2FLMHMydmlpYk5OQVRabTlQaTZxTllLMWJnN0RxYWpOckUwc0VDck4zeGxqU213cF9rVGtYc0prMlJmekhQc1E5MVU4YVNNZGtyN1dNcndlVTloX2xhNkFHVUhOM3paQUpxRmQt?oc=5",
-        "publisher_name": "New York Post",
-        "publisher_url": "https://nypost.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 700000
       }
     ]
   },
