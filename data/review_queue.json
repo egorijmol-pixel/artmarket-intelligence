@@ -2814,6 +2814,58 @@
     ]
   },
   {
+    "group_id": "2253cc47b4bfcd1f",
+    "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
+    "category_hint": "watch",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      5180000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-05T02:25:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "7250c1f340d205f7",
+      "c46b5f11a9d60636",
+      "950d5e71a868716e"
+    ],
+    "links": [
+      {
+        "candidate_id": "7250c1f340d205f7",
+        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFQTZITjhFQWZvRDZRLTAzb0RJX1RiVTd3UEliQndRQ1ptZERTYkwzc3BaNVZoQmhlYld4LVZZejdGY0E3dFhkY3hRUjhuM2dhclRqS1ktUDB6Tm9DdnZrcjZ3NzJxVFlVN1JyVlpOUG9VeG5Vd1hXa0tDSWw?oc=5",
+        "publisher_name": "Yahoo News UK",
+        "publisher_url": "https://uk.news.yahoo.com",
+        "published_at": "2026-12-05T02:25:00+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "c46b5f11a9d60636",
+        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - AOL.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM1RiYkZwTU1OTElQNjNaVkQxVWk1bnBPSW1wZUV3TnlNZjNjalotUVJHMzRyZGxSN2U5XzhmLWNLMlFCR2t2VFJnWVZwRW1rZ2ppYUJWaVZGWjNJTmZJdFpzSzdZeS1qNVg1VGZmcVc3bnI2Y1gwM01PNjhZYXJsWTJ1Yw?oc=5",
+        "publisher_name": "AOL.co.uk",
+        "publisher_url": "https://www.aol.co.uk",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "950d5e71a868716e",
+        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU1pwMWQ1RFo2RWFSZXRrazRaT3hoS0N1cHRSV0JqSktyUl9jY2ZoUDMwcHdqelNVbFFOaS1TWWctSTBldXdMR0R6YzB3NFhOdTN1N09vQlkyTTZsOUhnMklya2s4U1BCWEJqam0xbnlKSmM3aG80NDRobHpRWEFxTXltbGRKMy1YTnl5X0xoeks3UlJZeER2RVVVZ2twNmR1X3oxM21IMUZsOTJkeWNlLVVtRUFZVzdwRGlQMDN5bnY5bVJiRXlXOVd4YjRHYktGTTk3UDJBR0pheFFoQ0NwLU9VWGwzN3ZvQnVpdHhB?oc=5",
+        "publisher_name": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 5180000
+      }
+    ]
+  },
+  {
     "group_id": "8a7b55f08d214b02",
     "title": "In 2021, a Tom Brady rookie card sold at auction for a record $2.25 million; two months later, a different copy sold for $3.1 million - Yardbarker",
     "category_hint": "other",
@@ -3505,48 +3557,6 @@
         "publisher_url": "https://www.smh.com.au",
         "published_at": "2026-12-07T01:01:00+00:00",
         "indicative_usd": 1600000
-      }
-    ]
-  },
-  {
-    "group_id": "127bcb470e780e39",
-    "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
-    "category_hint": "watch",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      5180000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-05T02:25:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "7250c1f340d205f7",
-      "950d5e71a868716e"
-    ],
-    "links": [
-      {
-        "candidate_id": "7250c1f340d205f7",
-        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFQTZITjhFQWZvRDZRLTAzb0RJX1RiVTd3UEliQndRQ1ptZERTYkwzc3BaNVZoQmhlYld4LVZZejdGY0E3dFhkY3hRUjhuM2dhclRqS1ktUDB6Tm9DdnZrcjZ3NzJxVFlVN1JyVlpOUG9VeG5Vd1hXa0tDSWw?oc=5",
-        "publisher_name": "Yahoo News UK",
-        "publisher_url": "https://uk.news.yahoo.com",
-        "published_at": "2026-12-05T02:25:00+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "950d5e71a868716e",
-        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU1pwMWQ1RFo2RWFSZXRrazRaT3hoS0N1cHRSV0JqSktyUl9jY2ZoUDMwcHdqelNVbFFOaS1TWWctSTBldXdMR0R6YzB3NFhOdTN1N09vQlkyTTZsOUhnMklya2s4U1BCWEJqam0xbnlKSmM3aG80NDRobHpRWEFxTXltbGRKMy1YTnl5X0xoeks3UlJZeER2RVVVZ2twNmR1X3oxM21IMUZsOTJkeWNlLVVtRUFZVzdwRGlQMDN5bnY5bVJiRXlXOVd4YjRHYktGTTk3UDJBR0pheFFoQ0NwLU9VWGwzN3ZvQnVpdHhB?oc=5",
-        "publisher_name": "Yahoo",
-        "publisher_url": "https://www.yahoo.com",
-        "published_at": "2026-12-04T08:00:00+00:00",
-        "indicative_usd": 5180000
       }
     ]
   },
@@ -4589,6 +4599,38 @@
         "publisher_url": "https://www.nytimes.com",
         "published_at": "2026-12-19T06:32:00+00:00",
         "indicative_usd": 5550000
+      }
+    ]
+  },
+  {
+    "group_id": "8be974c2a2b6998c",
+    "title": "A Stegosaurus Dug From His Ranch Sells for $8 Million in a Bidding Frenzy. He Pockets $800,000 at 63, and Because He Never Lifted a Shovel, Social Security Keeps Paying Him Too - 24/7 Wall St.",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      8000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-18T23:03:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "04bffd74e5c32d71"
+    ],
+    "links": [
+      {
+        "candidate_id": "04bffd74e5c32d71",
+        "title": "A Stegosaurus Dug From His Ranch Sells for $8 Million in a Bidding Frenzy. He Pockets $800,000 at 63, and Because He Never Lifted a Shovel, Social Security Keeps Paying Him Too - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPTG5RNVJscjJ3Z3lfNC1MZHk1SDRGSEhCSHg3TGhIZWFMUGxiRkpEQkxXNHpwOWc3NlhfMGsyWkNXSXhHc0JXSV90UDRSZ2NoY0dfS3ZjUHJSMzRpanJBb2RFRGFRcDdrVS1vcnJYTU9DX1R2cUJLb3l6bnpueFR1bEdKa3dZd0lPSjdZaTFZdnhrR1pNV3I1TGlDQkNsbV95QjdaRHF5OEVYU0NGVW1NY3BDR01USzFHMXBxT0NjOVZoRFR0YzluSHJ6WDByTnNaT1FFaFdqakJhNGc4UTR5U1FfZGRZTWpJd2RYLUh3UUNJUzcxa3A1TnpRTXd2Q2M4cWtYblhiM3hDRk56UEN3VGczbWVEd1VHQ0dib3VoZ1NoM3VWNTdiak1KZjdSbU44d0Y1N3NCcXdOWVA0N0xyclhOX0l6d1dyQzNLMXhIRWY5M1Z4VXNobg?oc=5",
+        "publisher_name": "24/7 Wall St.",
+        "publisher_url": "https://247wallst.com",
+        "published_at": "2026-12-18T23:03:00+00:00",
+        "indicative_usd": 8000000
       }
     ]
   },
@@ -10097,70 +10139,6 @@
         "publisher_url": "https://www.motor1.com",
         "published_at": "2026-10-01T07:00:00+00:00",
         "indicative_usd": 2700000
-      }
-    ]
-  },
-  {
-    "group_id": "813e4e6921c42bf2",
-    "title": "Long-lost painting by Chicago artist Gertrude Abercrombie found at estate sale sells for $1.35 million at auction - CBS News",
-    "category_hint": "art",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1350000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "ecc0cb8782809420"
-    ],
-    "links": [
-      {
-        "candidate_id": "ecc0cb8782809420",
-        "title": "Long-lost painting by Chicago artist Gertrude Abercrombie found at estate sale sells for $1.35 million at auction - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXVWb2dYdnBLZTFLckZlZGxFcHZua3IwVTEtODAtajF4V1RXSzFKOHJobjVTU21wLWVoQ3FiY1RNTE1zUU1wMnFwblFMQ1g5YlI4YjVqS0J0c3JLTW1vNnpmeXFnZ21hcnFYZ3dXaVlsZ29LQ0pYY2V2Y3RzZnhtZGJNQUNfZ1hFbmNsUGdzWEZfQVU1Q2NQbW1kSDkwbndJakJwYzRn?oc=5",
-        "publisher_name": "CBS News",
-        "publisher_url": "https://www.cbsnews.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 1350000
-      }
-    ]
-  },
-  {
-    "group_id": "a619483934fa824c",
-    "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
-    "category_hint": "watch",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      49500000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c455496726a66749"
-    ],
-    "links": [
-      {
-        "candidate_id": "c455496726a66749",
-        "title": "The Rolex Daytona “Four Seasons” Set Just Sold for US$49.5 Million - Prestige Online - Singapore",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZXEzLTJZN2pxVl9JcDFmY1RZN010eWgzdzhBTWdISHk4U0w5M1hEWU5zTjRtZ2g2Z3VpWjZZQTZGTVVVb0kyTDF6N2tlYkRXN3hVODZNaFk4SXVLUmQ2RkN5Q2I3ODNiczJZOXc2d1RmTTUtSC1SWkVLS0M0Q2VRTUlMQXVLS3hGdUxoQU50akF3VnBmWkhzbU5VT0ZpTXQ3c1EtOV9QQk5OUdIBrwFBVV95cUxNWkhxODBzVHp0cm00Z3dqOWpkLTVJTHQtMW82WDdhU2xGMXJoLTE1dFpIcFloUl9uTkhURFo2WXR6TU82dnFGMjJtS2pObnVUVnJPZUtwYjcxVHViNTN6VnlDSlJiSlFaelFGRjE2SGJQdzB2bFRTUlc5T2tUdTB5VUZNUDhjSTVobzUza1B0Q2hZOEJjWG5tNmVfRXo0dTUzUmdOaHBkSmNNb0RxWlQ0?oc=5",
-        "publisher_name": "Prestige Online - Singapore",
-        "publisher_url": "https://www.prestigeonline.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 49500000
       }
     ]
   },
