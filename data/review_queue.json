@@ -4623,6 +4623,70 @@
     ]
   },
   {
+    "group_id": "8eff862df4809a07",
+    "title": "Rare coin commissioned by Roosevelt sells for $443,250 at auction - AL.com",
+    "category_hint": "coins",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      443250
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-20T13:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "dc0789fbe6c92132"
+    ],
+    "links": [
+      {
+        "candidate_id": "dc0789fbe6c92132",
+        "title": "Rare coin commissioned by Roosevelt sells for $443,250 at auction - AL.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWZjSHFXdHZiYjNUWkh6RUNGR3NZaFpMZEw0WjFmZlJubGQzOV9TV0hndFFEZi1KSHlDT2JGTUZEWUl6eGMtbXFUT3dVaG1IcmhQT0pkS2xHVlJnMnNvODlFSlBYX0RnM3FJNkNfdXBkV2NsaEs4REY5YmlJMzl2dkNFSGZvWTczckIwalVVX0lQandZRGpPeFJ5MnM2MWtkcnfSAbYBQVVfeXFMTXJJbGVVdk44NjNGYXFKMG1PMjV1UFU3dDJQNXc1SE1rSkpiZTdMNldiQWppQ1dVQWtDOWVhYlBhbjFIZDg3V2h0WTFrMWZVanNFYk9GeGpLemNtUWIzSWRNTVhvWHpmd2lXaVVqSEM0ZWVvaEZWdnJXWXQ3LWFpYTdiN2Q1SDlBUjY4Y0FKcGxxR00zTzBoXy1LQmd0X2o2U0R0RDBEMjRKVGd4cTd4X01Gc29XelE?oc=5",
+        "publisher_name": "AL.com",
+        "publisher_url": "https://www.al.com",
+        "published_at": "2026-12-20T13:00:00+00:00",
+        "indicative_usd": 443250
+      }
+    ]
+  },
+  {
+    "group_id": "0ab00353e502f22f",
+    "title": "Christie’s Rare Watches achieves CHF 33 Million / US$ 42 Million - Christie's Press",
+    "category_hint": "watch",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      42000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-19T19:07:36+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "781521a0980907e2"
+    ],
+    "links": [
+      {
+        "candidate_id": "781521a0980907e2",
+        "title": "Christie’s Rare Watches achieves CHF 33 Million / US$ 42 Million - Christie's Press",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS21TN3hjanV2MWlhQjIxZWgxNDUwRkNTeVdETWhkX1Nxanl5S2UyRVQwOF9seXd2ZmdKX3JtQ0llREFFNGdwZGcwWHo3TTNSTk1mN2pNVWtXTVVwU1FwYkF4UllwVDhPUU0tWncycldETUwwdkJpRWlkUkhYa045ZlRLRm5naWlhRnJEOEZQUVRTVlhnbzFrb1VnZFZ0U0pKOGpJZ2tZbTJpdEpmamZOaVBSbEdjLTZCek05ZHZB?oc=5",
+        "publisher_name": "Christie's Press",
+        "publisher_url": "https://press.christies.com",
+        "published_at": "2026-12-19T19:07:36+00:00",
+        "indicative_usd": 42000000
+      }
+    ]
+  },
+  {
     "group_id": "6ea908db73090152",
     "title": "Historic Michael Jordan basketball card sells for record $5.55 million - The New York Times",
     "category_hint": "other",
@@ -10031,70 +10095,6 @@
         "publisher_url": "https://timesofindia.indiatimes.com",
         "published_at": "2026-10-02T07:00:00+00:00",
         "indicative_usd": 367875
-      }
-    ]
-  },
-  {
-    "group_id": "cd3bb26df0a21fbe",
-    "title": "This $30 Estate Sale Find Just Sold for $1.35 Million at Auction - ELLE Decor",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1350000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-02T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "77ab2997c2b625e0"
-    ],
-    "links": [
-      {
-        "candidate_id": "77ab2997c2b625e0",
-        "title": "This $30 Estate Sale Find Just Sold for $1.35 Million at Auction - ELLE Decor",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTVhUUJaajRCWEp5Ukdhakc4VVZKVlZoQnhjVXNZTXE0a2NDS3pUMDRuUWRfN0Zqdnkyd0ZRbDgxc2cxVTF5Q0RkOC1YSHdVVzlwVDdnZmVFUllKODZWWWxlRzQ1alFYR0ZMSXJuanpaLXJuOUR2V2hkaWpaMFY5aEhRbHlVT00wRHpIWlVDR3Zxd3dONnBUV0k1M0lNVjg2czFSeFV2ZU1aVElRTVE?oc=5",
-        "publisher_name": "ELLE Decor",
-        "publisher_url": "https://www.elledecor.com",
-        "published_at": "2026-10-02T07:00:00+00:00",
-        "indicative_usd": 1350000
-      }
-    ]
-  },
-  {
-    "group_id": "49c8f34386903509",
-    "title": "Why the Rare De Beers Blue Diamond Sold For $58 Million - Natural Diamond Council",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      58000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-02T06:51:53+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "cb998ec1ca160e70"
-    ],
-    "links": [
-      {
-        "candidate_id": "cb998ec1ca160e70",
-        "title": "Why the Rare De Beers Blue Diamond Sold For $58 Million - Natural Diamond Council",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMExEQ19PVkZYc3o5UWRJMDBfYWx4bGZiQlBORHFNQXltcUJSUHNteFhqRTA5NklVa3UyREhfMkNFOHFHX082UFdGbTk2QzVCSzRUZkVEVFU2OWpMRTY3MC1JeHNybTZJM1R3SDZiT2M2aGZhOUtCMVJXSkZGekJoNQ?oc=5",
-        "publisher_name": "Natural Diamond Council",
-        "publisher_url": "https://thediamondcollective.world",
-        "published_at": "2026-10-02T06:51:53+00:00",
-        "indicative_usd": 58000000
       }
     ]
   },
