@@ -1,5 +1,29 @@
 [
   {
+    "id": "4cf77c4f6ba3def17eea",
+    "house": "Artinvestment",
+    "country": "RU",
+    "domain": "artinvestment.ru",
+    "source_type": "platform",
+    "category": "art",
+    "title": "Куртку Майкла Джексона из клипа Thriller продали на Julien’s Auctions за $13,33 млн - ARTinvestment.RU",
+    "publication_at": "2026-12-17T16:18:25+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OOVFUTEdqUWRtZ2EtQ1BoTVNOX2FpZFctTjFNRDJ2eXpwZFNzY1NCYVowVGpub1B5SnBSVEMyWnZDZHcxb185Um9fQlBYdl94TzBncndSS09pX1F2ZjVTWk81NHhXRHlZdDctRVByLUVFZXRuQThz?oc=5",
+    "publisher_website": "https://artinvestment.ru",
+    "native_amount": 13330000,
+    "native_currency": "USD",
+    "raw_price": "$13,33 млн",
+    "indicative_usd": 13330000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "e3d613e250c5835fd42c",
     "house": "Sotheby's",
     "country": "Global",
