@@ -2470,6 +2470,68 @@
     ]
   },
   {
+    "group_id": "10f73199a9823f09",
+    "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
+    "category_hint": "watch",
+    "articles": 4,
+    "publishers": 4,
+    "indicative_usd_values": [
+      5180000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-05T02:25:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "7250c1f340d205f7",
+      "c46b5f11a9d60636",
+      "950d5e71a868716e",
+      "88b9f12276c5c3e6"
+    ],
+    "links": [
+      {
+        "candidate_id": "7250c1f340d205f7",
+        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFQTZITjhFQWZvRDZRLTAzb0RJX1RiVTd3UEliQndRQ1ptZERTYkwzc3BaNVZoQmhlYld4LVZZejdGY0E3dFhkY3hRUjhuM2dhclRqS1ktUDB6Tm9DdnZrcjZ3NzJxVFlVN1JyVlpOUG9VeG5Vd1hXa0tDSWw?oc=5",
+        "publisher_name": "Yahoo News UK",
+        "publisher_url": "https://uk.news.yahoo.com",
+        "published_at": "2026-12-05T02:25:00+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "c46b5f11a9d60636",
+        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - AOL.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM1RiYkZwTU1OTElQNjNaVkQxVWk1bnBPSW1wZUV3TnlNZjNjalotUVJHMzRyZGxSN2U5XzhmLWNLMlFCR2t2VFJnWVZwRW1rZ2ppYUJWaVZGWjNJTmZJdFpzSzdZeS1qNVg1VGZmcVc3bnI2Y1gwM01PNjhZYXJsWTJ1Yw?oc=5",
+        "publisher_name": "AOL.co.uk",
+        "publisher_url": "https://www.aol.co.uk",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "950d5e71a868716e",
+        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU1pwMWQ1RFo2RWFSZXRrazRaT3hoS0N1cHRSV0JqSktyUl9jY2ZoUDMwcHdqelNVbFFOaS1TWWctSTBldXdMR0R6YzB3NFhOdTN1N09vQlkyTTZsOUhnMklya2s4U1BCWEJqam0xbnlKSmM3aG80NDRobHpRWEFxTXltbGRKMy1YTnl5X0xoeks3UlJZeER2RVVVZ2twNmR1X3oxM21IMUZsOTJkeWNlLVVtRUFZVzdwRGlQMDN5bnY5bVJiRXlXOVd4YjRHYktGTTk3UDJBR0pheFFoQ0NwLU9VWGwzN3ZvQnVpdHhB?oc=5",
+        "publisher_name": "Yahoo",
+        "publisher_url": "https://www.yahoo.com",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 5180000
+      },
+      {
+        "candidate_id": "88b9f12276c5c3e6",
+        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRExiakt6X201WFpIRDZTUUJoWkNGV0U5X3V3XzBXNExlZEtuSU03dF81N0pJRjkyRWpYMmlrSERGYlFGRHpaTXdNeGROVHJzbDBDRWdCTGEwX2o1Wk1KcjRNRXNxdnlZenNNVHVXSF8yVWNzLXJBZDRiLWtEX0tWNA?oc=5",
+        "publisher_name": "AOL.com",
+        "publisher_url": "https://www.aol.com",
+        "published_at": "2026-12-04T08:00:00+00:00",
+        "indicative_usd": 5180000
+      }
+    ]
+  },
+  {
     "group_id": "7b8acf46dad6a0f0",
     "title": "Van Gogh painting sells for record $190.4 million after Nazi-era restitution dispute resolved - The Jerusalem Post",
     "category_hint": "art",
@@ -2810,58 +2872,6 @@
         "publisher_url": "https://gazettengr.com",
         "published_at": "2026-12-07T21:32:02+00:00",
         "indicative_usd": 13300000
-      }
-    ]
-  },
-  {
-    "group_id": "2253cc47b4bfcd1f",
-    "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
-    "category_hint": "watch",
-    "articles": 3,
-    "publishers": 3,
-    "indicative_usd_values": [
-      5180000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-05T02:25:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "7250c1f340d205f7",
-      "c46b5f11a9d60636",
-      "950d5e71a868716e"
-    ],
-    "links": [
-      {
-        "candidate_id": "7250c1f340d205f7",
-        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo News UK",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFQTZITjhFQWZvRDZRLTAzb0RJX1RiVTd3UEliQndRQ1ptZERTYkwzc3BaNVZoQmhlYld4LVZZejdGY0E3dFhkY3hRUjhuM2dhclRqS1ktUDB6Tm9DdnZrcjZ3NzJxVFlVN1JyVlpOUG9VeG5Vd1hXa0tDSWw?oc=5",
-        "publisher_name": "Yahoo News UK",
-        "publisher_url": "https://uk.news.yahoo.com",
-        "published_at": "2026-12-05T02:25:00+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "c46b5f11a9d60636",
-        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - AOL.co.uk",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM1RiYkZwTU1OTElQNjNaVkQxVWk1bnBPSW1wZUV3TnlNZjNjalotUVJHMzRyZGxSN2U5XzhmLWNLMlFCR2t2VFJnWVZwRW1rZ2ppYUJWaVZGWjNJTmZJdFpzSzdZeS1qNVg1VGZmcVc3bnI2Y1gwM01PNjhZYXJsWTJ1Yw?oc=5",
-        "publisher_name": "AOL.co.uk",
-        "publisher_url": "https://www.aol.co.uk",
-        "published_at": "2026-12-04T08:00:00+00:00",
-        "indicative_usd": 5180000
-      },
-      {
-        "candidate_id": "950d5e71a868716e",
-        "title": "Rare Patek Philippe Watch Sells for $5.18 Million, Sets Auction Record - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU1pwMWQ1RFo2RWFSZXRrazRaT3hoS0N1cHRSV0JqSktyUl9jY2ZoUDMwcHdqelNVbFFOaS1TWWctSTBldXdMR0R6YzB3NFhOdTN1N09vQlkyTTZsOUhnMklya2s4U1BCWEJqam0xbnlKSmM3aG80NDRobHpRWEFxTXltbGRKMy1YTnl5X0xoeks3UlJZeER2RVVVZ2twNmR1X3oxM21IMUZsOTJkeWNlLVVtRUFZVzdwRGlQMDN5bnY5bVJiRXlXOVd4YjRHYktGTTk3UDJBR0pheFFoQ0NwLU9VWGwzN3ZvQnVpdHhB?oc=5",
-        "publisher_name": "Yahoo",
-        "publisher_url": "https://www.yahoo.com",
-        "published_at": "2026-12-04T08:00:00+00:00",
-        "indicative_usd": 5180000
       }
     ]
   },
@@ -3557,6 +3567,48 @@
         "publisher_url": "https://www.smh.com.au",
         "published_at": "2026-12-07T01:01:00+00:00",
         "indicative_usd": 1600000
+      }
+    ]
+  },
+  {
+    "group_id": "c8283064a4c0500e",
+    "title": "In 2024, Freddie Freeman hit a walk-off grand slam in Game 1 of the World Series; seven weeks later, the ball sold for $1.56 million at auction - Athlon Sports",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      1560000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-05T23:55:54+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "30cad1ac8bf350f4",
+      "65d592281219504c"
+    ],
+    "links": [
+      {
+        "candidate_id": "30cad1ac8bf350f4",
+        "title": "In 2024, Freddie Freeman hit a walk-off grand slam in Game 1 of the World Series; seven weeks later, the ball sold for $1.56 million at auction - Athlon Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdG9NRjVuMEhsNUFaYnRPaklfb3BMaTRiNWQyTVhlN2tJbkkxRzFqamVfeEdyRGRoUUl6Rm5xbm5CMTlLWDBsd1dTOGstRjMzVEl6dWRsVThBVmNiSjdTYnNrVjc3ZDF6VXltbHRSNlFoSjY2R3lXODUwYkhEWGc0c1h1NzBUeGlHa2JlZjhMc3VEUTYwRWZGd1doMHZydjNfb2Rr?oc=5",
+        "publisher_name": "Athlon Sports",
+        "publisher_url": "https://athlonsports.com",
+        "published_at": "2026-12-05T23:55:54+00:00",
+        "indicative_usd": 1560000
+      },
+      {
+        "candidate_id": "65d592281219504c",
+        "title": "In 2024, Freddie Freeman hit a walk-off grand slam in Game 1 of the World Series; seven weeks later, the ball sold for $1.56 million at auction - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEc2VHlId09pd3F2OHotS0h0bkg1VFdFZThZa0syS1FjdXdoTExGTnhCbUxkbEdjM19DMDllNXZpRjA3TlBZcGpZT01iVHcxeGN0TURRdkJwSzNhQjdIblhJcDdUSEUxanN0cWcxWXhEQzFvV2dudmdHcFBpY3VoMXNUVHpqOWt0bWk1MF81QzRmZnJZcUE?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-05T08:00:00+00:00",
+        "indicative_usd": 1560000
       }
     ]
   },
@@ -6199,38 +6251,6 @@
         "publisher_url": "https://sports.yahoo.com",
         "published_at": "2026-12-06T00:10:00+00:00",
         "indicative_usd": 900000
-      }
-    ]
-  },
-  {
-    "group_id": "3b13f5720a2b7173",
-    "title": "In 2024, Freddie Freeman hit a walk-off grand slam in Game 1 of the World Series; seven weeks later, the ball sold for $1.56 million at auction - Athlon Sports",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1560000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-05T23:55:54+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "30cad1ac8bf350f4"
-    ],
-    "links": [
-      {
-        "candidate_id": "30cad1ac8bf350f4",
-        "title": "In 2024, Freddie Freeman hit a walk-off grand slam in Game 1 of the World Series; seven weeks later, the ball sold for $1.56 million at auction - Athlon Sports",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdG9NRjVuMEhsNUFaYnRPaklfb3BMaTRiNWQyTVhlN2tJbkkxRzFqamVfeEdyRGRoUUl6Rm5xbm5CMTlLWDBsd1dTOGstRjMzVEl6dWRsVThBVmNiSjdTYnNrVjc3ZDF6VXltbHRSNlFoSjY2R3lXODUwYkhEWGc0c1h1NzBUeGlHa2JlZjhMc3VEUTYwRWZGd1doMHZydjNfb2Rr?oc=5",
-        "publisher_name": "Athlon Sports",
-        "publisher_url": "https://athlonsports.com",
-        "published_at": "2026-12-05T23:55:54+00:00",
-        "indicative_usd": 1560000
       }
     ]
   },
@@ -10075,70 +10095,6 @@
         "publisher_url": "https://thediamondcollective.world",
         "published_at": "2026-10-02T06:51:53+00:00",
         "indicative_usd": 58000000
-      }
-    ]
-  },
-  {
-    "group_id": "21e53de0b3eb74dc",
-    "title": "Mellon Blue Diamond: The Ultra Rare Stone Sells for $25M - Natural Diamond Council",
-    "category_hint": "jewelry",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      25000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T18:54:16+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "bf931b5d2589cb71"
-    ],
-    "links": [
-      {
-        "candidate_id": "bf931b5d2589cb71",
-        "title": "Mellon Blue Diamond: The Ultra Rare Stone Sells for $25M - Natural Diamond Council",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZSDhzYVVxck8xWUJTbkpndE5pTG80NGlVaDNpQmxlb3lmWkVEQ2R5Qm1naVE5THMzc0dHTjMwdFh4VDVXUXZfTm1mUExxem5DVXFZQktMeVI4M1EwYWh3bHIwdUhUZEhuZ2lDYUN2X3VTNGdHNlJ1RF9POElJQQ?oc=5",
-        "publisher_name": "Natural Diamond Council",
-        "publisher_url": "https://thediamondcollective.world",
-        "published_at": "2026-10-01T18:54:16+00:00",
-        "indicative_usd": 25000000
-      }
-    ]
-  },
-  {
-    "group_id": "3cfffb1a2b71900d",
-    "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
-    "category_hint": "cars",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      2700000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-01T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "f278094df69f41c6"
-    ],
-    "links": [
-      {
-        "candidate_id": "f278094df69f41c6",
-        "title": "Michael Jordan's Ferrari 550 Maranello Sets Auction Record At $2.7 Million - Motor1.com",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10N1pSZjl2My1NYVVGZFM5Y0tUdlBvZ3VDekN0aUVCRHRzT2x2bFpBcGZFREV6MHZ6eGpNYTFUNEFFaWJmejR0VFhmNmllMUFxY2JSTE1XZkxYSy1wanBYMHRKNVJMSnZLVE5xNzc5NjAzY2NkZjZWZQ?oc=5",
-        "publisher_name": "Motor1.com",
-        "publisher_url": "https://www.motor1.com",
-        "published_at": "2026-10-01T07:00:00+00:00",
-        "indicative_usd": 2700000
       }
     ]
   },
