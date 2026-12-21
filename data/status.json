@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-12-21T05:54:44.808695+00:00",
+  "last_attempt_utc": "2026-12-21T15:48:29.627214+00:00",
   "sources_checked": 10,
   "sources_ok": 10,
   "candidates_count": 500,
@@ -9,19 +9,19 @@
       "name": "Google News: auction \"sold for\" \"million\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 2
+      "new_candidates": 3
     },
     {
       "name": "Google News: collectible auction \"sells for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 34
+      "new_candidates": 32
     },
     {
       "name": "Google News: auction \"achieves\" \"$\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 17
+      "new_candidates": 18
     },
     {
       "name": "Google News: private sale art collectible \"million\"",
@@ -39,13 +39,13 @@
       "name": "Google News: rare coin auction \"sold\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 20
+      "new_candidates": 24
     },
     {
       "name": "Google News: jewelry diamond auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 16
+      "new_candidates": 17
     },
     {
       "name": "Google News: sports card collectible auction \"sold for\"",
