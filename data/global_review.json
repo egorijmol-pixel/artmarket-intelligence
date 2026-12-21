@@ -1289,6 +1289,31 @@
     ]
   },
   {
+    "id": "9ab39ef7ffdcc04eeb6a",
+    "house": "Woolley & Wallis",
+    "country": "GB",
+    "domain": "woolleyandwallis.co.uk",
+    "source_type": "house",
+    "category": "art",
+    "title": "Fairyland Lustre belonging to Wedgwood descendant sold for £45,000 - Woolley & Wallis Salisbury",
+    "publication_at": "2020-10-07T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbGZuUVM3TV95a2ttaE9rY3JUXzFOMDZkcFZIMk1tcmZ5S2tkcG1WanctZ3ppWjU2U01yQ3RTalFubWV2eWRHWWtSLUdBMGVaZ2ZXOHNBQzAxUXhBYzZCcnhQcllsUG90RHRVZENzbW8xU09zWTZfZkVjenp0M01Cbg?oc=5",
+    "publisher_website": "https://www.woolleyandwallis.co.uk",
+    "native_amount": 45000,
+    "native_currency": "GBP",
+    "raw_price": "£45,000",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "790fd10d55e5016b42b0",
     "house": "Swann Galleries",
     "country": "US",
