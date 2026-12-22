@@ -3245,6 +3245,48 @@
     ]
   },
   {
+    "group_id": "9dda36c5689c0986",
+    "title": "Rare coin commissioned by Roosevelt sells for $443,250 at auction - NJ.com",
+    "category_hint": "coins",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      443250
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-20T13:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "f8da511773d3e1ca",
+      "dc0789fbe6c92132"
+    ],
+    "links": [
+      {
+        "candidate_id": "f8da511773d3e1ca",
+        "title": "Rare coin commissioned by Roosevelt sells for $443,250 at auction - NJ.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc3FTaDh0aHBqb0czR2lYMVFiZHZvcHJtZmQ0M01LR0M3ZlliZ1FhRnlLUTI3V19lMFo0a3VQUWk0c201cjdfOEpIX2dGcVBIbDdKbEJhYjRfbUMwcTdxLTVWdnVpZUMzYTRKckxOa3Y3d1lSNjhxajRlQWg4eFN5NklDall4SU1CWVNqTURBQzZqWFpjVy1FOTZuMlpFcnI0Nnc?oc=5",
+        "publisher_name": "NJ.com",
+        "publisher_url": "https://www.nj.com",
+        "published_at": "2026-12-20T13:00:00+00:00",
+        "indicative_usd": 443250
+      },
+      {
+        "candidate_id": "dc0789fbe6c92132",
+        "title": "Rare coin commissioned by Roosevelt sells for $443,250 at auction - AL.com",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWZjSHFXdHZiYjNUWkh6RUNGR3NZaFpMZEw0WjFmZlJubGQzOV9TV0hndFFEZi1KSHlDT2JGTUZEWUl6eGMtbXFUT3dVaG1IcmhQT0pkS2xHVlJnMnNvODlFSlBYX0RnM3FJNkNfdXBkV2NsaEs4REY5YmlJMzl2dkNFSGZvWTczckIwalVVX0lQandZRGpPeFJ5MnM2MWtkcnfSAbYBQVVfeXFMTXJJbGVVdk44NjNGYXFKMG1PMjV1UFU3dDJQNXc1SE1rSkpiZTdMNldiQWppQ1dVQWtDOWVhYlBhbjFIZDg3V2h0WTFrMWZVanNFYk9GeGpLemNtUWIzSWRNTVhvWHpmd2lXaVVqSEM0ZWVvaEZWdnJXWXQ3LWFpYTdiN2Q1SDlBUjY4Y0FKcGxxR00zTzBoXy1LQmd0X2o2U0R0RDBEMjRKVGd4cTd4X01Gc29XelE?oc=5",
+        "publisher_name": "AL.com",
+        "publisher_url": "https://www.al.com",
+        "published_at": "2026-12-20T13:00:00+00:00",
+        "indicative_usd": 443250
+      }
+    ]
+  },
+  {
     "group_id": "1771529466e1cf88",
     "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - The Age",
     "category_hint": "other",
@@ -4676,16 +4718,16 @@
     ]
   },
   {
-    "group_id": "8eff862df4809a07",
-    "title": "Rare coin commissioned by Roosevelt sells for $443,250 at auction - AL.com",
-    "category_hint": "coins",
+    "group_id": "ce8db4dfde1a5c8e",
+    "title": "Rare Japanese Pokémon Umbreon Gold Star Card Sells for $1.423 Million at Alt - Howl.link",
+    "category_hint": "other",
     "articles": 1,
     "publishers": 1,
     "indicative_usd_values": [
-      443250
+      1423000
     ],
     "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-20T13:00:00+00:00",
+    "last_publication_at": "2026-12-22T05:53:21+00:00",
     "priority": 1,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -4693,17 +4735,49 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "dc0789fbe6c92132"
+      "aadbdf1f94e4317c"
     ],
     "links": [
       {
-        "candidate_id": "dc0789fbe6c92132",
-        "title": "Rare coin commissioned by Roosevelt sells for $443,250 at auction - AL.com",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWZjSHFXdHZiYjNUWkh6RUNGR3NZaFpMZEw0WjFmZlJubGQzOV9TV0hndFFEZi1KSHlDT2JGTUZEWUl6eGMtbXFUT3dVaG1IcmhQT0pkS2xHVlJnMnNvODlFSlBYX0RnM3FJNkNfdXBkV2NsaEs4REY5YmlJMzl2dkNFSGZvWTczckIwalVVX0lQandZRGpPeFJ5MnM2MWtkcnfSAbYBQVVfeXFMTXJJbGVVdk44NjNGYXFKMG1PMjV1UFU3dDJQNXc1SE1rSkpiZTdMNldiQWppQ1dVQWtDOWVhYlBhbjFIZDg3V2h0WTFrMWZVanNFYk9GeGpLemNtUWIzSWRNTVhvWHpmd2lXaVVqSEM0ZWVvaEZWdnJXWXQ3LWFpYTdiN2Q1SDlBUjY4Y0FKcGxxR00zTzBoXy1LQmd0X2o2U0R0RDBEMjRKVGd4cTd4X01Gc29XelE?oc=5",
-        "publisher_name": "AL.com",
-        "publisher_url": "https://www.al.com",
-        "published_at": "2026-12-20T13:00:00+00:00",
-        "indicative_usd": 443250
+        "candidate_id": "aadbdf1f94e4317c",
+        "title": "Rare Japanese Pokémon Umbreon Gold Star Card Sells for $1.423 Million at Alt - Howl.link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBDdkIxdElFYTdKQjhfMUs0YUJNV25feEZOREsxczROZFVVRk9acVdMajY5X1lkUEpsbjdJ?oc=5",
+        "publisher_name": "Howl.link",
+        "publisher_url": "https://t.co",
+        "published_at": "2026-12-22T05:53:21+00:00",
+        "indicative_usd": 1423000
+      }
+    ]
+  },
+  {
+    "group_id": "72e32b7bf98804fd",
+    "title": "Bobby Jones appeared on a rare 1927 German cigarette card graded PSA 4; only two are known, and one sold at auction for $332,103 - Yahoo Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      332103
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-22T00:27:53+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "42dd78ba41d064f2"
+    ],
+    "links": [
+      {
+        "candidate_id": "42dd78ba41d064f2",
+        "title": "Bobby Jones appeared on a rare 1927 German cigarette card graded PSA 4; only two are known, and one sold at auction for $332,103 - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGpKRmpXc2ZKalVYZ2Roc0p4Zmg4SzB6ZFFsR2ZRenRyVmNQOEkydDlHZmw3bGpzOHM5QXp4TktYOHh0YkdRQ0FlTUh5eE90ejlhTG5WM1FtZTk2RGVobkhidWdKQW9mRjJFUUl4bXduTlYyN0xpWjZrMXRFLXdsX0VVaVptSTl0aGJHZEJHRGJ2cExIUDRF?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-22T00:27:53+00:00",
+        "indicative_usd": 332103
       }
     ]
   },
@@ -6272,6 +6346,38 @@
         "publisher_url": "https://www.artnews.com",
         "published_at": "2026-12-07T19:15:00+00:00",
         "indicative_usd": 110100000
+      }
+    ]
+  },
+  {
+    "group_id": "bb2ce8a6c0673f60",
+    "title": "Jerry Seinfeld’s historic Rolex Daytona sells for $533,400 at Phillips New York auction - Something About Rocks",
+    "category_hint": "watch",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      533400
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-07T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "4f738d3f58a3a9db"
+    ],
+    "links": [
+      {
+        "candidate_id": "4f738d3f58a3a9db",
+        "title": "Jerry Seinfeld’s historic Rolex Daytona sells for $533,400 at Phillips New York auction - Something About Rocks",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa200ekt3LWZSa193VVZ4d2xjaVVNRldKbXdfNFFrY0FTS3ZiSjJ5YkVqekp2a3RmXzlUb2pmY0pscHoxbmhsSnRBTlp6VnJxeFhTODAzU2dqVkJ5dktXSUp1eXQ3cWtKWm5kczNKT3dTOVpUa3B1X2VWZWxIcXRVMkpKZmc?oc=5",
+        "publisher_name": "Something About Rocks",
+        "publisher_url": "https://somethingaboutrocks.com",
+        "published_at": "2026-12-07T08:00:00+00:00",
+        "indicative_usd": 533400
       }
     ]
   },
@@ -9892,134 +9998,6 @@
         "publisher_url": "https://www.yahoo.com",
         "published_at": "2026-10-09T07:00:00+00:00",
         "indicative_usd": 2800000
-      }
-    ]
-  },
-  {
-    "group_id": "87b4b32f1b48a60d",
-    "title": "This Rare 1987 Buick GNX Sold For $427K And Only Has 30 Miles Total On It - SlashGear",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      427000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-07T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "655fefb4fcde0f30"
-    ],
-    "links": [
-      {
-        "candidate_id": "655fefb4fcde0f30",
-        "title": "This Rare 1987 Buick GNX Sold For $427K And Only Has 30 Miles Total On It - SlashGear",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQzlrUGxaQXprSXpBMEctZjE5VTNiVkNCM1k3eDlzWTRmUnZKT1RaR2VtZTlQeC1tZzVoaGZvRndoMGV1bDlNdHhXU0RKSGx1eWllczZTWWk2TDd1Y1RHRVlxUWYxU094bGV2aWRpWl8wUHlzY21fVHZZOUFEeHFfSmFnOFNYTHE0SFd5SU5CNmV5WEU?oc=5",
-        "publisher_name": "SlashGear",
-        "publisher_url": "https://www.slashgear.com",
-        "published_at": "2026-10-07T07:00:00+00:00",
-        "indicative_usd": 427000
-      }
-    ]
-  },
-  {
-    "group_id": "4ca8e31c1d094cc6",
-    "title": "Old stamp sold for $525,000 at auction - AL.com",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      525000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-06T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "cdd10034509623d6"
-    ],
-    "links": [
-      {
-        "candidate_id": "cdd10034509623d6",
-        "title": "Old stamp sold for $525,000 at auction - AL.com",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxV1dQNG9NWklLYTA3bWU5c1V0LTNxV0tpNlFaU1dxZ3NzVWlMUEFLQktiblFRMU1Ddk0zcFoyRDlOLTFqaUk4cDh1aEhQOGtibWtxeFBmUWtpS3dWY1dtMGo5aENmODItbldkT01BS3hGNWhkT3FpLUZTUEtWd9IBkgFBVV95cUxQN251Y3VTQ0t4QnZFQ3owWDRmck9NdkxtQng1cjVoTHpTV1RhaFhaeDN3UXpFb3N0UGJUa05EeXFNTmo0d3l2UWphbXVvMjJ3RlY5dXJLZnkxQzdFSmVzX2dOS3hzaWVnNHFLTElYN3lDTzRKbnZ0SUMydFJMcVNWV0NKTWFadERTZnJmVlZQQ3Jadw?oc=5",
-        "publisher_name": "AL.com",
-        "publisher_url": "https://www.al.com",
-        "published_at": "2026-10-06T07:00:00+00:00",
-        "indicative_usd": 525000
-      }
-    ]
-  },
-  {
-    "group_id": "b969f05a21ffa88a",
-    "title": "Painting bought at estate sale for $30 sells for $1.35 million at auction - Boston 25 News",
-    "category_hint": "art",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1350000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-06T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "52bc6fb98018be43"
-    ],
-    "links": [
-      {
-        "candidate_id": "52bc6fb98018be43",
-        "title": "Painting bought at estate sale for $30 sells for $1.35 million at auction - Boston 25 News",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORlFEOWZ6Sjc5YU85dEQzSHBaQUdqRjdaTEtyUXp1cEF3ckZuQnBRejJlclJKSXh3ZzdNRllzcmNkSkZNQXB1VmZyUVFnSGRMVmY1TTFJc0tSZmRjZTB6azlVSW5ULXhLa0JxaVRIUmJKMnQxQ0EtRmRpRG1KUjg5eUZRcnpTNXRIa2V0eXR2Z3dZalNzUjIyQ3ZXZVVOUERldUNtSWNLZ19IODZNQ1Bxa191dmhnWlhzX19rTFozT0p0UjRvYUHSAdoBQVVfeXFMUFN2RGxLOGRURWNqcU51c2J2YmtGWGM4dEVPa3RSZ0RlRUprbk1CcHRmUlF1bHFad0VPSWlTNWxqZTRkU1NXSjZxcVRPRFRtSTEtcFV0V0xGUDVreGpTd0lTUjBDdzdHUlRnb3hLdmZ4YkpaRGkyb09hWXM0TkFpeXRvZWtwUldMWnY0cUJXSS1kZDhCZHFsYzNlYWtpR2t0QzFNTkhQeWF1RGh0TWNaOTBaMTJWdlZBZHJtMGlPMEkwM2dnODY0cGJKUFdrUjd1a1JNN3U4VlNjNlE?oc=5",
-        "publisher_name": "Boston 25 News",
-        "publisher_url": "https://www.boston25news.com",
-        "published_at": "2026-10-06T07:00:00+00:00",
-        "indicative_usd": 1350000
-      }
-    ]
-  },
-  {
-    "group_id": "a49416771bb25bbf",
-    "title": "A Michael Jordan Baseball Card Just Sold for $625,250. Social Security Can Ignore the Gain While the IRS Uses a 28% Collectibles Rate - 24/7 Wall St.",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      625250
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-06T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "0d0b9ea23dd923e0"
-    ],
-    "links": [
-      {
-        "candidate_id": "0d0b9ea23dd923e0",
-        "title": "A Michael Jordan Baseball Card Just Sold for $625,250. Social Security Can Ignore the Gain While the IRS Uses a 28% Collectibles Rate - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbEhmZlNPMnBYOU9laHFXQWdpekdRajc0SmhiaXFuZ0MzRnhPd0tzT2ZxWUtXM1VaRFlIVHFlMFE3MXRMeWZLcUVjUVFKOHRvRk1LaWcxTHNnQTNHYWtwcklRVXlLYkxhQ3VyMWNhUjZSazd3YUFZQ2xpREJDUnZ2TmE0Qm9IeWIzR3RHcl84dTZzSU9NYThhb0tWYlR6SWM4ck1GR1FySF9pa1h3dTNIZE9iUzdMU0JzNDVoVzRtdTN5Vm5CUmp4elotbTVaMmRGcjdHbF95cTA0OTVaVVZyQ2MzSjNRbXhRaFpQUWtXS0ZzcjVHRG9tMXdYYXJMa0xlOGhCVVFLSVEwZHhta3hpdzB2Y09USmhhX0hjM1N3ZXQxZw?oc=5",
-        "publisher_name": "24/7 Wall St.",
-        "publisher_url": "https://247wallst.com",
-        "published_at": "2026-10-06T07:00:00+00:00",
-        "indicative_usd": 625250
       }
     ]
   },
