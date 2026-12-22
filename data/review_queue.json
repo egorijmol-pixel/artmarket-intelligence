@@ -3203,6 +3203,48 @@
     ]
   },
   {
+    "group_id": "73740f2aad483dc5",
+    "title": "Broad Arrow Achieves $951 Million in Total Transactions Across Auctions, Private Sales, and Financing in 2026 - Hagerty",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      951000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-21T20:18:10+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "80139eee8914bf60",
+      "ef0f3785b5a95a80"
+    ],
+    "links": [
+      {
+        "candidate_id": "80139eee8914bf60",
+        "title": "Broad Arrow Achieves $951 Million in Total Transactions Across Auctions, Private Sales, and Financing in 2026 - Hagerty",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWZHTFU1SVlfZVgxQ0RvUlhGNWhCY2pHYUJRbTZpR2dpU2hVNU9aclNYeUdCdWxDZ0pNcU1KZVpjQlU4Z3FRMWJsZWZBQkFCUjM1UUNSTWRSb1pEM0JRa1VJM2FRWDc3NXJjS1lmbWhHMENYb2FUV1BBX003Q2tRWk9PamRGYXkxN2k5SThBVnZrMzN5cW51a3Jwd3hrQWhZczVBMGIwNkJvMXJxVUlkWWRLT1RDeXdQcmowTzJ4SnRXN1dNa3Viek1WYWZzQjVNR0ZINTBR?oc=5",
+        "publisher_name": "Hagerty",
+        "publisher_url": "https://www.hagerty.com",
+        "published_at": "2026-12-21T20:18:10+00:00",
+        "indicative_usd": 951000000
+      },
+      {
+        "candidate_id": "ef0f3785b5a95a80",
+        "title": "Broad Arrow Achieves $951 Million in Total Transactions Across Auctions, Private Sales, and Financing in 2026 - GlobeNewswire",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRjVSYXYxZHVZSllQRm4yZWQ2blNJR0NDY01pOXFwUUJFblF2N0R2UnQ1OUkzVVdXaXhzRzZlbE5pUmtnLVBKWFVSRHN3NkRnMHlnNGh2OWV4RHlNUldKQUZ4ZGQxUXl0ZEMzTGV2NTFVWExtNldWUGtlMnZDWE0xbkFCN1FYdDRTZEpja2V0TEpzdWNPekV5YUFaTW1mbUcwRVBvc3E1N2RVZWRwSjZqb3FCV3F1VUVLWTRRend3eEdpdUphWnhWeXBrNTlWUm05T3c0QURQOTUwU2Z5VUJ5cTUxR3ZRX0ZpSElkX2tfaGVBMFZ0WlFDaHd5dTZPUEFoTGRNUmx4aXZJQQ?oc=5",
+        "publisher_name": "GlobeNewswire",
+        "publisher_url": "https://www.globenewswire.com",
+        "published_at": "2026-12-17T14:25:00+00:00",
+        "indicative_usd": 951000000
+      }
+    ]
+  },
+  {
     "group_id": "1771529466e1cf88",
     "title": "Three years, a new attic and a $20,000 gain: Northcote home fetches $1.48m at auction - The Age",
     "category_hint": "other",
@@ -4918,38 +4960,6 @@
         "publisher_url": "https://www.thegamer.com",
         "published_at": "2026-12-17T22:30:47+00:00",
         "indicative_usd": 427000
-      }
-    ]
-  },
-  {
-    "group_id": "a5eb746ca11378c8",
-    "title": "Broad Arrow Achieves $951 Million in Total Transactions Across Auctions, Private Sales, and Financing in 2026 - GlobeNewswire",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      951000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-17T14:25:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "ef0f3785b5a95a80"
-    ],
-    "links": [
-      {
-        "candidate_id": "ef0f3785b5a95a80",
-        "title": "Broad Arrow Achieves $951 Million in Total Transactions Across Auctions, Private Sales, and Financing in 2026 - GlobeNewswire",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRjVSYXYxZHVZSllQRm4yZWQ2blNJR0NDY01pOXFwUUJFblF2N0R2UnQ1OUkzVVdXaXhzRzZlbE5pUmtnLVBKWFVSRHN3NkRnMHlnNGh2OWV4RHlNUldKQUZ4ZGQxUXl0ZEMzTGV2NTFVWExtNldWUGtlMnZDWE0xbkFCN1FYdDRTZEpja2V0TEpzdWNPekV5YUFaTW1mbUcwRVBvc3E1N2RVZWRwSjZqb3FCV3F1VUVLWTRRend3eEdpdUphWnhWeXBrNTlWUm05T3c0QURQOTUwU2Z5VUJ5cTUxR3ZRX0ZpSElkX2tfaGVBMFZ0WlFDaHd5dTZPUEFoTGRNUmx4aXZJQQ?oc=5",
-        "publisher_name": "GlobeNewswire",
-        "publisher_url": "https://www.globenewswire.com",
-        "published_at": "2026-12-17T14:25:00+00:00",
-        "indicative_usd": 951000000
       }
     ]
   },
@@ -10010,38 +10020,6 @@
         "publisher_url": "https://247wallst.com",
         "published_at": "2026-10-06T07:00:00+00:00",
         "indicative_usd": 625250
-      }
-    ]
-  },
-  {
-    "group_id": "6da71916c699d0c8",
-    "title": "A Pokémon Card Just Sold for $2.7 Million. Social Security Wouldn’t Count the Windfall as Earnings - 24/7 Wall St.",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      2700000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-05T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "1a9b2b1aa88a46bf"
-    ],
-    "links": [
-      {
-        "candidate_id": "1a9b2b1aa88a46bf",
-        "title": "A Pokémon Card Just Sold for $2.7 Million. Social Security Wouldn’t Count the Windfall as Earnings - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOVZNbUR2cEpUYl9sY0tRLXFzNDJSQW12a1Z5dnhEdDFnZUxPV0ZJbElfdzc0UzVvb0d5dGs2dEJUSlRocHYweUZPRmJnam5GX0hpazIxc1NWWDJyUW1iMVVTbDA1d0NjUzdUYUkxYnA2ekhXelo2cUZ2V25yNmRtbjd6d2J1M3RZb0twb2kzUVpJX1JKVl95NzJFQnFtei1ON3dmenl0bjg3LUxjTDJWcnQ3ZFRGX0puSWN5T2dXOEVKOHhFVjZ5UW9lTDJ1eXh4SHlwdFJOaVpYRG4xNFJtcUZjdGhHdlRMbTZfZHU4NjJRTmI1?oc=5",
-        "publisher_name": "24/7 Wall St.",
-        "publisher_url": "https://247wallst.com",
-        "published_at": "2026-10-05T07:00:00+00:00",
-        "indicative_usd": 2700000
       }
     ]
   },
