@@ -1,5 +1,19 @@
 [
   {
+    "id": "7cff5eed9694034a",
+    "title": "Yoshitomo Nara's \"In the Milky Lake\" Sells for $15.9M at Fair Warning - Bushwick Daily",
+    "summary": "Yoshitomo Nara's \"In the Milky Lake\" Sells for $15.9M at Fair Warning    Bushwick Daily",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2tfaVdhQ2RJZDZTZkJ0M2RKXzVFbmctZjB2c2N5cGJ3d1JhaGhfZUtMcmRkZ242STRlV2pPTjdWaTZSOFNKSXNob3JVeHQxOEZKVlhrT3lHaHl6TWd5Nkx6N29mejhkSW1HTUotb1k3akF2TG1mZ3JkRGNiSTI1S0pPQzJUN2pQSmtnSklmVkpWcHdIVHFCZ1pmSQ?oc=5",
+    "published_at": "2026-12-22T11:53:40+00:00",
+    "indicative_usd": 15900000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "Bushwick Daily",
+    "publisher_url": "https://bushwickdaily.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "aadbdf1f94e4317c",
     "title": "Rare Japanese Pokémon Umbreon Gold Star Card Sells for $1.423 Million at Alt - Howl.link",
     "summary": "Rare Japanese Pokémon Umbreon Gold Star Card Sells for $1.423 Million at Alt    Howl.link",
@@ -2688,6 +2702,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "d69b81e5c55a00cc",
+    "title": "Phillips Shatters U.S. Watch Auction Record With $110M Weekend - duPont REGISTRY News",
+    "summary": "Phillips Shatters U.S. Watch Auction Record With $110M Weekend    duPont REGISTRY News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOUFPQmtlUGotTDdXclFsR0VmUHp3SURtZVF4bVNUR21wYjE3MTh4Ulo2UmFSMURVZ2lxSUlxWVpxc01YdWNDeGVuVjcyRzd0R216Uk9wenQ0UUQ0STAzWUJ3MTlid0NnbFhkeGthX251UG1CWVItN1hZcVNYajRBQmpSSElmX3d3X3ZsbE5sWTN2WVlrRUFzQ2R3eExTN0NhckFySnlEaVp2UQ?oc=5",
+    "published_at": "2026-12-07T08:00:00+00:00",
+    "indicative_usd": 110000000,
+    "category_hint": "watch",
+    "source_name": "Google News: watch auction \"sold for\" million",
+    "publisher_name": "duPont REGISTRY News",
+    "publisher_url": "https://news.dupontregistry.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "4f738d3f58a3a9db",
     "title": "Jerry Seinfeld’s historic Rolex Daytona sells for $533,400 at Phillips New York auction - Something About Rocks",
     "summary": "Jerry Seinfeld’s historic Rolex Daytona sells for $533,400 at Phillips New York auction    Something About Rocks",
@@ -3258,6 +3286,20 @@
     "source_name": "Google News: auction \"sold for\" \"million\"",
     "publisher_name": "AP News",
     "publisher_url": "https://apnews.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
+    "id": "e7b6d669d5d08525",
+    "title": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says - The New York Times",
+    "summary": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says    The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeVRPM0FQeDlINjU5b2hRdk1VR0xaUE4xektXMTZScS1YYmRBZ0hMd3N3QnlfNlRPbGF1S01GaWxJa3pRd2xVbkhLNVJkRUdQaUJQRjRaYkdPTnFHUTVLYzN0M2diSjhjSnUwS2hVWFg4TWMxZjVhZjVhYXpkTzdNOFRRNmdOM0c4enFzY3g0a2dyUQ?oc=5",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "indicative_usd": 16000000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "The New York Times",
+    "publisher_url": "https://www.nytimes.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
@@ -6898,47 +6940,5 @@
     "publisher_url": "https://coins.ha.com",
     "status": "candidate",
     "note": "Заголовок источника, проверка полного текста, суммы за лот и даты торгов ещё требуется."
-  },
-  {
-    "id": "d3671aa3861e78bf",
-    "title": "Rare Azure Blue Diamond Sold at Christie's Auction for $8M - Natural Diamond Council",
-    "summary": "Rare Azure Blue Diamond Sold at Christie's Auction for $8M    Natural Diamond Council",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YeWFIX3FaMDA4MU11VEEtTkpZY1U4YnJDX3JZYnFtZkRLVW5nejRsZl9KUkhEOVZpWWtfRGlZN3JkRFh3RjZmbGlVYV9HSi1zZUQ5Y0x1Y1FXSXNrTzhYeFBTcGR1bjJ0a045ZUt3NGtsR0Q0TXFzSzJmQ04?oc=5",
-    "published_at": "2026-10-11T10:12:59+00:00",
-    "indicative_usd": 8000000,
-    "category_hint": "jewelry",
-    "source_name": "Google News: jewelry diamond auction \"sold for\"",
-    "publisher_name": "Natural Diamond Council",
-    "publisher_url": "https://thediamondcollective.world",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "bdee8a43c5a46f7c",
-    "title": "A Ford GT Just Sold for $968,000. Social Security Can Treat the Same Classic-Car Sale as $0 in Earnings or Business Income - 24/7 Wall St.",
-    "summary": "A Ford GT Just Sold for $968,000. Social Security Can Treat the Same Classic-Car Sale as $0 in Earnings or Business Income    24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObklkOWV2TXVlQkFIMTU0YnBxR1Q0MzFTNVgxRUhEQjdTdDJLWXJGb2JvX0RkRzJ1R214bmlFT2JzWkd3ZTZJVFJJTmlTUmtyUDBIckhvM3ZCQm1ia0ZqSHlaSjByRmJXellYZlVBUUM4dmZUNEg5U3IxM1JiejE3dk9SS3pKaUp3OEkzNFY1NEVBWGJwYzNxS1BhXzVlWWhEZVpWbEtXcU81UV80WUJxUkwtZ1RmcGRaX3Y5Q19VMG11aThadWhJQlV3azlwR1E5U014UmU5YjRnMEUwSDRZZ0RZalRJbDRLZ0d2UWh0bXNDTE91N0kxYVplUEVuaHJQT0hLNXUzRVNiWk9lOXNNWEMwRQ?oc=5",
-    "published_at": "2026-10-10T07:00:00+00:00",
-    "indicative_usd": 968000,
-    "category_hint": "cars",
-    "source_name": "Google News: vintage car auction \"sold for\"",
-    "publisher_name": "24/7 Wall St.",
-    "publisher_url": "https://247wallst.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "54893e816fa83e84",
-    "title": "A Bottle of The Macallan Scotch Just Sold for $2.8 Million at Auction - Yahoo",
-    "summary": "A Bottle of The Macallan Scotch Just Sold for $2.8 Million at Auction    Yahoo",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZExGMXhmWU4wOFpEd3FxZHQwQjJtZVZFNVNrbVl6eEFqZHl6WGtxYUM3M3pNR0h6YXZFRmpfT2VfdV9xUVdlWHVoTzlvbm5WekFWT19rMkxQdWlLcE5rWENPLWhfQ1hzRVVTekE0SGVBSF9OOExFRWdYbzV6RGpBSU5QWEYxdUFzR09WYUpQVEYyZw?oc=5",
-    "published_at": "2026-10-09T07:00:00+00:00",
-    "indicative_usd": 2800000,
-    "category_hint": "other",
-    "source_name": "Google News: auction \"sold for\" \"million\"",
-    "publisher_name": "Yahoo",
-    "publisher_url": "https://www.yahoo.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
 ]
