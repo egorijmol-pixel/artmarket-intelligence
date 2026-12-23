@@ -88,30 +88,6 @@
     ]
   },
   {
-    "id": "5d018df10b3cd8d0",
-    "house": "Heritage Auctions",
-    "title": "Historic 1792 Half Disme Brings Record $2.93 Million, Leads Heritage’s GACC Numismatic Auctions... - Heritage Auctions",
-    "indicative_usd": 2930000,
-    "publication_at": "2026-10-12T07:00:00+00:00",
-    "google_news_article": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMnAyZWRKN1NtWUZ6dHMxU1I2OFpULV9JLTdVNnVKRkxHcHRKODI4RE9TMVF6ZzlyQ1Njc1otRHU4VEdNUC0wWlF5R1ZaaW92UXFGY2hWZmdVTFdBUjdxMlByckliakU0azRzeDJ5bGpKOEg5UnFCWGt3NTdBWDdBVGdtYVhxa0pYTnFlUWpNMC1ueFF1Si1YNnJ3Nm1kSG5Tcl9BM1BuMnNmYmVmbFNMVWY5LU1Jd3cyejBsQ3FzQjEtWGprYkpUN2ZsUldnTEVTbGZiSjNRR05vTE9XS2FDam1MSXYzbm5tLUVVaTdaZEE1aWgyckhPal9YaWZHWC1Bcm5aczFHdUI4anVnWGNqZ2RLMzZKcmVkRkE?oc=5",
-    "publisher_name": "Heritage Auctions",
-    "publisher_website": "https://coins.ha.com",
-    "corroborating_news": [
-      {
-        "publisher": "WSB-TV",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV2FQVzhqZlpHWUd5c0ltakR1S1lZQnpiYUFzQy1HSGdUWVZZa1gwZkRMNDFJdTJLS2lJTVpRRWhNMHV3Skd1ZkkwR29OZHFDTGVlaEg3bk5UZldTZldadFpEdEZpNkhtbWJMcTF5RzhCTFRKaVE2MG9ZVV9XbjB1RTItSHBfb2E2cHRLdlJRbzBxSFBTY0gwUUEtZWxIYktFcjRpaXRlNDV4c0FMTU45WNIBxAFBVV95cUxPYllhNktoSExESE1fdFNuOXNnUEhTOVpHT0tUMWpHN0QwLXNEME9waHhRZng4dWpIM2dWbVNOTkVfV3RlcXpMMTZNb0RHdE9DMW9pR2dKOHVMOGpsemdndnQzZGE0SWN6dk5qQk9BcWk3TnZkYTlhVVJid2xHdTZWNThNRzI2Q1VTdmk4Q1E1SjlMTmlWa0dBdDhwWUpfeVE2MlJnbDFMZ1lZM2ZRLVhlSjY1TTZUSlR2aDcyUHBSWk56RHJG?oc=5",
-        "indicative_usd": 2928000
-      }
-    ],
-    "review_status": "needs_primary_source_full_text",
-    "is_verified_sale": false,
-    "checks_needed": [
-      "Открыть оригинальную публикацию и проверить цену отдельного лота",
-      "Установить дату самой продажи, не публикации",
-      "Проверить, не является ли сумма итогом аукциона или оценкой"
-    ]
-  },
-  {
     "id": "ed88adc1893a3b67",
     "house": "Heritage Auctions",
     "title": "Michael Jordan/Kobe Bryant Logoman Card Brings Record $12,932,000, Leads Heritage’s Summer... - Heritage Auctions",
@@ -227,6 +203,24 @@
     "google_news_article": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdWNkaUZhdWVjM0hXQ0IzMVhBcmtGSlc3blNCT1RWNzZmNFl0NWpjbVN3eGE0TTZnZlRKczZma19NdFptRnVOc0NBQV92bUI0MzNGai1KUTRCeks5ZnZ0QWFOeHdJMjR0MmpVc1p2dnpZUTZIWHBMbWl5bjVQN2VvU2xFM2RfOS01TFpmTWxxZ29Ja0xsc1ZoR25ZclRUS2tERFhoVzhCTm5HRnN1YlVwODZLbTZYN0tENE4yeTRGMHFqWnE0OXdxOWtsUzJYTEE1OC15NW15TQ?oc=5",
     "publisher_name": "Heritage Auctions",
     "publisher_website": "https://www.ha.com",
+    "corroborating_news": [],
+    "review_status": "needs_primary_source_full_text",
+    "is_verified_sale": false,
+    "checks_needed": [
+      "Открыть оригинальную публикацию и проверить цену отдельного лота",
+      "Установить дату самой продажи, не публикации",
+      "Проверить, не является ли сумма итогом аукциона или оценкой"
+    ]
+  },
+  {
+    "id": "5d018df10b3cd8d0",
+    "house": "Heritage Auctions",
+    "title": "Historic 1792 Half Disme Brings Record $2.93 Million, Leads Heritage’s GACC Numismatic Auctions... - Heritage Auctions",
+    "indicative_usd": 2930000,
+    "publication_at": "2026-10-12T07:00:00+00:00",
+    "google_news_article": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMnAyZWRKN1NtWUZ6dHMxU1I2OFpULV9JLTdVNnVKRkxHcHRKODI4RE9TMVF6ZzlyQ1Njc1otRHU4VEdNUC0wWlF5R1ZaaW92UXFGY2hWZmdVTFdBUjdxMlByckliakU0azRzeDJ5bGpKOEg5UnFCWGt3NTdBWDdBVGdtYVhxa0pYTnFlUWpNMC1ueFF1Si1YNnJ3Nm1kSG5Tcl9BM1BuMnNmYmVmbFNMVWY5LU1Jd3cyejBsQ3FzQjEtWGprYkpUN2ZsUldnTEVTbGZiSjNRR05vTE9XS2FDam1MSXYzbm5tLUVVaTdaZEE1aWgyckhPal9YaWZHWC1Bcm5aczFHdUI4anVnWGNqZ2RLMzZKcmVkRkE?oc=5",
+    "publisher_name": "Heritage Auctions",
+    "publisher_website": "https://coins.ha.com",
     "corroborating_news": [],
     "review_status": "needs_primary_source_full_text",
     "is_verified_sale": false,
