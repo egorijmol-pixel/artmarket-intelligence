@@ -2785,6 +2785,59 @@
     ]
   },
   {
+    "group_id": "59df8c2e249a6b85",
+    "title": "A Michael Jordan’s 1984 Sports Illustrated Cover Just Sold for $561K - The Root",
+    "category_hint": "other",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      561000,
+      561200
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-08T16:33:24+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "497b4afde021dd53",
+      "cd5d52fb164c93ee",
+      "c1b1f2ef60e45225"
+    ],
+    "links": [
+      {
+        "candidate_id": "497b4afde021dd53",
+        "title": "A Michael Jordan’s 1984 Sports Illustrated Cover Just Sold for $561K - The Root",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjF3VTh0ZzVSeXFjelo0R0dkSHJtZnFuSk02T21MR2dSeTBDTVJIdUR4RDdyX3V2dlhmakxsTTBwVnVDQWJlUzA4cEpaUS1jQktER3BBaWtqczY2bC1STzd3VVlBU1VrZmtxSDRjbFB5MnlxVlozOEhRbVhaZUVYSUw4c0VheEFFaWg1VWJkMW5XWFo3?oc=5",
+        "publisher_name": "The Root",
+        "publisher_url": "https://www.theroot.com",
+        "published_at": "2026-12-08T16:33:24+00:00",
+        "indicative_usd": 561000
+      },
+      {
+        "candidate_id": "cd5d52fb164c93ee",
+        "title": "Michael Jordan ‘Sports Illustrated’ Cover Sells for $561K as Old Issues Become Collectibles - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFR1M0syRjBLTm1jV0RHODBxZmtVcHhVbjh2Z1BnekZ1Zk0wOFE3OURSbGRNUUlDOXZ3d2pVcm95bHM3T1hyd2JIcUtnajFsTnBzRkZzNk9qQnFtTWFwdGY3SHg3S3V1Z3BDaGZ2RFdYRHgxTkg5MnhwdjVGSXZLdlJXV0wwSW9uaExtYWtyMHBvUU1qQmtHalctT0pBbDhKdGQ0?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-08T08:00:00+00:00",
+        "indicative_usd": 561000
+      },
+      {
+        "candidate_id": "c1b1f2ef60e45225",
+        "title": "Michael Jordan Sports Illustrated cover fetches record-breaking $561,200 at auction - The Athletic - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa2w5WHVoTEJ5R1lDMWNUZGJ6YmFaU0RQaU1LMVZmWUR6a2xMYnVxX1RuRnpaa084NUE4SGNmM0dUSjZfUUs3b2ctMU8yTUJGSnIyQmJsaUtJR0o1bjJhSjI5bGxPWWwzUk9ybmVzMXlwNllmTHZyUnRvNW96Z3BBa3RnMWpkSHoyb2VmOXBTcTJxRUhRS2tid0JmTkRkTzhCXzd1RGpldUtRYzhLaEVMUG1LMS1wU1FhOV9tNEVETVI?oc=5",
+        "publisher_name": "The New York Times",
+        "publisher_url": "https://www.nytimes.com",
+        "published_at": "2026-12-07T14:23:02+00:00",
+        "indicative_usd": 561200
+      }
+    ]
+  },
+  {
     "group_id": "6ed726478b1ad0d9",
     "title": "Phillips Sets a U.S. Watch Auction Record With $110 Million New York Sale - Oui Speak Fashion (OSF)",
     "category_hint": "watch",
@@ -3149,6 +3202,58 @@
         "publisher_url": "",
         "published_at": "2026-11-13T02:11:52+00:00",
         "indicative_usd": 5000000
+      }
+    ]
+  },
+  {
+    "group_id": "2e39fcf264dcd585",
+    "title": "The First Patek Philippe Ref. 3970 Sold for a Record $2.3 Million - Robb Report",
+    "category_hint": "watch",
+    "articles": 3,
+    "publishers": 3,
+    "indicative_usd_values": [
+      2300000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-10T20:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "02844452362b4cae",
+      "62ec5494d12d030e",
+      "1565417583d0b576"
+    ],
+    "links": [
+      {
+        "candidate_id": "02844452362b4cae",
+        "title": "The First Patek Philippe Ref. 3970 Sold for a Record $2.3 Million - Robb Report",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXQtVU8xWGdWaEg1MGFyeEdMSXJ4aDdTblRqTk1pZFpRSXlLMlJwVzgzTDh0VFhLdk9Fa2JWSTI0MVQ0alNCVFNLVjVkdEFRN05RTWl5NUdpRTl0NHNJLXN6cDdsM1VDRlZscWRKdnFVc19CZ1dyeDEteW5KVlJlQ0VJd1RGajdERWtTQ0d2dFRMNVNyNlA5Vl9jZw?oc=5",
+        "publisher_name": "Robb Report",
+        "publisher_url": "https://robbreport.com",
+        "published_at": "2026-11-10T20:00:00+00:00",
+        "indicative_usd": 2300000
+      },
+      {
+        "candidate_id": "62ec5494d12d030e",
+        "title": "The First Patek Philippe Ref. 3970 Sold for a Record $2.3 Million - Yahoo Finance Singapore",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcXFLaGtyYnpUZzNCMEpWa3FOZTRRRERKaUhWMjVkV2FJdUlxT1pEMDZnMHo1Q3JOOWlYYjNMZnRtNzVLc1N4djU1Uy1lUGIwX3ZQa0Q0ZWlPaW8zRk1ucE52ekNqc3k3RmUyel9IUmc5TDVENVN6WC1TVjBFRFRaOGcwVm4?oc=5",
+        "publisher_name": "Yahoo Finance Singapore",
+        "publisher_url": "https://sg.finance.yahoo.com",
+        "published_at": "2026-11-10T08:00:00+00:00",
+        "indicative_usd": 2300000
+      },
+      {
+        "candidate_id": "1565417583d0b576",
+        "title": "The First Patek Philippe Ref. 3970 Sold for a Record $2.3 Million - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaDJrMUdSY0w4YWZPVGJPZTI5c2EzQjZRT1dGYnYzbUxzXzlWSGFjd3JFeGoxTG9pWGxYWGx1NHFxN29zVTAwc01OYWo0T1N3OWZuYWhUQkJuN0FGT3BQdlRaeTdlTUxnTnVibTQwTUd0Qmx2QkxKZEwtamlGVDlkSUNuYW51NWNpOFFJM1hqbXFIMmVOak1FbG13?oc=5",
+        "publisher_name": "Yahoo Finance",
+        "publisher_url": "https://finance.yahoo.com",
+        "published_at": "2026-11-10T08:00:00+00:00",
+        "indicative_usd": 2300000
       }
     ]
   },
@@ -3537,49 +3642,6 @@
         "publisher_url": "https://people.com",
         "published_at": "2026-12-07T21:51:04+00:00",
         "indicative_usd": 13300000
-      }
-    ]
-  },
-  {
-    "group_id": "2537555b4ceb70dd",
-    "title": "A Michael Jordan’s 1984 Sports Illustrated Cover Just Sold for $561K - The Root",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      561000,
-      561200
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-08T16:33:24+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "497b4afde021dd53",
-      "c1b1f2ef60e45225"
-    ],
-    "links": [
-      {
-        "candidate_id": "497b4afde021dd53",
-        "title": "A Michael Jordan’s 1984 Sports Illustrated Cover Just Sold for $561K - The Root",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjF3VTh0ZzVSeXFjelo0R0dkSHJtZnFuSk02T21MR2dSeTBDTVJIdUR4RDdyX3V2dlhmakxsTTBwVnVDQWJlUzA4cEpaUS1jQktER3BBaWtqczY2bC1STzd3VVlBU1VrZmtxSDRjbFB5MnlxVlozOEhRbVhaZUVYSUw4c0VheEFFaWg1VWJkMW5XWFo3?oc=5",
-        "publisher_name": "The Root",
-        "publisher_url": "https://www.theroot.com",
-        "published_at": "2026-12-08T16:33:24+00:00",
-        "indicative_usd": 561000
-      },
-      {
-        "candidate_id": "c1b1f2ef60e45225",
-        "title": "Michael Jordan Sports Illustrated cover fetches record-breaking $561,200 at auction - The Athletic - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa2w5WHVoTEJ5R1lDMWNUZGJ6YmFaU0RQaU1LMVZmWUR6a2xMYnVxX1RuRnpaa084NUE4SGNmM0dUSjZfUUs3b2ctMU8yTUJGSnIyQmJsaUtJR0o1bjJhSjI5bGxPWWwzUk9ybmVzMXlwNllmTHZyUnRvNW96Z3BBa3RnMWpkSHoyb2VmOXBTcTJxRUhRS2tid0JmTkRkTzhCXzd1RGpldUtRYzhLaEVMUG1LMS1wU1FhOV9tNEVETVI?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "published_at": "2026-12-07T14:23:02+00:00",
-        "indicative_usd": 561200
       }
     ]
   },
@@ -4132,48 +4194,6 @@
     ]
   },
   {
-    "group_id": "6d135f48f07053e0",
-    "title": "The First Patek Philippe Ref. 3970 Sold for a Record $2.3 Million - Robb Report",
-    "category_hint": "watch",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      2300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-11-10T20:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "02844452362b4cae",
-      "62ec5494d12d030e"
-    ],
-    "links": [
-      {
-        "candidate_id": "02844452362b4cae",
-        "title": "The First Patek Philippe Ref. 3970 Sold for a Record $2.3 Million - Robb Report",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXQtVU8xWGdWaEg1MGFyeEdMSXJ4aDdTblRqTk1pZFpRSXlLMlJwVzgzTDh0VFhLdk9Fa2JWSTI0MVQ0alNCVFNLVjVkdEFRN05RTWl5NUdpRTl0NHNJLXN6cDdsM1VDRlZscWRKdnFVc19CZ1dyeDEteW5KVlJlQ0VJd1RGajdERWtTQ0d2dFRMNVNyNlA5Vl9jZw?oc=5",
-        "publisher_name": "Robb Report",
-        "publisher_url": "https://robbreport.com",
-        "published_at": "2026-11-10T20:00:00+00:00",
-        "indicative_usd": 2300000
-      },
-      {
-        "candidate_id": "62ec5494d12d030e",
-        "title": "The First Patek Philippe Ref. 3970 Sold for a Record $2.3 Million - Yahoo Finance Singapore",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcXFLaGtyYnpUZzNCMEpWa3FOZTRRRERKaUhWMjVkV2FJdUlxT1pEMDZnMHo1Q3JOOWlYYjNMZnRtNzVLc1N4djU1Uy1lUGIwX3ZQa0Q0ZWlPaW8zRk1ucE52ekNqc3k3RmUyel9IUmc5TDVENVN6WC1TVjBFRFRaOGcwVm4?oc=5",
-        "publisher_name": "Yahoo Finance Singapore",
-        "publisher_url": "https://sg.finance.yahoo.com",
-        "published_at": "2026-11-10T08:00:00+00:00",
-        "indicative_usd": 2300000
-      }
-    ]
-  },
-  {
     "group_id": "9555e89d59ecbf31",
     "title": "In 2021, a collector paid $4.6 million privately for Luka Doncic's rookie Logoman patch card; a year later, it sold at public auction for $3.12 million - Athlon Sports",
     "category_hint": "other",
@@ -4254,48 +4274,6 @@
         "publisher_url": "https://longisland.news12.com",
         "published_at": "2026-10-28T07:00:00+00:00",
         "indicative_usd": 72000000
-      }
-    ]
-  },
-  {
-    "group_id": "ae56eb2ea990e3eb",
-    "title": "Looted by Nazis and Recently Restituted, a Kaleidoscopic Kandinsky Painting Just Sold for Nearly $42 Million - Smithsonian Magazine",
-    "category_hint": "art",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      42000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-27T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "e0fab1955a954c51",
-      "635a75f5043a0310"
-    ],
-    "links": [
-      {
-        "candidate_id": "e0fab1955a954c51",
-        "title": "Looted by Nazis and Recently Restituted, a Kaleidoscopic Kandinsky Painting Just Sold for Nearly $42 Million - Smithsonian Magazine",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQTI1WWhiYWNqR0VSdkcyS2E4UjlUM0xVOTRBUTFuUjNib09QX2x5MnY1STFZV1hPWV81TlZPRWg2VVR0NU91eWJ4VmVUa2Z2T3E3OW5nb0ZCa3lONWRnRDYtX1BBb0JhbVRkRkxZNU1qQjUtMEhfd1lSWWxZeFhWYVpuZkRLdWVadndpX0JPcF94UF9henlEWFVncmg1aVg1VG5raFlVQ2JNQWlUQ1BBeUhKa3VkMzZld1lHYThxSUNCNS1wNHVrRWdXNC1oek5GdV9Ob3o5SS1WWGlNcGFzeDBfeVJXNUpQVEMwd0o2RQ?oc=5",
-        "publisher_name": "Smithsonian Magazine",
-        "publisher_url": "https://www.smithsonianmag.com",
-        "published_at": "2026-10-27T07:00:00+00:00",
-        "indicative_usd": 42000000
-      },
-      {
-        "candidate_id": "635a75f5043a0310",
-        "title": "Nazi-Looted Kandinsky Painting Sells for $42 Million at Auction - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEF4NUdKWThyMXJHX09aRWQ2S3FCS3I4M2QyVlA0TDQyYUY4VXZaTmRwclh1OXdsYVZGUTNSMDJzVnU3QXhhYk8tNnJMSUhTUEdmemR6Yk9qWTNVMXhCN0VEUnlXczc5Y194cDJnaWxkeHBjQmhBLWVPeEczalNmWXQzbFpwck12dGhLMGlIaw?oc=5",
-        "publisher_name": "The New York Times",
-        "publisher_url": "",
-        "published_at": "2026-10-15T07:00:00+00:00",
-        "indicative_usd": 42000000
       }
     ]
   },
@@ -5666,6 +5644,38 @@
         "publisher_url": "https://www.khaama.com",
         "published_at": "2026-12-10T10:08:08+00:00",
         "indicative_usd": 7800000
+      }
+    ]
+  },
+  {
+    "group_id": "f14135bb2cbd947a",
+    "title": "Michael Jordan jersey from 1998 NBA Finals sells for record $14 million - Ynetnews",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      14000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-10T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "422ad7547607606c"
+    ],
+    "links": [
+      {
+        "candidate_id": "422ad7547607606c",
+        "title": "Michael Jordan jersey from 1998 NBA Finals sells for record $14 million - Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YejFqYnEySmtuOHVVZWJ2UWludHMyYjVaclczWEh1Z0xJSENyNVVHT2tmMEVjZHVNOFhzaGY0QUtqN2NKZUpLZHplOE9XQjIyM2ozN1FGTWV0ZDAxUmc?oc=5",
+        "publisher_name": "Ynetnews",
+        "publisher_url": "https://www.ynetnews.com",
+        "published_at": "2026-12-10T08:00:00+00:00",
+        "indicative_usd": 14000000
       }
     ]
   },
@@ -9578,6 +9588,38 @@
     ]
   },
   {
+    "group_id": "f7eb41d95decca8e",
+    "title": "Looted by Nazis and Recently Restituted, a Kaleidoscopic Kandinsky Painting Just Sold for Nearly $42 Million - Smithsonian Magazine",
+    "category_hint": "art",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      42000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-27T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "e0fab1955a954c51"
+    ],
+    "links": [
+      {
+        "candidate_id": "e0fab1955a954c51",
+        "title": "Looted by Nazis and Recently Restituted, a Kaleidoscopic Kandinsky Painting Just Sold for Nearly $42 Million - Smithsonian Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQTI1WWhiYWNqR0VSdkcyS2E4UjlUM0xVOTRBUTFuUjNib09QX2x5MnY1STFZV1hPWV81TlZPRWg2VVR0NU91eWJ4VmVUa2Z2T3E3OW5nb0ZCa3lONWRnRDYtX1BBb0JhbVRkRkxZNU1qQjUtMEhfd1lSWWxZeFhWYVpuZkRLdWVadndpX0JPcF94UF9henlEWFVncmg1aVg1VG5raFlVQ2JNQWlUQ1BBeUhKa3VkMzZld1lHYThxSUNCNS1wNHVrRWdXNC1oek5GdV9Ob3o5SS1WWGlNcGFzeDBfeVJXNUpQVEMwd0o2RQ?oc=5",
+        "publisher_name": "Smithsonian Magazine",
+        "publisher_url": "https://www.smithsonianmag.com",
+        "published_at": "2026-10-27T07:00:00+00:00",
+        "indicative_usd": 42000000
+      }
+    ]
+  },
+  {
     "group_id": "fe5a78181e3e704a",
     "title": "1962 Topps Football Set Sells for Record $1.47 Million in MHCC Auction - Sports Collectors Daily",
     "category_hint": "other",
@@ -9894,70 +9936,6 @@
         "publisher_url": "https://ktla.com",
         "published_at": "2026-10-19T07:00:00+00:00",
         "indicative_usd": 2050000
-      }
-    ]
-  },
-  {
-    "group_id": "1f9f29957bca60f1",
-    "title": "1959 Gibson Les Paul Brings $781,250 at Heritage, Setting World Auction Record for a Vintage... - Heritage Auctions",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      781250
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-16T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "4d061c950233f292"
-    ],
-    "links": [
-      {
-        "candidate_id": "4d061c950233f292",
-        "title": "1959 Gibson Les Paul Brings $781,250 at Heritage, Setting World Auction Record for a Vintage... - Heritage Auctions",
-        "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNZjV2d1pQdl9yTmpULWpQQW01ZUFBdTExVm5NdFRnYlZuakFzdzlMZmgwa3RSYm4ybVd5bkFrRmtZSk55TUhMNEZfcW1EX2xtRWQ3WU11bjVPbEJwUlpBRHZYQUViQjNrdlp5anljXzlfN1praUhNVUVlc2ZuWTV6Yks1WWpIaEwwZXBvTURGZmJrZVZab3BPdDRJN1R5UmlEWlZjUU1kR2NsQ0hyRmpuTDhiZFNpbjFHNlNFdV9WTmFSYkVNbmZld1JDOFFKTTVoSjkxdDdabmk2bTJoc3J2bUhjNkZhcDVaRW52WTV5LWRVTzBYVGRCaUlSeEd0WjN5SFZpY3NLeXdVN0NGS2dNVUVsMFhHT1BIaGZOQ05wbFJDWXJheGpQbmQ0eVFOOEk1azZvVTFpYVhNZw?oc=5",
-        "publisher_name": "Heritage Auctions",
-        "publisher_url": "https://entertainment.ha.com",
-        "published_at": "2026-10-16T07:00:00+00:00",
-        "indicative_usd": 781250
-      }
-    ]
-  },
-  {
-    "group_id": "0d612d281056eb92",
-    "title": "First Edition Harry Potter Brings $400,000 at Heritage Auctions - Heritage Auctions",
-    "category_hint": "books",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      400000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-16T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "20171fa0dabb952b"
-    ],
-    "links": [
-      {
-        "candidate_id": "20171fa0dabb952b",
-        "title": "First Edition Harry Potter Brings $400,000 at Heritage Auctions - Heritage Auctions",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdWNkaUZhdWVjM0hXQ0IzMVhBcmtGSlc3blNCT1RWNzZmNFl0NWpjbVN3eGE0TTZnZlRKczZma19NdFptRnVOc0NBQV92bUI0MzNGai1KUTRCeks5ZnZ0QWFOeHdJMjR0MmpVc1p2dnpZUTZIWHBMbWl5bjVQN2VvU2xFM2RfOS01TFpmTWxxZ29Ja0xsc1ZoR25ZclRUS2tERFhoVzhCTm5HRnN1YlVwODZLbTZYN0tENE4yeTRGMHFqWnE0OXdxOWtsUzJYTEE1OC15NW15TQ?oc=5",
-        "publisher_name": "Heritage Auctions",
-        "publisher_url": "https://www.ha.com",
-        "published_at": "2026-10-16T07:00:00+00:00",
-        "indicative_usd": 400000
       }
     ]
   },
