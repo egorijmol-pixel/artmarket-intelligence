@@ -84,6 +84,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "c026387ce5ed3f60",
+    "title": "A Gengar Pokemon Card Just Sold For $1.4 Million Breaking Two World Records - TheGamer",
+    "summary": "A Gengar Pokemon Card Just Sold For $1.4 Million Breaking Two World Records    TheGamer",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wT1ZoYlRUZnNnUmFxOHo2Q05lZGdQOXNNUFpiNG16dlE3SC1uXy1NcFNFaHg4QzVtbUlZZzIxb2d2VTZHVXppSkJRS0JMSjZoMW9XdG8wZExrV1ZoblVZcks2b0xaLW1CTjRyOW14U2ZRNlJJZG53bndGc01Udw?oc=5",
+    "published_at": "2026-12-20T12:52:27+00:00",
+    "indicative_usd": 1400000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "TheGamer",
+    "publisher_url": "https://www.thegamer.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "781521a0980907e2",
     "title": "Christie’s Rare Watches achieves CHF 33 Million / US$ 42 Million - Christie's Press",
     "summary": "Christie’s Rare Watches achieves CHF 33 Million / US$ 42 Million    Christie's Press",
@@ -6926,19 +6940,5 @@
     "publisher_url": "https://www.ynetnews.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "5d018df10b3cd8d0",
-    "title": "Historic 1792 Half Disme Brings Record $2.93 Million, Leads Heritage’s GACC Numismatic Auctions Above $19 Million - Heritage Auctions",
-    "summary": "Historic 1792 Half Disme Brings Record $2.93 Million, Leads Heritage’s GACC Numismatic Auctions Above $19 Million Heritage Auctions",
-    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMnAyZWRKN1NtWUZ6dHMxU1I2OFpULV9JLTdVNnVKRkxHcHRKODI4RE9TMVF6ZzlyQ1Njc1otRHU4VEdNUC0wWlF5R1ZaaW92UXFGY2hWZmdVTFdBUjdxMlByckliakU0azRzeDJ5bGpKOEg5UnFCWGt3NTdBWDdBVGdtYVhxa0pYTnFlUWpNMC1ueFF1Si1YNnJ3Nm1kSG5Tcl9BM1BuMnNmYmVmbFNMVWY5LU1Jd3cyejBsQ3FzQjEtWGprYkpUN2ZsUldnTEVTbGZiSjNRR05vTE9XS2FDam1MSXYzbm5tLUVVaTdaZEE1aWgyckhPal9YaWZHWC1Bcm5aczFHdUI4anVnWGNqZ2RLMzZKcmVkRkE?oc=5",
-    "published_at": "2026-10-12T07:00:00+00:00",
-    "indicative_usd": 19000000,
-    "category_hint": "coins",
-    "source_name": "Google News (official publisher): Heritage Auctions",
-    "publisher_name": "Heritage Auctions",
-    "publisher_url": "https://coins.ha.com",
-    "status": "candidate",
-    "note": "Заголовок источника, проверка полного текста, суммы за лот и даты торгов ещё требуется."
   }
 ]
