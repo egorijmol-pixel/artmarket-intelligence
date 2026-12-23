@@ -457,11 +457,11 @@
     ]
   },
   {
-    "group_id": "4925fdf3de8ecbf2",
+    "group_id": "e0f8ce2c1546a0be",
     "title": "She Bought a Famous Gown at a Charity Auction in 1998 and Kept It in Storage. Princess Diana’s “Revenge Dress” Just Sold for $7.2 Million, and Medicaid Wants Her Closet Appraised - Yahoo Finance",
     "category_hint": "other",
-    "articles": 22,
-    "publishers": 22,
+    "articles": 23,
+    "publishers": 23,
     "indicative_usd_values": [
       7000000,
       7190000,
@@ -498,6 +498,7 @@
       "fb7ce182a8263335",
       "a47c2c5e6949e7c3",
       "a0c4f24c5a8a25d8",
+      "f9d4f706326cbd9b",
       "956419b95cd3555c"
     ],
     "links": [
@@ -684,11 +685,11 @@
     ]
   },
   {
-    "group_id": "4ad9f45fdd1c5abb",
+    "group_id": "8cc11c39eb9ef702",
     "title": "Over 40 years after ‘Thriller’, why Michael Jackson’s iconic jacket sold for $13 million - The Indian Express",
     "category_hint": "other",
-    "articles": 22,
-    "publishers": 21,
+    "articles": 23,
+    "publishers": 22,
     "indicative_usd_values": [
       13000000,
       13300000,
@@ -724,7 +725,8 @@
       "374325485351bbe3",
       "04536cc900bb72b6",
       "ea5e719b4ba81f5e",
-      "4bccfdb868a46485"
+      "4bccfdb868a46485",
+      "f0bf9efb8200bc47"
     ],
     "links": [
       {
@@ -4382,48 +4384,6 @@
     ]
   },
   {
-    "group_id": "86d551fe02f87fd5",
-    "title": "Michael Jordan’s 1998 NBA Finals jersey sells for $14 million, setting basketball memorabilia record - TheGrio",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      14000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-13T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "fd3263958446d101",
-      "422ad7547607606c"
-    ],
-    "links": [
-      {
-        "candidate_id": "fd3263958446d101",
-        "title": "Michael Jordan’s 1998 NBA Finals jersey sells for $14 million, setting basketball memorabilia record - TheGrio",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWR1T05abUstN3ltc3Y1WXRCNVBfNE5pRUxCYUlGNGxZWUpxQmNpQk5uV0J1LVZ6QmdiU05BSVdJbGo4eE9KcGJiR2FuWEN6c2pYeHFQaE5sckYtVDJybWtrYmt3eTFBWjlhN214WFJETWNHU01BVVdCdFg4LU9RdkE5UTFJRkF0?oc=5",
-        "publisher_name": "TheGrio",
-        "publisher_url": "https://thegrio.com",
-        "published_at": "2026-10-13T07:00:00+00:00",
-        "indicative_usd": 14000000
-      },
-      {
-        "candidate_id": "422ad7547607606c",
-        "title": "Michael Jordan jersey from 1998 NBA Finals sells for record $14 million - Ynetnews",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YejFqYnEySmtuOHVVZWJ2UWludHMyYjVaclczWEh1Z0xJSENyNVVHT2tmMEVjZHVNOFhzaGY0QUtqN2NKZUpLZHplOE9XQjIyM2ozN1FGTWV0ZDAxUmc?oc=5",
-        "publisher_name": "Ynetnews",
-        "publisher_url": "https://www.ynetnews.com",
-        "published_at": "2026-10-12T23:26:39+00:00",
-        "indicative_usd": 14000000
-      }
-    ]
-  },
-  {
     "group_id": "d92e2d65cdcfdefc",
     "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
     "category_hint": "other",
@@ -4874,6 +4834,38 @@
         "publisher_url": "https://press.christies.com",
         "published_at": "2026-12-19T19:07:36+00:00",
         "indicative_usd": 42000000
+      }
+    ]
+  },
+  {
+    "group_id": "90145177fa33cb01",
+    "title": "Rare Signed 1933 Babe Ruth Baseball Card Sells for Over $761,000 - Yahoo Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      761000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-19T14:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "2078b31c20aee4e9"
+    ],
+    "links": [
+      {
+        "candidate_id": "2078b31c20aee4e9",
+        "title": "Rare Signed 1933 Babe Ruth Baseball Card Sells for Over $761,000 - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjR2N2NTMk5mOFVreHI0NmlDSy1BRFByYk1ZM21SZzFyWGl0aWRHV2RENlhrRDRTa3R1U0s5Zl8zQW4wejIxZDc5T1N5bHlSQTVfZ3Y2eThSSkl3Um90WTl0UlU1LWNMa1JCYjUzczhsdURKa2VaSENsc29UWFRDZldHOUtwTjhldklnMmZud1A1UQ?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-19T14:00:00+00:00",
+        "indicative_usd": 761000
       }
     ]
   },
@@ -9966,38 +9958,6 @@
         "publisher_url": "https://www.ha.com",
         "published_at": "2026-10-16T07:00:00+00:00",
         "indicative_usd": 400000
-      }
-    ]
-  },
-  {
-    "group_id": "58e688ff6a75efdb",
-    "title": "1792 ‘half disme’ coin sells for $2.928 million at auction - WSB-TV",
-    "category_hint": "coins",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      2928000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-13T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "0e5f8cd919858ebe"
-    ],
-    "links": [
-      {
-        "candidate_id": "0e5f8cd919858ebe",
-        "title": "1792 ‘half disme’ coin sells for $2.928 million at auction - WSB-TV",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV2FQVzhqZlpHWUd5c0ltakR1S1lZQnpiYUFzQy1HSGdUWVZZa1gwZkRMNDFJdTJLS2lJTVpRRWhNMHV3Skd1ZkkwR29OZHFDTGVlaEg3bk5UZldTZldadFpEdEZpNkhtbWJMcTF5RzhCTFRKaVE2MG9ZVV9XbjB1RTItSHBfb2E2cHRLdlJRbzBxSFBTY0gwUUEtZWxIYktFcjRpaXRlNDV4c0FMTU45WNIBxAFBVV95cUxPYllhNktoSExESE1fdFNuOXNnUEhTOVpHT0tUMWpHN0QwLXNEME9waHhRZng4dWpIM2dWbVNOTkVfV3RlcXpMMTZNb0RHdE9DMW9pR2dKOHVMOGpsemdndnQzZGE0SWN6dk5qQk9BcWk3TnZkYTlhVVJid2xHdTZWNThNRzI2Q1VTdmk4Q1E1SjlMTmlWa0dBdDhwWUpfeVE2MlJnbDFMZ1lZM2ZRLVhlSjY1TTZUSlR2aDcyUHBSWk56RHJG?oc=5",
-        "publisher_name": "WSB-TV",
-        "publisher_url": "https://www.wsbtv.com",
-        "published_at": "2026-10-13T07:00:00+00:00",
-        "indicative_usd": 2928000
       }
     ]
   },

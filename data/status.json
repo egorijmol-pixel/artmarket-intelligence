@@ -1,7 +1,7 @@
 {
-  "last_attempt_utc": "2026-12-23T06:16:23.471972+00:00",
+  "last_attempt_utc": "2026-12-23T14:02:58.220096+00:00",
   "sources_checked": 10,
-  "sources_ok": 9,
+  "sources_ok": 10,
   "candidates_count": 500,
   "verified_automatic": 0,
   "checks": [
@@ -15,54 +15,55 @@
       "name": "Google News: collectible auction \"sells for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 33
+      "new_candidates": 34
     },
     {
       "name": "Google News: auction \"achieves\" \"$\"",
-      "status": "error",
-      "reason": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "articles_seen": 100,
+      "new_candidates": 21
     },
     {
       "name": "Google News: private sale art collectible \"million\"",
       "status": "ok",
-      "articles_seen": 76,
+      "articles_seen": 77,
       "new_candidates": 14
     },
     {
       "name": "Google News: vintage car auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 6
+      "new_candidates": 5
     },
     {
       "name": "Google News: rare coin auction \"sold\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 25
+      "new_candidates": 26
     },
     {
       "name": "Google News: jewelry diamond auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 18
+      "new_candidates": 17
     },
     {
       "name": "Google News: sports card collectible auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 13
+      "new_candidates": 12
     },
     {
       "name": "Google News: comic book auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 25
+      "new_candidates": 24
     },
     {
       "name": "Google News: watch auction \"sold for\" million",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 17
+      "new_candidates": 15
     }
   ],
   "notice": "RSS-публикации являются кандидатами, не подтверждёнными продажами."
