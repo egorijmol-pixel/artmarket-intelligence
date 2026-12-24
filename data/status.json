@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-12-24T06:24:21.142547+00:00",
+  "last_attempt_utc": "2026-12-24T18:57:20.210276+00:00",
   "sources_checked": 10,
   "sources_ok": 10,
   "candidates_count": 500,
@@ -9,19 +9,19 @@
       "name": "Google News: auction \"sold for\" \"million\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 5
+      "new_candidates": 4
     },
     {
       "name": "Google News: collectible auction \"sells for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 33
+      "new_candidates": 36
     },
     {
       "name": "Google News: auction \"achieves\" \"$\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 20
+      "new_candidates": 23
     },
     {
       "name": "Google News: private sale art collectible \"million\"",
@@ -51,7 +51,7 @@
       "name": "Google News: sports card collectible auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 12
+      "new_candidates": 13
     },
     {
       "name": "Google News: comic book auction \"sold for\"",
@@ -63,7 +63,7 @@
       "name": "Google News: watch auction \"sold for\" million",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 16
+      "new_candidates": 15
     }
   ],
   "notice": "RSS-публикации являются кандидатами, не подтверждёнными продажами."
