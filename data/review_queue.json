@@ -912,11 +912,11 @@
     ]
   },
   {
-    "group_id": "9889a3d465185ad3",
+    "group_id": "9dab5378cc25de67",
     "title": "Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction - Smithsonian Magazine",
     "category_hint": "other",
-    "articles": 13,
-    "publishers": 13,
+    "articles": 14,
+    "publishers": 14,
     "indicative_usd_values": [
       7200000
     ],
@@ -941,7 +941,8 @@
       "a0c807dd8436ad36",
       "c7063f3971c16d95",
       "21f555f04f1f0b7b",
-      "1f8c118f9d88e4e9"
+      "1f8c118f9d88e4e9",
+      "5c63154bb5850cfc"
     ],
     "links": [
       {
@@ -1059,6 +1060,15 @@
         "publisher_name": "Corsicana Daily Sun",
         "publisher_url": "https://www.corsicanadailysun.com",
         "published_at": "2026-12-09T17:12:25+00:00",
+        "indicative_usd": 7200000
+      },
+      {
+        "candidate_id": "5c63154bb5850cfc",
+        "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million - WGRZ",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU2RkQ2FnLUYzdWZ3NWc4eUtCTFpYVzhJVXBpclVld2xjZ2tDaWdDRlJsRDFzTWVFOFlqRG01UHBnTzdnU01VY29PWFI5bnJabk5kVldsaEN6Qm1QWlRxNlAydV9EQkVFM1BjUkhKY2I3MzE3ckxSbFQ2cG9Lel91azlVRGRpYTZsSm1hSFJsNEZFOHRkT082MFFvWXpJQXZIZl8wUHRxOWdrQXRpMTR3SnFqYUl0aWNLV0lrbzBPcTlHWVlMQkFySjJQdURyXzZNck13?oc=5",
+        "publisher_name": "WGRZ",
+        "publisher_url": "https://www.wgrz.com",
+        "published_at": "2026-12-09T08:00:00+00:00",
         "indicative_usd": 7200000
       }
     ]
@@ -4652,6 +4662,38 @@
         "publisher_url": "https://www.sothebys.com",
         "published_at": "2026-11-20T23:31:28+00:00",
         "indicative_usd": 1310000000
+      }
+    ]
+  },
+  {
+    "group_id": "969110ab28611528",
+    "title": "Ferrari Luce Chassis 0: The $40 Million New Car Auction Record, Explained - stupidDOPE",
+    "category_hint": "cars",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      40000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-23T23:32:34+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "a9c76fbb6ca5df76"
+    ],
+    "links": [
+      {
+        "candidate_id": "a9c76fbb6ca5df76",
+        "title": "Ferrari Luce Chassis 0: The $40 Million New Car Auction Record, Explained - stupidDOPE",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWm55VXJxSWdpQTZGNk41ZGxWcHkzeGw1cFFBUG1uYWs2WGxLdkxaRnVUM2lud1R4amcweFh2TVp2UnJZT3NNVVoxcmNVdE1fanBZU1hNYU5fSDBxZklBVU9YanJGVUd3UmZ4ZUE0akFianlER1hISDlUS25XUGJ4bGhVRnJRc0hYUEFEX1VTU29Uc1JELWEtZ0hXUmN6RWlsMHI5YW1CQTRzM0ZfWVRHclo3N25Jd3VSNFd1SEZKeGNvSUY2ODFjalE2TTdpZWs?oc=5",
+        "publisher_name": "stupidDOPE",
+        "publisher_url": "https://stupiddope.com",
+        "published_at": "2026-12-23T23:32:34+00:00",
+        "indicative_usd": 40000000
       }
     ]
   },
@@ -9872,70 +9914,6 @@
         "publisher_url": "https://www.today.com",
         "published_at": "2026-10-22T07:00:00+00:00",
         "indicative_usd": 34300000
-      }
-    ]
-  },
-  {
-    "group_id": "a02c213d2d3c861b",
-    "title": "Shohei Ohtani Market Continuing to Crash? 1/1 3-Logoman Collectible Sells for Much Less Than $1 Million - Men's Journal",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-19T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "81ef108683997459"
-    ],
-    "links": [
-      {
-        "candidate_id": "81ef108683997459",
-        "title": "Shohei Ohtani Market Continuing to Crash? 1/1 3-Logoman Collectible Sells for Much Less Than $1 Million - Men's Journal",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOWVIeFBoc1Vzd3YxYWc5ZDlfMVJDR1RYQXUxenZ2cE9NdUFQa3M0QTJ6VWJ4M1pMZXNQejZxUEdJcnkzcFFqaFhkTDA4YzhXVEdSRzJpYVNQSGlib3JkakNtMDFENlR3YW92ZXVMWXhpblh5bkg1MGNvaF9wX3gwUXVnQU9kaDhDSGJQUFdMOVVZMFZ6N0xpMUhEOFpZMGVnVWJHeG90dTVGY0dXdjAyYW9UdEc3V1ZxUnFyejVTQUJScExYLUdwQVdYcksyeEw0MjVYUHJiRnQ1UQ?oc=5",
-        "publisher_name": "Men's Journal",
-        "publisher_url": "https://www.mensjournal.com",
-        "published_at": "2026-10-19T07:00:00+00:00",
-        "indicative_usd": 1000000
-      }
-    ]
-  },
-  {
-    "group_id": "478572fe9a35509c",
-    "title": "Shohei Ohtani game-worn Dodgers jersey sells for record $2.05M - KTLA",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      2050000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-19T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "502228697cad1ae5"
-    ],
-    "links": [
-      {
-        "candidate_id": "502228697cad1ae5",
-        "title": "Shohei Ohtani game-worn Dodgers jersey sells for record $2.05M - KTLA",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXdicmRuVjFOVmVSR3J1RjBnV3h0SGtNLXkwLTRsSXVzZzJqNlVWV0Uta2ZaeXNseWh4MnNoSkNuRkNpanVCN1dqdmFCdEQxRTgxVnl5bm1OTUFTSE54T2pSUVNsMm82a0pIcVRKUTA3OTY3ZFlJRDlqVXZ5NTBQYV9UWmZkVFpmT1FF0gGQAUFVX3lxTE5HazJVblJzSGp4bWRwQzlEdWxpQzNzQmhKQzNYSWZub2tWR2I0Y0lGc1lUNTNmMVF2UmtNNThKZ1FwWjBkc2VubTY5NTNVTk9XMm1xTWxYXzNkUk16Q3RQWFZsMHprQldmbk4xZ09ycFRfWGJJNVJiQlR5b3VvQ0dibDN6d2hLSFMwYklxSWtlUQ?oc=5",
-        "publisher_name": "KTLA",
-        "publisher_url": "https://ktla.com",
-        "published_at": "2026-10-19T07:00:00+00:00",
-        "indicative_usd": 2050000
       }
     ]
   },
