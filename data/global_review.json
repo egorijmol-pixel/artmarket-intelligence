@@ -1,5 +1,30 @@
 [
   {
+    "id": "f0cf6afc5017a333a89c",
+    "house": "Christie's",
+    "country": "Global",
+    "domain": "christies.com",
+    "source_type": "house",
+    "category": "cars",
+    "title": "Gooding Christie's Sells First Ferrari 499P Modificata at Auction, Achieves over CHF 21 Million at Inaugural Geneva Sale - Christie's Press",
+    "publication_at": "2026-12-20T01:04:02+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZHh0Rmg3ZWc3OEt2Z2hBOGVwSnVaLXo0RlFXU0tnd3FrSG5YRUo0V1BrVTc4emExZm0xZXZnMXVVc3BqMjR5LXNhWHN3aUVMYTNRMC1KS3NSV003WEZCMTFyUW9YZmJubEE0NXJoLXRjTnV3VEpDX3dfZUx3YjlZTG5mRnJJTlNQZFFXcDRwSlFqWUZwcy1xLXY0RTVReFNNcG56aVB2THJrdVNReUxyWHZ4MjVwYUpZbmJVZW5POEVXY1ZTTmctR29WTE9uUk9BNUNOZl9VdVp4bXRfem1oZENlcDVwU3BGUlVGNw?oc=5",
+    "publisher_website": "https://press.christies.com",
+    "native_amount": 21000000,
+    "native_currency": "CHF",
+    "raw_price": "CHF 21 Million",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "4cf77c4f6ba3def17eea",
     "house": "Artinvestment",
     "country": "RU",
