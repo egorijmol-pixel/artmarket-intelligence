@@ -14,6 +14,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "e5d3954b18d7665b",
+    "title": "Exclusive | San Francisco sees massive spike in homes selling for $1M over ask as AI wealth surges in the city - New York Post",
+    "summary": "Exclusive | San Francisco sees massive spike in homes selling for $1M over ask as AI wealth surges in the city    New York Post",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2xzb2hVRnZ4OXQ3R3AzZGpVSGFHWnVmYjJocVdtSzhSb3YySlQwRUU4MmJlWE5KS2h3cEo1eWFRNEdBM21ueHNRMDZ1TUh2LWVkMEFsLUlwOHZ4YnB1bm1TVFM1WHdQWG55NEFQeTVNZ243ODZCSFRNMHdpSTdmOGZ4NkNtaEpJY0ZfeE1MZDFCNmtzMHNJaDNEVQ?oc=5",
+    "published_at": "2026-12-25T17:21:00+00:00",
+    "indicative_usd": 1000000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "New York Post",
+    "publisher_url": "https://nypost.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "b01725e89ba12ba1",
     "title": "Diane Keaton's personal belongings fetched $4.2 million across four auctions; her original Annie Hall scr - The Times of India",
     "summary": "Diane Keaton's personal belongings fetched $4.2 million across four auctions; her original Annie Hall scr    The Times of India",
@@ -1802,6 +1816,20 @@
     "source_name": "Google News: auction \"sold for\" \"million\"",
     "publisher_name": "South China Morning Post",
     "publisher_url": "https://www.scmp.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
+    "id": "22b2c370ba483b54",
+    "title": "Princess Diana’s ‘revenge dress’ sold at auction for a staggering $7.19 million | News - KWWL",
+    "summary": "Princess Diana’s ‘revenge dress’ sold at auction for a staggering $7.19 million | News    KWWL",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbGkxaUxaQmxsLUV5WGlCOEJQX3M4NnU2TnpOeHZXcUlnZlBFZ2l5RHVmR3FjOUJUWEdpMmFNZTRPY3FIM050b2hpa2RWOE55QlAxN2N5R3NvQ0RqR1pOMXhtWmNwdDRaa3Y3NVB3d2xaLXd4WVVEaTRFdnZ1NmF0YzVaUDh5VVYwS1JzODJ5QVJCYVBKUHJJS3lnaG9XeHFKVGcxaC1QUzNLX3lLY3lrNVVRZGZ3S3IzbWxUREFsMlNkclRhb1p2OURxR0xEQmxWMkU2SUtpZnJ0SmlNSWl6ZFljeHJUWHRVMGZidjRIbDY?oc=5",
+    "published_at": "2026-12-09T17:37:33+00:00",
+    "indicative_usd": 7190000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "KWWL",
+    "publisher_url": "https://www.kwwl.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
@@ -6914,32 +6942,6 @@
     "source_name": "Google News: sports card collectible auction \"sold for\"",
     "publisher_name": "24/7 Wall St.",
     "publisher_url": "https://247wallst.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "02c3f66cb4b78b17",
-    "title": "WrestleMania III Collectible Sells for Staggering $716,750 at Auction - Yahoo Sports",
-    "summary": "WrestleMania III Collectible Sells for Staggering $716,750 at Auction    Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFJiTmVhRlNlaTRjZDY5VWFQRVRyNUgyTVZSMGNnUWJ4ekdPcmFrVHNLWlBwXzdzcy1xTWh0Z0FIOGdSdGpsZjhZSm00RGVmOFgyeFV4ajRJZ3hqUWswZnVISU1yd1NPYTZ6YnFKb2t4SzVnTGk2VmF5YnBGbWJRZ05Calp5SmxuSTRMaWphZnl4MmQwQnBzNm9B?oc=5",
-    "published_at": "2026-10-25T07:00:00+00:00",
-    "indicative_usd": 716750,
-    "category_hint": "other",
-    "source_name": "Google News: collectible auction \"sells for\"",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "d0baa19fac766101",
-    "title": "Pokémon card collection found in attic sells for $2 million - WJAR",
-    "summary": "Pokémon card collection found in attic sells for $2 million    WJAR",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU3dqRFZoenNFUTZuZGFVSGIzaGNNdjk4X1M3cm1tODV3SW16ZDVNLVZNYjA4MjNrTm5pNXhRaXR2TmJHSXpxbFdWUlFEWm1XS2VEVDdrdWhVSHZKcnNZbGxablBJV0xfQWFJNmNQSVVtVEF5d3NCOTNQclJtbTkzN2RHcmtsenZhYk1HUlVBNXJ4YUptQlRMN0ttZHhDYy04SGsxYlY5bVdDTExNZ1AwdFA1eXRWcFFsWThr?oc=5",
-    "published_at": "2026-10-23T07:00:00+00:00",
-    "indicative_usd": 2000000,
-    "category_hint": "other",
-    "source_name": "Google News: auction \"sold for\" \"million\"",
-    "publisher_name": "WJAR",
-    "publisher_url": "https://turnto10.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }

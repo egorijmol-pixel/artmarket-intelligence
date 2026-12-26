@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-12-26T06:14:57.688961+00:00",
+  "last_attempt_utc": "2026-12-26T13:27:33.144929+00:00",
   "sources_checked": 10,
   "sources_ok": 10,
   "candidates_count": 500,
@@ -9,7 +9,7 @@
       "name": "Google News: auction \"sold for\" \"million\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 4
+      "new_candidates": 8
     },
     {
       "name": "Google News: collectible auction \"sells for\"",
@@ -45,19 +45,19 @@
       "name": "Google News: jewelry diamond auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 16
+      "new_candidates": 17
     },
     {
       "name": "Google News: sports card collectible auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 14
+      "new_candidates": 12
     },
     {
       "name": "Google News: comic book auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 24
+      "new_candidates": 26
     },
     {
       "name": "Google News: watch auction \"sold for\" million",
