@@ -231,10 +231,10 @@
     ]
   },
   {
-    "group_id": "f6dce44a5b4cec06",
+    "group_id": "b9259405de50889e",
     "title": "She Bought a Famous Gown at a Charity Auction in 1998 and Kept It in Storage. Princess Diana’s “Revenge Dress” Just Sold for $7.2 Million, and Medicaid Wants Her Closet Appraised - Yahoo Finance",
     "category_hint": "other",
-    "articles": 24,
+    "articles": 25,
     "publishers": 24,
     "indicative_usd_values": [
       7000000,
@@ -256,6 +256,7 @@
       "4f55052f8d4a47b6",
       "2b6b94ea0d26c61b",
       "9f36f986b9719d2b",
+      "2f189deffd772792",
       "47443a5d64d0106b",
       "2da9fa75d821c625",
       "fa3cfc487776a3c1",
@@ -320,6 +321,15 @@
         "publisher_name": "eia.media",
         "publisher_url": "https://eia.media",
         "published_at": "2026-12-15T18:07:15+00:00",
+        "indicative_usd": 7200000
+      },
+      {
+        "candidate_id": "2f189deffd772792",
+        "title": "Princess Diana's Revenge Dress Auction Sold for $7.2 Million · EIA - eia.media",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVk5DWTBoU1pzeFVJMlVrcm16YTUtYzhISFFadUx2OGVNSEx4eVdGc2dEV1c5QVZHcDJlci0yN1hEaVNZSF83N3JSNzl0RkEwVnhRRmpCRlRuMTlhbVotTmpLZm1XakVMSWlzbDJCQ2JrMEZ4Z0JQTkVmUl9VdFBjWi1jYkVaWVBIWlRZQmtUWEl4cnVYUS13NjhKNA?oc=5",
+        "publisher_name": "eia.media",
+        "publisher_url": "https://eia.media",
+        "published_at": "2026-12-15T08:00:00+00:00",
         "indicative_usd": 7200000
       },
       {
@@ -447,15 +457,6 @@
         "publisher_url": "https://www.kwwl.com",
         "published_at": "2026-12-09T17:37:33+00:00",
         "indicative_usd": 7190000
-      },
-      {
-        "candidate_id": "fb7ce182a8263335",
-        "title": "Princess Diana's 'revenge dress' sells for staggering $7.196M US at auction - CBC",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0lyQ1EzVklzSlNtV3RTS05zRmRJYVc5RzQtZ3ZTRHd1dE9PSVZ3QW1DanVLQ0FJN3A3SUpFaDRNSkZFTGRzckJBenJEdS1kaVlnbEowQlhkbG9KSkpFTEtpSFp3S3N3UjFHODdUdG43Q3Jyc1ZRMXIyOHFhNHRIYUluR2RCNHc?oc=5",
-        "publisher_name": "CBC",
-        "publisher_url": "https://www.cbc.ca",
-        "published_at": "2026-12-09T17:23:53+00:00",
-        "indicative_usd": 7196000
       }
     ]
   },
@@ -4299,6 +4300,48 @@
     ]
   },
   {
+    "group_id": "1245cecc2d804211",
+    "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record - CNBC",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 1,
+    "indicative_usd_values": [
+      7200000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-10T04:38:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "00ce3589b941737d",
+      "a7ebebe029b36c3b"
+    ],
+    "links": [
+      {
+        "candidate_id": "00ce3589b941737d",
+        "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDBPS1Z0WVkwd2lVMjFKUGtTY19iU0M3blh6dUNpN2QtSnYxTDYyTGhQZWFRdEtOLWpmTHpxVVlCbXp3dUkxZFBpRGdjYkNFdV9Hd01YbkFXOTZwNzY4aDdBM3NHcS1PT3FISnlQRmRvUVhLRkpNMk5WMHBUTDZJeTlhOGRzRmfSAYwBQVVfeXFMTUVfbXFKcDB2MU11bXcwMTdOcXJvc1o5Y3hGV1FyWmJ1bU83YjMyWkhOT0ZBQ1J1UEFYVmdzRTRQWUZxWVRLdUxkUDdCR1BSSWxjbFY1Tm1lWEloc3Azdm1iUEx0MHM2NExaaDMycHJzWmE5blQwYzZBcWIyODhBMGJjZkpVek84RW5wWFI?oc=5",
+        "publisher_name": "CNBC",
+        "publisher_url": "https://www.cnbc.com",
+        "published_at": "2026-12-10T04:38:00+00:00",
+        "indicative_usd": 7200000
+      },
+      {
+        "candidate_id": "a7ebebe029b36c3b",
+        "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDBPS1Z0WVkwd2lVMjFKUGtTY19iU0M3blh6dUNpN2QtSnYxTDYyTGhQZWFRdEtOLWpmTHpxVVlCbXp3dUkxZFBpRGdjYkNFdV9Hd01YbkFXOTZwNzY4aDdBM3NHcS1PT3FISnlQRmRvUVhLRkpNMk5WMHBUTDZJeTlhOGRzRmc?oc=5",
+        "publisher_name": "CNBC",
+        "publisher_url": "https://www.cnbc.com",
+        "published_at": "2026-12-09T08:00:00+00:00",
+        "indicative_usd": 7200000
+      }
+    ]
+  },
+  {
     "group_id": "e615e28482b1980a",
     "title": "Breaking News: Princess Diana’s “revenge dress” sold at auction for $5.8 million, setting a record for the most expensive dress ever sold. The buyer was not disclosed. https://nyti.ms/4Box3mw - Facebook",
     "category_hint": "books",
@@ -5795,38 +5838,6 @@
         "publisher_url": "https://menafn.com",
         "published_at": "2026-12-10T07:13:21+00:00",
         "indicative_usd": 7800000
-      }
-    ]
-  },
-  {
-    "group_id": "8d3bf3c38d2dbc57",
-    "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record - CNBC",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      7200000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-10T04:38:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "00ce3589b941737d"
-    ],
-    "links": [
-      {
-        "candidate_id": "00ce3589b941737d",
-        "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDBPS1Z0WVkwd2lVMjFKUGtTY19iU0M3blh6dUNpN2QtSnYxTDYyTGhQZWFRdEtOLWpmTHpxVVlCbXp3dUkxZFBpRGdjYkNFdV9Hd01YbkFXOTZwNzY4aDdBM3NHcS1PT3FISnlQRmRvUVhLRkpNMk5WMHBUTDZJeTlhOGRzRmfSAYwBQVVfeXFMTUVfbXFKcDB2MU11bXcwMTdOcXJvc1o5Y3hGV1FyWmJ1bU83YjMyWkhOT0ZBQ1J1UEFYVmdzRTRQWUZxWVRLdUxkUDdCR1BSSWxjbFY1Tm1lWEloc3Azdm1iUEx0MHM2NExaaDMycHJzWmE5blQwYzZBcWIyODhBMGJjZkpVek84RW5wWFI?oc=5",
-        "publisher_name": "CNBC",
-        "publisher_url": "https://www.cnbc.com",
-        "published_at": "2026-12-10T04:38:00+00:00",
-        "indicative_usd": 7200000
       }
     ]
   },
@@ -9831,70 +9842,6 @@
         "publisher_url": "https://www.sunjournal.com",
         "published_at": "2026-10-26T07:00:00+00:00",
         "indicative_usd": 1100000
-      }
-    ]
-  },
-  {
-    "group_id": "fa0a89934c7ccdb7",
-    "title": "WrestleMania III Collectible Sells for Staggering $716,750 at Auction - Athlon Sports",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      716750
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-25T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "8ce1c72d9c545fa5"
-    ],
-    "links": [
-      {
-        "candidate_id": "8ce1c72d9c545fa5",
-        "title": "WrestleMania III Collectible Sells for Staggering $716,750 at Auction - Athlon Sports",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRXJPMzd1ekgxTnpSM3FCYjhFcnM2dFI3MWVMbDdyMnFrR2Fhc0pVZElaTk9jRGpFUGZWbHF2RUdROGtEWURONXh3bWpHS1QwNnMyY2JYZXhHS0xpeUNSVXU1MHhKSnhzRVpiTktzQ1I1dXZRSmlJdTE1UW53Nm9xSnVEcU9jR0pKVkR3RUoyNk9jZVltOUp6d2hxbWdFUjNPeFhfQw?oc=5",
-        "publisher_name": "Athlon Sports",
-        "publisher_url": "https://athlonsports.com",
-        "published_at": "2026-10-25T07:00:00+00:00",
-        "indicative_usd": 716750
-      }
-    ]
-  },
-  {
-    "group_id": "90dc9d2241c07bcb",
-    "title": "A Rookie NBA Card Sold for $8.04 Million. A Collector's Windfall May Never Add a Dollar to His Social Security Earnings - 24/7 Wall St.",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      8040000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-25T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "256304c62f417c19"
-    ],
-    "links": [
-      {
-        "candidate_id": "256304c62f417c19",
-        "title": "A Rookie NBA Card Sold for $8.04 Million. A Collector's Windfall May Never Add a Dollar to His Social Security Earnings - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYlRpUGdTdEREMVRsM2xMdEp3QWxJUE9FUndaelN0N3RXSnFFandFZkNEeDM3YlRaOE03TERwU0VzRjBXQWQ3bkgtam0wU05SbTJaclY5OUN4YW1uTmpybEtKNF9iQkNMODZSTC1tUXJOMW4tWGEwN0dORTV5d2NPeUJGaTNmWGZTUlhKSHdIdVZvbjNRTjhPYkpLWGxGa1NQUE0zT2VXMU1DcElfeHVtZUxiOWVsbXRrSjZkZXZQcjZDZzVyemtoczZfcUxHS0gyRll2SVd0cDdzTXNEd2U5NVpTWVNOU01Xd1V1bGZLTFhpeXN2S0FRQ1MxUjVZdG9FQ1hvV04wQTRHNUFSMHpSQw?oc=5",
-        "publisher_name": "24/7 Wall St.",
-        "publisher_url": "https://247wallst.com",
-        "published_at": "2026-10-25T07:00:00+00:00",
-        "indicative_usd": 8040000
       }
     ]
   },

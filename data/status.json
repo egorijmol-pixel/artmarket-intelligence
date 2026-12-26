@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2026-12-26T13:27:33.144929+00:00",
+  "last_attempt_utc": "2026-12-26T22:04:32.745332+00:00",
   "sources_checked": 10,
   "sources_ok": 10,
   "candidates_count": 500,
@@ -51,13 +51,13 @@
       "name": "Google News: sports card collectible auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 12
+      "new_candidates": 13
     },
     {
       "name": "Google News: comic book auction \"sold for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 26
+      "new_candidates": 25
     },
     {
       "name": "Google News: watch auction \"sold for\" million",
