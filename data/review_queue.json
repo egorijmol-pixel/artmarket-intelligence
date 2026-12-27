@@ -3911,6 +3911,48 @@
     ]
   },
   {
+    "group_id": "13de78c913480a50",
+    "title": "Steve McQueen's Ferrari NART Spider Just Sold For $18.9 Million - Motor1.com",
+    "category_hint": "cars",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      18900000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-11-23T08:27:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "8d18d709627f2c40",
+      "52f7ebb7c9b41164"
+    ],
+    "links": [
+      {
+        "candidate_id": "8d18d709627f2c40",
+        "title": "Steve McQueen's Ferrari NART Spider Just Sold For $18.9 Million - Motor1.com",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvM0I5aUt3ZVdWLVdwaFkyVXhENzdWTTBVQ05md2l2bFVDTk9rLWs1VHU2dlpHam14RXZqenJTNTRZa0M4UVhxZXIzRERDbU1xdC1oUllmd29Ra0RMeFBOODlRcktKRTBVN01DLU9TVlRBbE1WRzBPXw?oc=5",
+        "publisher_name": "Motor1.com",
+        "publisher_url": "https://www.motor1.com",
+        "published_at": "2026-11-23T08:27:00+00:00",
+        "indicative_usd": 18900000
+      },
+      {
+        "candidate_id": "52f7ebb7c9b41164",
+        "title": "Steve McQueen’s Ferrari NART Spider Sells for $18.9M - Hagerty",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY0lBU1ZZRFBENmFPNzgtdVUxQXdNSFlETEppY19mcnNvZnIxZnVtT3J5bU9nMXpVek9JTEZoSThSa2pha2lQMk5mbjg4SlFZVW9pSUp4WXF5cFZEcW5VUEJ1eVdmMFFhZXF2NTV3bUJsZDV3eU9fRU5IQ0drb2JSZ0hoNlJ0MGRPX1JEaVFJaGpTZVE5b2xZbDNIaWFsamw5UFJScC1fdGwzd1Vsa05WSzFZUzJlNkNjZ0Rwclh2UVNVRkw5bktZ?oc=5",
+        "publisher_name": "Hagerty",
+        "publisher_url": "https://www.hagerty.com",
+        "published_at": "2026-11-21T08:00:00+00:00",
+        "indicative_usd": 18900000
+      }
+    ]
+  },
+  {
     "group_id": "7485a9c381b2d070",
     "title": "Georgia O’Keeffe Painting Found Hidden in Apartment Closet After Decades Sells for $4.8M at Auction - People.com",
     "category_hint": "art",
@@ -4686,6 +4728,38 @@
         "publisher_url": "https://timesofindia.indiatimes.com",
         "published_at": "2026-12-25T04:07:00+00:00",
         "indicative_usd": 4200000
+      }
+    ]
+  },
+  {
+    "group_id": "d407b519edb2ead8",
+    "title": "Why a 2004 Trading Card of Isiah Thomas Just Sold for $330,620 - Yahoo Sports",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      330620
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-24T12:01:27+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "15ce07a7c05f4a1a"
+    ],
+    "links": [
+      {
+        "candidate_id": "15ce07a7c05f4a1a",
+        "title": "Why a 2004 Trading Card of Isiah Thomas Just Sold for $330,620 - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbGRXOUl0WTJ1alZZdHpKNW9zeEQxa1FsaEJab3ZYV1JZOW1lb1Mxel94emZ4aUlqSTNNUnhqUHlDc08yNFFuQUZJMmtFZFFBcE9DVDFNRERJTkIxTmd6b25UeVNwZldEaDg1ME5QWG5Db0wzWTdjS3k4Wll6S3ItUTdWVmw2ZFVVRW9QaGVWcElmRkE?oc=5",
+        "publisher_name": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "published_at": "2026-12-24T12:01:27+00:00",
+        "indicative_usd": 330620
       }
     ]
   },
@@ -7250,38 +7324,6 @@
     ]
   },
   {
-    "group_id": "29fb355e47ea34ad",
-    "title": "Steve McQueen's Ferrari NART Spider Just Sold For $18.9 Million - Motor1.com",
-    "category_hint": "cars",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      18900000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-11-23T08:27:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "8d18d709627f2c40"
-    ],
-    "links": [
-      {
-        "candidate_id": "8d18d709627f2c40",
-        "title": "Steve McQueen's Ferrari NART Spider Just Sold For $18.9 Million - Motor1.com",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvM0I5aUt3ZVdWLVdwaFkyVXhENzdWTTBVQ05md2l2bFVDTk9rLWs1VHU2dlpHam14RXZqenJTNTRZa0M4UVhxZXIzRERDbU1xdC1oUllmd29Ra0RMeFBOODlRcktKRTBVN01DLU9TVlRBbE1WRzBPXw?oc=5",
-        "publisher_name": "Motor1.com",
-        "publisher_url": "https://www.motor1.com",
-        "published_at": "2026-11-23T08:27:00+00:00",
-        "indicative_usd": 18900000
-      }
-    ]
-  },
-  {
     "group_id": "a2a51ed8bcd96d51",
     "title": "Christie’s New York Achieves More Than $1 Billion In Six Days of Cross-Category Sales - Christie's Press",
     "category_hint": "other",
@@ -9778,70 +9820,6 @@
         "publisher_url": "https://www.bizjournals.com",
         "published_at": "2026-10-26T07:00:00+00:00",
         "indicative_usd": 28200000
-      }
-    ]
-  },
-  {
-    "group_id": "09d9856bbc08bbea",
-    "title": "Over A Year After a Michael Jordan-Kobe Bryant Autograph Collectible Sold For $12.9 Million, a LeBron James-MJ Card Has Come Up Incredibly Short - Men's Journal",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      12900000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-26T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "c800c3978b0f516f"
-    ],
-    "links": [
-      {
-        "candidate_id": "c800c3978b0f516f",
-        "title": "Over A Year After a Michael Jordan-Kobe Bryant Autograph Collectible Sold For $12.9 Million, a LeBron James-MJ Card Has Come Up Incredibly Short - Men's Journal",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlJBamRuZzhmYXJCYkl0MDE2T2lfMFF1NHRSc2JfYkxiSEZFdHRlZXRHZjhoMmVpSExLZ0ZWT3pvVEhBQ2tsSEFrbkFtUDJYUHFyMm1HUGRrOTBQUl9NUXIyQjF3X3l3X0pTb2xFbHQyNnhWOUl3aVBDeDh2bGl0VWtsRDlTTnBNSEgtX0JZNEdtZjllZ1ZxMQ?oc=5",
-        "publisher_name": "Men's Journal",
-        "publisher_url": "https://www.mensjournal.com",
-        "published_at": "2026-10-26T07:00:00+00:00",
-        "indicative_usd": 12900000
-      }
-    ]
-  },
-  {
-    "group_id": "554d1d58c135d745",
-    "title": "Former Lisbon lettuce grower Springworks Farm sold for $1.1 million at auction - Sun Journal",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1100000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-26T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "0e1b0457bdeaca47"
-    ],
-    "links": [
-      {
-        "candidate_id": "0e1b0457bdeaca47",
-        "title": "Former Lisbon lettuce grower Springworks Farm sold for $1.1 million at auction - Sun Journal",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYlZvYl9YQVNNSElXMmtyTS12WER5T2NfQzhKSjF6eGJSQVNhenlYV0dCeWNMRDZqd2lwR0RhV2dCLVAwUmNIejVWNzltQjBrb19JS2lGTHYyTWlqcjEyZkpfeXg0ZDZ5Z0JQbzVZdGJ2RWZzdlBSNHRhVTJaXzZMU2p0cm1Pc1I0Z3Z3X2FqYTJCVnM1RzVRNlN6ZldDc3hsemliLTk2ZU9iXzhBbi0tY2ZJT1NnWlU?oc=5",
-        "publisher_name": "Sun Journal",
-        "publisher_url": "https://www.sunjournal.com",
-        "published_at": "2026-10-26T07:00:00+00:00",
-        "indicative_usd": 1100000
       }
     ]
   },
