@@ -1,8 +1,8 @@
 {
-  "checked_utc": "2026-12-27T13:39:51.940530+00:00",
+  "checked_utc": "2026-12-27T22:28:56.624583+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
-  "sources_ok": 7,
+  "sources_ok": 8,
   "new_rss_candidates": 77,
   "total_rss_review_leads": 104,
   "confirmed_sales_added": 0,
@@ -38,8 +38,10 @@
     },
     {
       "source": "Stack's Bowers",
-      "status": "error",
-      "reason": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "rss_articles_seen": 100,
+      "new_candidates": 0,
+      "previously_known": 2
     },
     {
       "source": "Christie's",
