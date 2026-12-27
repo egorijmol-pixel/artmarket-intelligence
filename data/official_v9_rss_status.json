@@ -1,9 +1,9 @@
 {
-  "checked_utc": "2026-12-27T06:01:54.943082+00:00",
+  "checked_utc": "2026-12-27T13:39:51.940530+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
-  "sources_ok": 4,
-  "new_rss_candidates": 36,
+  "sources_ok": 7,
+  "new_rss_candidates": 77,
   "total_rss_review_leads": 104,
   "confirmed_sales_added": 0,
   "minimum_sale_price_usd": 300000,
@@ -17,14 +17,23 @@
   "checks": [
     {
       "source": "Heritage Auctions",
-      "status": "error",
-      "reason": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "rss_articles_seen": 100,
+      "new_candidates": 23,
+      "previously_known": 1
     },
     {
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 31,
+      "new_candidates": 27,
+      "previously_known": 4
+    },
+    {
+      "source": "Stack's Bowers",
+      "status": "ok",
+      "rss_articles_seen": 100,
+      "new_candidates": 9,
       "previously_known": 0
     },
     {
@@ -33,14 +42,11 @@
       "reason": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Stack's Bowers",
-      "status": "error",
-      "reason": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "source": "Christie's",
-      "status": "error",
-      "reason": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "rss_articles_seen": 100,
+      "new_candidates": 13,
+      "previously_known": 0
     },
     {
       "source": "Sotheby's",
