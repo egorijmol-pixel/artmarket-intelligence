@@ -876,6 +876,32 @@
     ]
   },
   {
+    "id": "7c5c2f226b74cee0d009",
+    "house": "Christie's",
+    "country": "Global",
+    "domain": "christies.com",
+    "source_type": "house",
+    "category": "art",
+    "title": "Marhala: Highlights of the Dalloul Collection: 99% SOLD BY VALUE / 96% SOLD BY LOT AT CHRISTIE’S LONDON ACHIEVING £3,064,320 / US$3,759,921 - Christie's Press",
+    "publication_at": "2023-11-10T08:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XTEF4VkRiOFZ3TmRoemdwdnB6azZKSW1PUkMyOWExYi1HdlcwQy1xbDk4clhwNHJ2RWNJSWp3UE1RUldOM1VQSEFHd0wwV2hSMldzRDFUeEZpQWNUZ1ViTG1aYmpyRFMwXzhGU00xanBGeVMtd3Y1YjVOQWs2LUE?oc=5",
+    "publisher_website": "https://press.christies.com",
+    "native_amount": 3064320,
+    "native_currency": "GBP",
+    "raw_price": "£3,064,320",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "В заголовке несколько сумм: проверить стоимость именно лота",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "101fa98c6cb10fe4b3f6",
     "house": "Woolley & Wallis",
     "country": "GB",
