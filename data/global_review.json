@@ -1437,6 +1437,31 @@
     ]
   },
   {
+    "id": "72fa712792932c22dcb3",
+    "house": "Woolley & Wallis",
+    "country": "GB",
+    "domain": "woolleyandwallis.co.uk",
+    "source_type": "house",
+    "category": "art",
+    "title": "The Judith Howard Collection sold at auction for over £300,000 - Woolley & Wallis Salisbury",
+    "publication_at": "2020-02-05T08:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mTHYwOUNZLVE3OFJFYTV3LUFOZzV4SnpQMXRWa09qZ3lYYjM2TG45Q3A4dXpQNXpabW9qazFDaEdPMGhjSUVyT0tHQnJPckJOeVQ4eVNnNlc1bjhHQ1ZnSnI3U3N4S19rUEFQMnJKdjNaRHhfMnNNM2x2VFFuQlE?oc=5",
+    "publisher_website": "https://www.woolleyandwallis.co.uk",
+    "native_amount": 300000,
+    "native_currency": "GBP",
+    "raw_price": "£300,000",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "c618c09d80caeaa8114e",
     "house": "Dorotheum",
     "country": "AT",
