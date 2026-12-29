@@ -1,9 +1,9 @@
 {
-  "checked_utc": "2026-12-28T22:44:09.005547+00:00",
+  "checked_utc": "2026-12-29T07:26:07.313676+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
   "sources_ok": 8,
-  "new_rss_candidates": 78,
+  "new_rss_candidates": 77,
   "total_rss_review_leads": 104,
   "confirmed_sales_added": 0,
   "minimum_sale_price_usd": 300000,
@@ -26,7 +26,7 @@
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 28,
+      "new_candidates": 29,
       "previously_known": 4
     },
     {
@@ -47,7 +47,7 @@
       "source": "Christie's",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 13,
+      "new_candidates": 11,
       "previously_known": 0
     },
     {
