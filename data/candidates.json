@@ -2646,6 +2646,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "d7e4107ba2ded501",
+    "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - ABC7 Chicago",
+    "summary": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record    ABC7 Chicago",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUjZLTVY5NFBuUVlKNV9seGd0RENMLW1TTDd4VzczWDNrbjBTUXhLZDd3eTBDejJENEpyWC1mci1ySVBDTk1Kc0J1SHE2M3ZZVENqZTN1M2otVnFaZWNxWlNkbUUyeVAwdzdPeHFDSG1oQUl6QVpmZmJ6SW5NQlV6X0RyYnRDdDE0T0VHQWNRMEoxN0FnSFJVSXhiMDU4WF9meDJLZTBQc2llYk82TTNuSG52ODFWcDc0eFVad2hn?oc=5",
+    "published_at": "2026-12-08T08:00:00+00:00",
+    "indicative_usd": 13300000,
+    "category_hint": "other",
+    "source_name": "Google News: collectible auction \"sells for\"",
+    "publisher_name": "ABC7 Chicago",
+    "publisher_url": "https://abc7chicago.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "cd5d52fb164c93ee",
     "title": "Michael Jordan ‘Sports Illustrated’ Cover Sells for $561K as Old Issues Become Collectibles - Yahoo Sports",
     "summary": "Michael Jordan ‘Sports Illustrated’ Cover Sells for $561K as Old Issues Become Collectibles    Yahoo Sports",
@@ -6928,20 +6942,6 @@
     "source_name": "Google News: auction \"sold for\" \"million\"",
     "publisher_name": "KEYE",
     "publisher_url": "https://cbsaustin.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "49632ea72ad42e13",
-    "title": "Rare Nanotyrannus skeleton sells for $47.3m at New York auction - AOL.com",
-    "summary": "Rare Nanotyrannus skeleton sells for $47.3m at New York auction    AOL.com",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVNhV0xoWjRVcTZ3RE1xNHBuX0hsQzVIR183clcxM25ILUpxQU9vV1FuMjdtZU9uemlUYmVhMGlOWkNNdzB2ZVhpZy1OUGF3YVRBM0ZpbGNkSTFxbi10RHhuMVFGV01hTDdUcEQ1N2JTcW5SbDRYSlFoMlBJZjNpMGJrNWpDQQ?oc=5",
-    "published_at": "2026-10-27T07:00:00+00:00",
-    "indicative_usd": 47300000,
-    "category_hint": "other",
-    "source_name": "Google News: collectible auction \"sells for\"",
-    "publisher_name": "AOL.com",
-    "publisher_url": "https://www.aol.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }

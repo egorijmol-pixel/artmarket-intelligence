@@ -1978,6 +1978,89 @@
     ]
   },
   {
+    "group_id": "6a93cd45b94fb06e",
+    "title": "Over 40 years after ‘Thriller’, why Michael Jackson’s iconic jacket sold for $13 million - The Indian Express",
+    "category_hint": "other",
+    "articles": 6,
+    "publishers": 5,
+    "indicative_usd_values": [
+      13000000,
+      13300000
+    ],
+    "amount_variation_pct": 2.3,
+    "last_publication_at": "2026-12-13T10:52:44+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "d6360275e1f39a5d",
+      "705c22148aef4571",
+      "286ba61e142c2077",
+      "d7e4107ba2ded501",
+      "ea5e719b4ba81f5e",
+      "4bccfdb868a46485"
+    ],
+    "links": [
+      {
+        "candidate_id": "d6360275e1f39a5d",
+        "title": "Over 40 years after ‘Thriller’, why Michael Jackson’s iconic jacket sold for $13 million - The Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTFoVm16Zk5XeWJhTlVfTFMxcHg5T25uLXVIV3NfS05hTzUtenpyLUdFQVpjaW9nN2FFZ3dhUy1rcHY5TW1aRG0wT3hxMFN3V3BINjZFTWI4Z0E0aGVJWW5PU2NNTTVNZE9mV2lIdTNkVXkzUEpWR1RJSkNjazVmWGg1UGhLbFFXTGNCQlpvVnBOd0dYdVkxanZLbVBHaERJWFVNNWhhTUljRkNySGRUY0RjOUx4Q0c00gG_AUFVX3lxTE9JVll5ZnpCSFZOSUtyN3c3QV9JYzRRUXZoOEs4UXVRRXBuOUEyYnFCNnBIVFhscmxHUFhqZXkwblBnV2VsZEw1LWxBVnBtUU9QT3hGNHVZRk8zaldCOTVfQTIwSTN4Z243dk9sWHladUpaZXYtUVdXdnRpejM2Z2JQR0FWM2tiTXV4dWZRTjJYNGZub1dPM2VMQUVwRTNQNWxXSjhvNjNNNGRkX283eUIxdnQzOGFlYWZ6dF9SVTVr?oc=5",
+        "publisher_name": "The Indian Express",
+        "publisher_url": "https://indianexpress.com",
+        "published_at": "2026-12-13T10:52:44+00:00",
+        "indicative_usd": 13000000
+      },
+      {
+        "candidate_id": "705c22148aef4571",
+        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - ABC7 Los Angeles",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnVIaURXTnN5TDBSNXN0YnBnT0xjUllaeHV1QXBXcjl3QmNlUVdFNUhudnpNMWRmYUZCV2ZKOGpTak5ReHdGUWo0NWZkLUhVWkJBUDBfUkx5aTlUOEh2VGMwMHlWSVlBMmZQdzkwTG1uX1oyTTJKYjhuUThZSXBJUGl5RTBadFNINjhSdk9aY1RFQk50NnJRaENJd0xGeThYRkd4MVUyM3JsZmVvbW9yUVVXMWs?oc=5",
+        "publisher_name": "ABC7 Los Angeles",
+        "publisher_url": "https://abc7.com",
+        "published_at": "2026-12-08T17:32:27+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "286ba61e142c2077",
+        "title": "Michael Jackson's iconic 'Thriller' jacket sells for record-breaking $13.3 million - Pulse Ghana",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjgzSTg1VURSU20xS2h2MVIxY3BBdU9KNmRIV2RCWkhEUkVOSmRUYW8tZjJDX3BXLXc3Mjhxdnh3cXIybGZrM19GRkxFa2p5X3hiUU9EclZINjNmd1I4bVFCVjNUWFZhZTJ4N1NIem1BZEwxa1VuOHhzdWt3Y21lbFR2RVF4Z1NfRFM3ZXFHTHhjbnV1SkJzOVBHSnZ5NlFLQmZrZVhhZDYwSjB3?oc=5",
+        "publisher_name": "Pulse Ghana",
+        "publisher_url": "https://www.pulse.com.gh",
+        "published_at": "2026-12-08T11:56:46+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "d7e4107ba2ded501",
+        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - ABC7 Chicago",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUjZLTVY5NFBuUVlKNV9seGd0RENMLW1TTDd4VzczWDNrbjBTUXhLZDd3eTBDejJENEpyWC1mci1ySVBDTk1Kc0J1SHE2M3ZZVENqZTN1M2otVnFaZWNxWlNkbUUyeVAwdzdPeHFDSG1oQUl6QVpmZmJ6SW5NQlV6X0RyYnRDdDE0T0VHQWNRMEoxN0FnSFJVSXhiMDU4WF9meDJLZTBQc2llYk82TTNuSG52ODFWcDc0eFVad2hn?oc=5",
+        "publisher_name": "ABC7 Chicago",
+        "publisher_url": "https://abc7chicago.com",
+        "published_at": "2026-12-08T08:00:00+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "ea5e719b4ba81f5e",
+        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1E3WjdZLThJRXBnQ3E4Vkt1NGptX19mNGY3T3dsQjFZb0ozVk9vaWtKRWtPbFZnYmJkdnA0ZWE1ZkRDQWhzVV81OTNtdkNPUU96aHdxSDdhZ3BNek1RUXVtZ3BPWGx6R196cVctakV0NU5WSzJpdjZ1Wkd0dXpOY2NXOEswZWtZamtzRGpMVndDbU5T?oc=5",
+        "publisher_name": "CNN",
+        "publisher_url": "https://edition.cnn.com",
+        "published_at": "2026-12-07T16:26:22+00:00",
+        "indicative_usd": 13300000
+      },
+      {
+        "candidate_id": "4bccfdb868a46485",
+        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzhmQ3pHYVNEUHh5ZW8xVWp2bWhpVW5nbkJFWUJjLVRlb3BBNTVOc0dFRUpDN2FkX3k1d3VhT3laS25IZXZsd2RUX1VORzBUbm9iOS1FR09XZVEyTU02NmhPaUllNEF4VnFLQzRnUmZPZzZicHZSdU5ZeGc2LXVoZWhMbkFfeW1od3YycXZXQQ?oc=5",
+        "publisher_name": "CNN",
+        "publisher_url": "https://www.cnn.com",
+        "published_at": "2026-12-07T16:26:22+00:00",
+        "indicative_usd": 13300000
+      }
+    ]
+  },
+  {
     "group_id": "d6ba6c80327375e4",
     "title": "Princess Diana’s “Revenge Dress” Sells for a Record $7.2 Million at Sotheby’s New York - Haute Living",
     "category_hint": "other",
@@ -2138,79 +2221,6 @@
         "publisher_url": "https://apnews.com",
         "published_at": "2026-11-17T08:00:00+00:00",
         "indicative_usd": 4800000
-      }
-    ]
-  },
-  {
-    "group_id": "8bcb7ef0687eff66",
-    "title": "Over 40 years after ‘Thriller’, why Michael Jackson’s iconic jacket sold for $13 million - The Indian Express",
-    "category_hint": "other",
-    "articles": 5,
-    "publishers": 4,
-    "indicative_usd_values": [
-      13000000,
-      13300000
-    ],
-    "amount_variation_pct": 2.3,
-    "last_publication_at": "2026-12-13T10:52:44+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "d6360275e1f39a5d",
-      "705c22148aef4571",
-      "286ba61e142c2077",
-      "ea5e719b4ba81f5e",
-      "4bccfdb868a46485"
-    ],
-    "links": [
-      {
-        "candidate_id": "d6360275e1f39a5d",
-        "title": "Over 40 years after ‘Thriller’, why Michael Jackson’s iconic jacket sold for $13 million - The Indian Express",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZTFoVm16Zk5XeWJhTlVfTFMxcHg5T25uLXVIV3NfS05hTzUtenpyLUdFQVpjaW9nN2FFZ3dhUy1rcHY5TW1aRG0wT3hxMFN3V3BINjZFTWI4Z0E0aGVJWW5PU2NNTTVNZE9mV2lIdTNkVXkzUEpWR1RJSkNjazVmWGg1UGhLbFFXTGNCQlpvVnBOd0dYdVkxanZLbVBHaERJWFVNNWhhTUljRkNySGRUY0RjOUx4Q0c00gG_AUFVX3lxTE9JVll5ZnpCSFZOSUtyN3c3QV9JYzRRUXZoOEs4UXVRRXBuOUEyYnFCNnBIVFhscmxHUFhqZXkwblBnV2VsZEw1LWxBVnBtUU9QT3hGNHVZRk8zaldCOTVfQTIwSTN4Z243dk9sWHladUpaZXYtUVdXdnRpejM2Z2JQR0FWM2tiTXV4dWZRTjJYNGZub1dPM2VMQUVwRTNQNWxXSjhvNjNNNGRkX283eUIxdnQzOGFlYWZ6dF9SVTVr?oc=5",
-        "publisher_name": "The Indian Express",
-        "publisher_url": "https://indianexpress.com",
-        "published_at": "2026-12-13T10:52:44+00:00",
-        "indicative_usd": 13000000
-      },
-      {
-        "candidate_id": "705c22148aef4571",
-        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - ABC7 Los Angeles",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdnVIaURXTnN5TDBSNXN0YnBnT0xjUllaeHV1QXBXcjl3QmNlUVdFNUhudnpNMWRmYUZCV2ZKOGpTak5ReHdGUWo0NWZkLUhVWkJBUDBfUkx5aTlUOEh2VGMwMHlWSVlBMmZQdzkwTG1uX1oyTTJKYjhuUThZSXBJUGl5RTBadFNINjhSdk9aY1RFQk50NnJRaENJd0xGeThYRkd4MVUyM3JsZmVvbW9yUVVXMWs?oc=5",
-        "publisher_name": "ABC7 Los Angeles",
-        "publisher_url": "https://abc7.com",
-        "published_at": "2026-12-08T17:32:27+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "286ba61e142c2077",
-        "title": "Michael Jackson's iconic 'Thriller' jacket sells for record-breaking $13.3 million - Pulse Ghana",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZjgzSTg1VURSU20xS2h2MVIxY3BBdU9KNmRIV2RCWkhEUkVOSmRUYW8tZjJDX3BXLXc3Mjhxdnh3cXIybGZrM19GRkxFa2p5X3hiUU9EclZINjNmd1I4bVFCVjNUWFZhZTJ4N1NIem1BZEwxa1VuOHhzdWt3Y21lbFR2RVF4Z1NfRFM3ZXFHTHhjbnV1SkJzOVBHSnZ5NlFLQmZrZVhhZDYwSjB3?oc=5",
-        "publisher_name": "Pulse Ghana",
-        "publisher_url": "https://www.pulse.com.gh",
-        "published_at": "2026-12-08T11:56:46+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "ea5e719b4ba81f5e",
-        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1E3WjdZLThJRXBnQ3E4Vkt1NGptX19mNGY3T3dsQjFZb0ozVk9vaWtKRWtPbFZnYmJkdnA0ZWE1ZkRDQWhzVV81OTNtdkNPUU96aHdxSDdhZ3BNek1RUXVtZ3BPWGx6R196cVctakV0NU5WSzJpdjZ1Wkd0dXpOY2NXOEswZWtZamtzRGpMVndDbU5T?oc=5",
-        "publisher_name": "CNN",
-        "publisher_url": "https://edition.cnn.com",
-        "published_at": "2026-12-07T16:26:22+00:00",
-        "indicative_usd": 13300000
-      },
-      {
-        "candidate_id": "4bccfdb868a46485",
-        "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - CNN",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTzhmQ3pHYVNEUHh5ZW8xVWp2bWhpVW5nbkJFWUJjLVRlb3BBNTVOc0dFRUpDN2FkX3k1d3VhT3laS25IZXZsd2RUX1VORzBUbm9iOS1FR09XZVEyTU02NmhPaUllNEF4VnFLQzRnUmZPZzZicHZSdU5ZeGc2LXVoZWhMbkFfeW1od3YycXZXQQ?oc=5",
-        "publisher_name": "CNN",
-        "publisher_url": "https://www.cnn.com",
-        "published_at": "2026-12-07T16:26:22+00:00",
-        "indicative_usd": 13300000
       }
     ]
   },
@@ -2753,69 +2763,6 @@
     ]
   },
   {
-    "group_id": "16e687c67601bf96",
-    "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
-    "category_hint": "other",
-    "articles": 4,
-    "publishers": 3,
-    "indicative_usd_values": [
-      47000000,
-      47300000
-    ],
-    "amount_variation_pct": 0.6,
-    "last_publication_at": "2026-10-29T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "6f427099724c7587",
-      "2d219568cb567eb9",
-      "1f1475b597204298",
-      "49632ea72ad42e13"
-    ],
-    "links": [
-      {
-        "candidate_id": "6f427099724c7587",
-        "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNkpyUTJYUGxCQUd5d0ltTGZKUy04TmpGMlJ6TTVyNE9EVWlrd2JNbi1QeEJFVE12THQ0M2lqWnNTUTQ4bk5Sb2ZxeEp6RERuV3JObzZhYTRDUTFUZW1ReTNDeDRST0cteDVhT1RNTGNYZ3RMcVY3dkxMeVhCcXBSQWc1ZnJGbG0yNVYzWlpVRGd4OUlDM2tqQmJvb2w3Qk5pV0RlM3ZpZTJReVBNVFJjOW9uZ0xTMlpsaHdHdXlHZHdOeGZQLW1JbFd3R0ZjQ2ptNFlBRE1MZ3lwTElFMUxoRk1sTWVSZVRuQ1Jvb1d1NEhjOFh3dTA4Ug?oc=5",
-        "publisher_name": "Smithsonian Magazine",
-        "publisher_url": "https://www.smithsonianmag.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 47300000
-      },
-      {
-        "candidate_id": "2d219568cb567eb9",
-        "title": "Second most valuable dinosaur fossil in the world is sold for over $47 million - FOX Weather",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3FCMEdkYUpDWW9sM3g2QmtZMmc4NTNvWG43MUFXcVh0aU9NcVptLVllZHd4cFk1ZS05Q055MEVmSXpfMWw3RnN2cE1kV2F1eUNPQ0F3WXhtODBqN3M4aUMzbndFbWZqX0hVWmJBWHlKS1VkdWJ1Q2tQTkY3c2hDR3ZFMHhUVVJINWIyU3RJR3YwRzVWMDZ5X2RzU2NVZw?oc=5",
-        "publisher_name": "FOX Weather",
-        "publisher_url": "https://www.foxweather.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 47000000
-      },
-      {
-        "candidate_id": "1f1475b597204298",
-        "title": "Second most valuable dinosaur fossil in the world is sold for over $47 million - FOX Weather",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3FCMEdkYUpDWW9sM3g2QmtZMmc4NTNvWG43MUFXcVh0aU9NcVptLVllZHd4cFk1ZS05Q055MEVmSXpfMWw3RnN2cE1kV2F1eUNPQ0F3WXhtODBqN3M4aUMzbndFbWZqX0hVWmJBWHlKS1VkdWJ1Q2tQTkY3c2hDR3ZFMHhUVVJINWIyU3RJR3YwRzVWMDZ5X2RzU2NVZ9IBowFBVV95cUxPRG9xTU1YbVRwNEk5S3dYWlNuOVdOeTNsY2h6VGIwSVVZQkgzVDFSZm1paWpkTHM5SXdiYWw3NTQ2anlrMzVndEFwTXZERmxOcGNGMW5JVEp3UXlQNUZYd0RPN1NzbWNPalNHQ2o5NUNseUxnR2hTVFFaNFN6aXRoV1JMYzEzUTdkN0FIUWlVLW5PQmozSzhPd3c2Z1A4VVpRUEM0?oc=5",
-        "publisher_name": "FOX Weather",
-        "publisher_url": "https://www.foxweather.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 47000000
-      },
-      {
-        "candidate_id": "49632ea72ad42e13",
-        "title": "Rare Nanotyrannus skeleton sells for $47.3m at New York auction - AOL.com",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVNhV0xoWjRVcTZ3RE1xNHBuX0hsQzVIR183clcxM25ILUpxQU9vV1FuMjdtZU9uemlUYmVhMGlOWkNNdzB2ZVhpZy1OUGF3YVRBM0ZpbGNkSTFxbi10RHhuMVFGV01hTDdUcEQ1N2JTcW5SbDRYSlFoMlBJZjNpMGJrNWpDQQ?oc=5",
-        "publisher_name": "AOL.com",
-        "publisher_url": "https://www.aol.com",
-        "published_at": "2026-10-27T07:00:00+00:00",
-        "indicative_usd": 47300000
-      }
-    ]
-  },
-  {
     "group_id": "5c2365eadd611e21",
     "title": "It took $500K to produce Michael Jackson’s ‘Thriller’ video—now the jacket sold for $13.3 million - Fortune",
     "category_hint": "other",
@@ -3337,6 +3284,59 @@
         "publisher_url": "https://finance.yahoo.com",
         "published_at": "2026-11-10T08:00:00+00:00",
         "indicative_usd": 2300000
+      }
+    ]
+  },
+  {
+    "group_id": "2d4d72864b46408b",
+    "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
+    "category_hint": "other",
+    "articles": 3,
+    "publishers": 2,
+    "indicative_usd_values": [
+      47000000,
+      47300000
+    ],
+    "amount_variation_pct": 0.6,
+    "last_publication_at": "2026-10-29T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "6f427099724c7587",
+      "2d219568cb567eb9",
+      "1f1475b597204298"
+    ],
+    "links": [
+      {
+        "candidate_id": "6f427099724c7587",
+        "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNkpyUTJYUGxCQUd5d0ltTGZKUy04TmpGMlJ6TTVyNE9EVWlrd2JNbi1QeEJFVE12THQ0M2lqWnNTUTQ4bk5Sb2ZxeEp6RERuV3JObzZhYTRDUTFUZW1ReTNDeDRST0cteDVhT1RNTGNYZ3RMcVY3dkxMeVhCcXBSQWc1ZnJGbG0yNVYzWlpVRGd4OUlDM2tqQmJvb2w3Qk5pV0RlM3ZpZTJReVBNVFJjOW9uZ0xTMlpsaHdHdXlHZHdOeGZQLW1JbFd3R0ZjQ2ptNFlBRE1MZ3lwTElFMUxoRk1sTWVSZVRuQ1Jvb1d1NEhjOFh3dTA4Ug?oc=5",
+        "publisher_name": "Smithsonian Magazine",
+        "publisher_url": "https://www.smithsonianmag.com",
+        "published_at": "2026-10-29T07:00:00+00:00",
+        "indicative_usd": 47300000
+      },
+      {
+        "candidate_id": "2d219568cb567eb9",
+        "title": "Second most valuable dinosaur fossil in the world is sold for over $47 million - FOX Weather",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3FCMEdkYUpDWW9sM3g2QmtZMmc4NTNvWG43MUFXcVh0aU9NcVptLVllZHd4cFk1ZS05Q055MEVmSXpfMWw3RnN2cE1kV2F1eUNPQ0F3WXhtODBqN3M4aUMzbndFbWZqX0hVWmJBWHlKS1VkdWJ1Q2tQTkY3c2hDR3ZFMHhUVVJINWIyU3RJR3YwRzVWMDZ5X2RzU2NVZw?oc=5",
+        "publisher_name": "FOX Weather",
+        "publisher_url": "https://www.foxweather.com",
+        "published_at": "2026-10-29T07:00:00+00:00",
+        "indicative_usd": 47000000
+      },
+      {
+        "candidate_id": "1f1475b597204298",
+        "title": "Second most valuable dinosaur fossil in the world is sold for over $47 million - FOX Weather",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3FCMEdkYUpDWW9sM3g2QmtZMmc4NTNvWG43MUFXcVh0aU9NcVptLVllZHd4cFk1ZS05Q055MEVmSXpfMWw3RnN2cE1kV2F1eUNPQ0F3WXhtODBqN3M4aUMzbndFbWZqX0hVWmJBWHlKS1VkdWJ1Q2tQTkY3c2hDR3ZFMHhUVVJINWIyU3RJR3YwRzVWMDZ5X2RzU2NVZ9IBowFBVV95cUxPRG9xTU1YbVRwNEk5S3dYWlNuOVdOeTNsY2h6VGIwSVVZQkgzVDFSZm1paWpkTHM5SXdiYWw3NTQ2anlrMzVndEFwTXZERmxOcGNGMW5JVEp3UXlQNUZYd0RPN1NzbWNPalNHQ2o5NUNseUxnR2hTVFFaNFN6aXRoV1JMYzEzUTdkN0FIUWlVLW5PQmozSzhPd3c2Z1A4VVpRUEM0?oc=5",
+        "publisher_name": "FOX Weather",
+        "publisher_url": "https://www.foxweather.com",
+        "published_at": "2026-10-29T07:00:00+00:00",
+        "indicative_usd": 47000000
       }
     ]
   },
