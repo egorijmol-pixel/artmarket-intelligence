@@ -1,5 +1,29 @@
 [
   {
+    "id": "85cfecb300b0beae5cdd",
+    "house": "Stack's Bowers",
+    "country": "US",
+    "domain": "stacksbowers.com",
+    "source_type": "house",
+    "category": "coins",
+    "title": "Over $2.26 Million in Physical Bitcoin and Cryptocurrency sold by Stack's Bowers Galleries in 2026 - Stack's Bowers",
+    "publication_at": "2026-12-29T20:13:08+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSHVLRXo5QjhYdGthWUFsYkRtYkQ5VVNvX0hNNUp4TjNKc2pXV3hKcnYxWUE5VmZYc3JJX0JibTlFV0RnRjZ0RDhxb29LMFZLazFfVGlPa2FWVWdYUHNTUW1sSEtRcnlUUGJKUWlKdkFGTS1xeHVNSTNjbDJ6UWd0MkZEeTNTWnc5ZjYwbk1hQXJtclRLQVEza0tzTFp1cnlRVHNBaWtiRDR2R1J4X0wzZDlpX2MySFZSXzRRS0NodDB5S3hWdTdVVG1fYVdsd3M5QmdMTw?oc=5",
+    "publisher_website": "https://stacksbowers.com",
+    "native_amount": 2260000,
+    "native_currency": "USD",
+    "raw_price": "$2.26 Million",
+    "indicative_usd": 2260000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "f0cf6afc5017a333a89c",
     "house": "Christie's",
     "country": "Global",
