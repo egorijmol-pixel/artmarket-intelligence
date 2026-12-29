@@ -3341,58 +3341,6 @@
     ]
   },
   {
-    "group_id": "d76ca62132bd5fdd",
-    "title": "Dinosaur fossil sells for $47 million in just 12 minutes - fox23.com",
-    "category_hint": "other",
-    "articles": 3,
-    "publishers": 3,
-    "indicative_usd_values": [
-      47000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-27T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "ee63f96b3e7ead19",
-      "eb6865135871ae96",
-      "bf8a010fd0d2e334"
-    ],
-    "links": [
-      {
-        "candidate_id": "ee63f96b3e7ead19",
-        "title": "Dinosaur fossil sells for $47 million in just 12 minutes - fox23.com",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NTRXIxSDY3RDZiOWFXNENlVUw3enoxUTVVNUhWblpsUHpNcmhSdGxxX1FDaG5kR1NiYzlEMGo0bVQ4dnBDNWJEdEVRb1I2LWtQdEI3RnFUVmlCdC1ydWtLZGVBXzB1ZUkzeU93R2xmWjl3SllOdzB5eU9tNU9VUTNkVkh2QUN2TDRhTVpDTFRXLTBUcGc?oc=5",
-        "publisher_name": "fox23.com",
-        "publisher_url": "https://fox23.com",
-        "published_at": "2026-10-27T07:00:00+00:00",
-        "indicative_usd": 47000000
-      },
-      {
-        "candidate_id": "eb6865135871ae96",
-        "title": "A dinosaur fossil that looks like a mini T. rex just sold for a giant $47 million - AP News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTDV4TWZfVndUbFJpUlUxRlhWVEM0Z25WZ0RJRGJBR0FqbGZLcVlwdU9KNTlVU2VHRmJLTnI4bk93QTJMd3d2bThfMkNEa2lCbDM0STFtcFBWQ3lsUHNfOWQ1WU1NTGVsd1Z2cDJlbW1icTMzZlc0STk0V0dNN0NYc1J0YUJGd3RPQ0ZxZTkzVjkyTTNzWTJKUE83S2lOOGgya2ZubXNTR01pejR4ZTJKVA?oc=5",
-        "publisher_name": "AP News",
-        "publisher_url": "https://apnews.com",
-        "published_at": "2026-10-27T07:00:00+00:00",
-        "indicative_usd": 47000000
-      },
-      {
-        "candidate_id": "bf8a010fd0d2e334",
-        "title": "Dinosaur fossil sells for $47 million in just 12 minutes - KEYE",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkhmMFZEVXJtVkZfNVdWeFVUdk5OaU53bEVsek81QUZ3LTFUZHJUX05WNHVpS1ljc0dnR2g3d1BXRDBXdWhKNm9lWE9FdVlGYlhXSDc0Vm1JcW9jOENWU3VmYTlDdXFqUUpXN1o4WkMwRnk1a1JsYVNhS0xkb08xSGhsRXRVQ20yUXFFbk1oYmQwNHhBdWRaeEVOcw?oc=5",
-        "publisher_name": "KEYE",
-        "publisher_url": "https://cbsaustin.com",
-        "published_at": "2026-10-27T07:00:00+00:00",
-        "indicative_usd": 47000000
-      }
-    ]
-  },
-  {
     "group_id": "73740f2aad483dc5",
     "title": "Broad Arrow Achieves $951 Million in Total Transactions Across Auctions, Private Sales, and Financing in 2026 - Hagerty",
     "category_hint": "other",
@@ -4360,6 +4308,48 @@
     ]
   },
   {
+    "group_id": "ffd15fb3aedbe482",
+    "title": "Dinosaur fossil sells for $47 million in just 12 minutes - fox23.com",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      47000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-27T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "ee63f96b3e7ead19",
+      "eb6865135871ae96"
+    ],
+    "links": [
+      {
+        "candidate_id": "ee63f96b3e7ead19",
+        "title": "Dinosaur fossil sells for $47 million in just 12 minutes - fox23.com",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NTRXIxSDY3RDZiOWFXNENlVUw3enoxUTVVNUhWblpsUHpNcmhSdGxxX1FDaG5kR1NiYzlEMGo0bVQ4dnBDNWJEdEVRb1I2LWtQdEI3RnFUVmlCdC1ydWtLZGVBXzB1ZUkzeU93R2xmWjl3SllOdzB5eU9tNU9VUTNkVkh2QUN2TDRhTVpDTFRXLTBUcGc?oc=5",
+        "publisher_name": "fox23.com",
+        "publisher_url": "https://fox23.com",
+        "published_at": "2026-10-27T07:00:00+00:00",
+        "indicative_usd": 47000000
+      },
+      {
+        "candidate_id": "eb6865135871ae96",
+        "title": "A dinosaur fossil that looks like a mini T. rex just sold for a giant $47 million - AP News",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTDV4TWZfVndUbFJpUlUxRlhWVEM0Z25WZ0RJRGJBR0FqbGZLcVlwdU9KNTlVU2VHRmJLTnI4bk93QTJMd3d2bThfMkNEa2lCbDM0STFtcFBWQ3lsUHNfOWQ1WU1NTGVsd1Z2cDJlbW1icTMzZlc0STk0V0dNN0NYc1J0YUJGd3RPQ0ZxZTkzVjkyTTNzWTJKUE83S2lOOGgya2ZubXNTR01pejR4ZTJKVA?oc=5",
+        "publisher_name": "AP News",
+        "publisher_url": "https://apnews.com",
+        "published_at": "2026-10-27T07:00:00+00:00",
+        "indicative_usd": 47000000
+      }
+    ]
+  },
+  {
     "group_id": "80ea2e16c46ab022",
     "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
     "category_hint": "other",
@@ -4702,6 +4692,38 @@
         "publisher_url": "https://www.sothebys.com",
         "published_at": "2026-11-20T23:31:28+00:00",
         "indicative_usd": 1310000000
+      }
+    ]
+  },
+  {
+    "group_id": "10dfb50e7ce9d874",
+    "title": "Infamous San Francisco Squatter Mansion Sells at Auction For $3.9 Million - Realtor.com",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      3900000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-29T18:13:21+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "a33356a1d17851cb"
+    ],
+    "links": [
+      {
+        "candidate_id": "a33356a1d17851cb",
+        "title": "Infamous San Francisco Squatter Mansion Sells at Auction For $3.9 Million - Realtor.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMGlmX0Y1cGN3QlNkLVZPYWtBcVFCb3lIaGxWTnFac0Vxc0ZHRERnRFFOcklpUWZmeXhrMkQwNVRfYUlENnpzVVNrSXI0MEFSa25lTkUzUkdhelZPOXVRWlV5dHBFUU9OUlRzVGx4RWNjb3hDSWdHNDN2ZFhZSmVGUlJLZGtVNjJLdzZCd3JXM1c1cS12?oc=5",
+        "publisher_name": "Realtor.com",
+        "publisher_url": "https://www.realtor.com",
+        "published_at": "2026-12-29T18:13:21+00:00",
+        "indicative_usd": 3900000
       }
     ]
   },
@@ -9765,6 +9787,38 @@
     ]
   },
   {
+    "group_id": "241cd67d2a913212",
+    "title": "Restored T206 Honus Wagner Card Sells for $1,982,500 - Polkastarter",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1982500
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-10-28T07:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "755a832a9e14dd2e"
+    ],
+    "links": [
+      {
+        "candidate_id": "755a832a9e14dd2e",
+        "title": "Restored T206 Honus Wagner Card Sells for $1,982,500 - Polkastarter",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOZ19waDlCZ3BpRjdNSXVpc2NGaWN6VmpmT3h2UWxkR25xX0JCR2NqX0xTWi1GUzB1ZU8yTnNDT3IyZC0zQkxoaEdFN0NNczB0bWx2M05UYWxvcFVuSVZGS2w2cW9nTVBaajF0R1pSblZkOTJ3NjMxWGVqQ0ViUQ?oc=5",
+        "publisher_name": "Polkastarter",
+        "publisher_url": "https://polkastarter.com",
+        "published_at": "2026-10-28T07:00:00+00:00",
+        "indicative_usd": 1982500
+      }
+    ]
+  },
+  {
     "group_id": "2f88a120dbf6f391",
     "title": "Long Island's Oheka Castle sold for $72 million at private auction - ABC7 New York",
     "category_hint": "other",
@@ -9794,38 +9848,6 @@
         "publisher_url": "",
         "published_at": "2026-10-28T07:00:00+00:00",
         "indicative_usd": 72000000
-      }
-    ]
-  },
-  {
-    "group_id": "f7eb41d95decca8e",
-    "title": "Looted by Nazis and Recently Restituted, a Kaleidoscopic Kandinsky Painting Just Sold for Nearly $42 Million - Smithsonian Magazine",
-    "category_hint": "art",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      42000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-27T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "e0fab1955a954c51"
-    ],
-    "links": [
-      {
-        "candidate_id": "e0fab1955a954c51",
-        "title": "Looted by Nazis and Recently Restituted, a Kaleidoscopic Kandinsky Painting Just Sold for Nearly $42 Million - Smithsonian Magazine",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQTI1WWhiYWNqR0VSdkcyS2E4UjlUM0xVOTRBUTFuUjNib09QX2x5MnY1STFZV1hPWV81TlZPRWg2VVR0NU91eWJ4VmVUa2Z2T3E3OW5nb0ZCa3lONWRnRDYtX1BBb0JhbVRkRkxZNU1qQjUtMEhfd1lSWWxZeFhWYVpuZkRLdWVadndpX0JPcF94UF9henlEWFVncmg1aVg1VG5raFlVQ2JNQWlUQ1BBeUhKa3VkMzZld1lHYThxSUNCNS1wNHVrRWdXNC1oek5GdV9Ob3o5SS1WWGlNcGFzeDBfeVJXNUpQVEMwd0o2RQ?oc=5",
-        "publisher_name": "Smithsonian Magazine",
-        "publisher_url": "https://www.smithsonianmag.com",
-        "published_at": "2026-10-27T07:00:00+00:00",
-        "indicative_usd": 42000000
       }
     ]
   },
