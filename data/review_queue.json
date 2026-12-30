@@ -6360,6 +6360,38 @@
     ]
   },
   {
+    "group_id": "94753d0a35c27591",
+    "title": "Sotheby's sale celebrating the legacy of Anthony DeLorenzo achieves $10 million - ArtDaily",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      10000000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-09T08:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "19a47f5a5d292dfa"
+    ],
+    "links": [
+      {
+        "candidate_id": "19a47f5a5d292dfa",
+        "title": "Sotheby's sale celebrating the legacy of Anthony DeLorenzo achieves $10 million - ArtDaily",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGQ3TnJGcWJ0RWRFVkFtbE5IcWZHWW1VWVhFeEJtSkRVZ05sa0tGRXpOUjJ5OG9pV09YR2J0czhTY2E4TzJWWUNBSlQ0ZFE0Sk5zMGJ2OG5XWGw5ak50VmhQNUhRQ053MHJRd0tSZm9LUjJwbjVTRVdCVHNZT0VxZHgwNVFCa1d0UFRSSGdBUnpqVXBteVRRSW9sUVVhTml3STREZkVZbE96SzRMcVBLRlBR?oc=5",
+        "publisher_name": "ArtDaily",
+        "publisher_url": "https://artdaily.com",
+        "published_at": "2026-12-09T08:00:00+00:00",
+        "indicative_usd": 10000000
+      }
+    ]
+  },
+  {
     "group_id": "079500bf19950ae2",
     "title": "Michael Jackson's iconic Thriller jacket sold for $17.2m, Entertainment News - AsiaOne.com",
     "category_hint": "other",
@@ -9815,38 +9847,6 @@
         "publisher_url": "https://www.livenowfox.com",
         "published_at": "2026-10-28T07:00:00+00:00",
         "indicative_usd": 47300000
-      }
-    ]
-  },
-  {
-    "group_id": "241cd67d2a913212",
-    "title": "Restored T206 Honus Wagner Card Sells for $1,982,500 - Polkastarter",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1982500
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-28T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "755a832a9e14dd2e"
-    ],
-    "links": [
-      {
-        "candidate_id": "755a832a9e14dd2e",
-        "title": "Restored T206 Honus Wagner Card Sells for $1,982,500 - Polkastarter",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOZ19waDlCZ3BpRjdNSXVpc2NGaWN6VmpmT3h2UWxkR25xX0JCR2NqX0xTWi1GUzB1ZU8yTnNDT3IyZC0zQkxoaEdFN0NNczB0bWx2M05UYWxvcFVuSVZGS2w2cW9nTVBaajF0R1pSblZkOTJ3NjMxWGVqQ0ViUQ?oc=5",
-        "publisher_name": "Polkastarter",
-        "publisher_url": "https://polkastarter.com",
-        "published_at": "2026-10-28T07:00:00+00:00",
-        "indicative_usd": 1982500
       }
     ]
   },

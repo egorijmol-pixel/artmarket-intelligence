@@ -2408,6 +2408,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "19a47f5a5d292dfa",
+    "title": "Sotheby's sale celebrating the legacy of Anthony DeLorenzo achieves $10 million - ArtDaily",
+    "summary": "Sotheby's sale celebrating the legacy of Anthony DeLorenzo achieves $10 million    ArtDaily",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGQ3TnJGcWJ0RWRFVkFtbE5IcWZHWW1VWVhFeEJtSkRVZ05sa0tGRXpOUjJ5OG9pV09YR2J0czhTY2E4TzJWWUNBSlQ0ZFE0Sk5zMGJ2OG5XWGw5ak50VmhQNUhRQ053MHJRd0tSZm9LUjJwbjVTRVdCVHNZT0VxZHgwNVFCa1d0UFRSSGdBUnpqVXBteVRRSW9sUVVhTml3STREZkVZbE96SzRMcVBLRlBR?oc=5",
+    "published_at": "2026-12-09T08:00:00+00:00",
+    "indicative_usd": 10000000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"achieves\" \"$\"",
+    "publisher_name": "ArtDaily",
+    "publisher_url": "https://artdaily.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "0d4f6cba0ca9bc0b",
     "title": "Michael Jackson’s Iconic Thriller Jacket Sells for $13.3 Million at Auction - Decatur Radio",
     "summary": "Michael Jackson’s Iconic Thriller Jacket Sells for $13.3 Million at Auction    Decatur Radio",
@@ -6930,20 +6944,6 @@
     "source_name": "Google News: auction \"sold for\" \"million\"",
     "publisher_name": "LiveNOW from FOX",
     "publisher_url": "https://www.livenowfox.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "755a832a9e14dd2e",
-    "title": "Restored T206 Honus Wagner Card Sells for $1,982,500 - Polkastarter",
-    "summary": "Restored T206 Honus Wagner Card Sells for $1,982,500    Polkastarter",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOZ19waDlCZ3BpRjdNSXVpc2NGaWN6VmpmT3h2UWxkR25xX0JCR2NqX0xTWi1GUzB1ZU8yTnNDT3IyZC0zQkxoaEdFN0NNczB0bWx2M05UYWxvcFVuSVZGS2w2cW9nTVBaajF0R1pSblZkOTJ3NjMxWGVqQ0ViUQ?oc=5",
-    "published_at": "2026-10-28T07:00:00+00:00",
-    "indicative_usd": 1982500,
-    "category_hint": "other",
-    "source_name": "Google News: sports card collectible auction \"sold for\"",
-    "publisher_name": "Polkastarter",
-    "publisher_url": "https://polkastarter.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }
