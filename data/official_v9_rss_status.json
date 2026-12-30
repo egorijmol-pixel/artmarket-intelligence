@@ -1,8 +1,8 @@
 {
-  "checked_utc": "2026-12-29T20:10:51.918156+00:00",
+  "checked_utc": "2026-12-30T06:51:22.304017+00:00",
   "mode": "Official-publisher RSS headline evidence, no direct auction-house requests",
   "sources_checked": 8,
-  "sources_ok": 7,
+  "sources_ok": 8,
   "new_rss_candidates": 79,
   "total_rss_review_leads": 104,
   "confirmed_sales_added": 0,
@@ -19,15 +19,15 @@
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 24,
+      "new_candidates": 23,
       "previously_known": 1
     },
     {
       "source": "Heritage Auctions",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 28,
-      "previously_known": 4
+      "new_candidates": 30,
+      "previously_known": 3
     },
     {
       "source": "Stack's Bowers",
@@ -40,7 +40,7 @@
       "source": "Stack's Bowers",
       "status": "ok",
       "rss_articles_seen": 100,
-      "new_candidates": 1,
+      "new_candidates": 0,
       "previously_known": 1
     },
     {
@@ -66,8 +66,10 @@
     },
     {
       "source": "Goldin",
-      "status": "error",
-      "reason": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "rss_articles_seen": 100,
+      "new_candidates": 0,
+      "previously_known": 0
     }
   ]
 }
