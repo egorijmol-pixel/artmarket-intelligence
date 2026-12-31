@@ -1583,6 +1583,30 @@
     ]
   },
   {
+    "id": "08b6b1fc6fb77232a864",
+    "house": "Gooding Christie's",
+    "country": "US",
+    "domain": "goodingco.com",
+    "source_type": "house",
+    "category": "cars",
+    "title": "Gooding & Company Sells Most Valuable Pre-War Car in World Auction History and Achieves More Than $116 Million in Two Days at the 15th Annual Pebble Beach Auctions - Gooding Christie’s",
+    "publication_at": "2018-08-26T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYWFsbWZEU25DZjhtM1dDLUZYcWJETmFiS1hrQl9ZeDRnZDZkbVBwQzd5NllreUh6WUFieWRCNVpnTzhFOEVpeXhaSWhQOFNwVGI3SUo0cS1QbmNKdmFEOE5BV0xkb2E3emdYOU9aUmYtRGtaOVZNM3hSZWF5RmFFWE9EOVAtT2RSeHdaZFBzUENEUW1yVUFpZWNiZ0tIbUxpaG4zVkllNGdXX2ttYnYzaks4aEFvRjA?oc=5",
+    "publisher_website": "https://www.goodingco.com",
+    "native_amount": 116000000,
+    "native_currency": "USD",
+    "raw_price": "$116 Million",
+    "indicative_usd": 116000000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "1b43fec2e0b99c541e05",
     "house": "Spink",
     "country": "GB",
