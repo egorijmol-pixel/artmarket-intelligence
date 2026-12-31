@@ -231,11 +231,11 @@
     ]
   },
   {
-    "group_id": "b9259405de50889e",
+    "group_id": "cb00e6b5cb71647d",
     "title": "She Bought a Famous Gown at a Charity Auction in 1998 and Kept It in Storage. Princess Diana’s “Revenge Dress” Just Sold for $7.2 Million, and Medicaid Wants Her Closet Appraised - Yahoo Finance",
     "category_hint": "other",
-    "articles": 25,
-    "publishers": 24,
+    "articles": 26,
+    "publishers": 25,
     "indicative_usd_values": [
       7000000,
       7190000,
@@ -275,6 +275,7 @@
       "a47c2c5e6949e7c3",
       "a0c4f24c5a8a25d8",
       "f9d4f706326cbd9b",
+      "95c0c6ff918769fe",
       "956419b95cd3555c"
     ],
     "links": [
@@ -4660,6 +4661,38 @@
         "publisher_url": "https://www.sothebys.com",
         "published_at": "2026-11-20T23:31:28+00:00",
         "indicative_usd": 1310000000
+      }
+    ]
+  },
+  {
+    "group_id": "8551e0fa6e6c19e5",
+    "title": "Sea Cliff house at center of alleged 'squatter' dispute sells for $3.8M in city auction - ABC7 Bay Area",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      3800000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-30T00:03:52+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "4a61b37bd6bbd1fc"
+    ],
+    "links": [
+      {
+        "candidate_id": "4a61b37bd6bbd1fc",
+        "title": "Sea Cliff house at center of alleged 'squatter' dispute sells for $3.8M in city auction - ABC7 Bay Area",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemN3WEVUQmxhSEU2SmtPZWRTWnlscU80VUJnTnRoT1U5Mmc4MGhRdHRDSGhGRFpPYUxzWDRnVThCSXozcnF3S1pQWFhhUDlVRGJLa0dMQjl5SUdtME9tR3o0SUhkckk5MTVVRlhPRTlQTDVlQjRCei1LTG9hWU1zQ1hIRWxRVmNqb2JHOFVON2loOUJna0dmblNHTDJxNDRBbWlFQ0dkU0RNUdIBrwFBVV95cUxPeDYxd3pXN1l2VmVBV0hGN2NIV2dTdGNvU3lGV3lNRk9QRHdadndVbjN2YW1NUWU1bUJqWnZfYWNuQ1ZUVnFSd2xmWWNfZnZDbE1td21Fb0J2QlNRMTRreUtaa0xHSS1wck00ZmVrdU14eHhrM1owVERsQVZyZ3M4Z283Yy01NXhUVVdjTmJCb0l1VjFzZVQ5X0lNTVdSeWd6UmttSW5WdnBoSFBsMWgw?oc=5",
+        "publisher_name": "ABC7 Bay Area",
+        "publisher_url": "https://abc7news.com",
+        "published_at": "2026-12-30T00:03:52+00:00",
+        "indicative_usd": 3800000
       }
     ]
   },
@@ -9783,70 +9816,6 @@
         "publisher_url": "https://www.ktvq.com",
         "published_at": "2026-10-29T07:00:00+00:00",
         "indicative_usd": 47000000
-      }
-    ]
-  },
-  {
-    "group_id": "60ca86d256d68e05",
-    "title": "Oheka Castle sold for $72M at auction after Chapter 11 bankruptcy - News12 | Bronx",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      72000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-28T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "df1a3f402083fda0"
-    ],
-    "links": [
-      {
-        "candidate_id": "df1a3f402083fda0",
-        "title": "Oheka Castle sold for $72M at auction after Chapter 11 bankruptcy - News12 | Bronx",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZERUUlRzYjVNMHZqaHowWjEtZVNzUHdXd1dlVjRQb2ROYUVXRnV3SVRzSkthRU9ZWEFidDhLR2prZFdsVU5OdnM4WXNRTTNsczJULUNIWjhpREw1MWhnY1I1T01SM1M1T05aNEVKNWZ3R01PU3FNU2MzWjRBbDhabmtOODBfUjZYdWNwUVI5TF9QVTYxcVF3U3o2QXhWU1IydkVIRkNvUjdHZk9sOThuZ1FTR2h4dHB2NzBVM3JHQnk?oc=5",
-        "publisher_name": "News12 | Bronx",
-        "publisher_url": "https://bronx.news12.com",
-        "published_at": "2026-10-28T07:00:00+00:00",
-        "indicative_usd": 72000000
-      }
-    ]
-  },
-  {
-    "group_id": "f141201ee27d6a4d",
-    "title": "Miniature T. rex relative sells for $47.3 million at auction - LiveNOW from FOX",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      47300000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-28T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "7ba6905cdf0ccf44"
-    ],
-    "links": [
-      {
-        "candidate_id": "7ba6905cdf0ccf44",
-        "title": "Miniature T. rex relative sells for $47.3 million at auction - LiveNOW from FOX",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3UUltVWV1Y2QwTmkzZWpGaWJvQTBfNjZmN2lCU0wtNVUxeEY3NUxSN01fQkMtVWZWOFdvTmNqWTZBZFNHQTJqSzJ3blk0MVQ2UFQxZFBMV2ZPUjNzeTRqbVB4MEFfLUNQZUlSRlZ5bEU?oc=5",
-        "publisher_name": "LiveNOW from FOX",
-        "publisher_url": "https://www.livenowfox.com",
-        "published_at": "2026-10-28T07:00:00+00:00",
-        "indicative_usd": 47300000
       }
     ]
   },
