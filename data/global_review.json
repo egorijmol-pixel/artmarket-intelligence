@@ -1145,6 +1145,30 @@
     ]
   },
   {
+    "id": "daf91fef38a30a9dd1d1",
+    "house": "Leonard Joel",
+    "country": "AU",
+    "domain": "leonardjoel.com.au",
+    "source_type": "house",
+    "category": "jewelry",
+    "title": "Love at first sight: 20.05ct diamond sells for $1,625,000 - Leonard Joel Auctions",
+    "publication_at": "2021-12-07T08:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRkpEcUxRLUszMmhTb1A0T3lKUUdHSmdoNEV6NHk2UC1TWExXX0ZMam4wTTItRDEzQzNYZ3pyNWwtbGZvb29JMHZQYnU1ekYtM1o2cU5qbVRaS2c4US05WllOZUNlWFJUTUs1Qm11SmVRMV9ITlF0Z2c5em1ka2loT2pIUDNycVFLdFZqVkx6QmFxOXhjbWwyUzlldXNZNTBIbWhPUkdfWXh6YjlDc3pOZTZxUQ?oc=5",
+    "publisher_website": "https://www.leonardjoel.com.au",
+    "native_amount": 1625000,
+    "native_currency": "USD",
+    "raw_price": "$1,625,000",
+    "indicative_usd": 1625000,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
     "id": "b2b6fd08234767220652",
     "house": "Woolley & Wallis",
     "country": "GB",
