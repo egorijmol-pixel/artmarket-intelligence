@@ -3299,17 +3299,17 @@
     ]
   },
   {
-    "group_id": "2d4d72864b46408b",
-    "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
+    "group_id": "0acd67ad159d02ac",
+    "title": "San Francisco ‘squatter mansion’ sells for $3.8M at auction after cops made gross discovery inside - New York Post",
     "category_hint": "other",
-    "articles": 3,
+    "articles": 2,
     "publishers": 2,
     "indicative_usd_values": [
-      47000000,
-      47300000
+      3800000,
+      3900000
     ],
-    "amount_variation_pct": 0.6,
-    "last_publication_at": "2026-10-29T07:00:00+00:00",
+    "amount_variation_pct": 2.6,
+    "last_publication_at": "2026-12-30T18:43:00+00:00",
     "priority": 2,
     "checks_needed": [
       "Не найден проверенный результат конкретного лота из официального источника"
@@ -3317,37 +3317,27 @@
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
     "candidate_ids": [
-      "6f427099724c7587",
-      "2d219568cb567eb9",
-      "1f1475b597204298"
+      "c8553eaae1799c09",
+      "a33356a1d17851cb"
     ],
     "links": [
       {
-        "candidate_id": "6f427099724c7587",
-        "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNkpyUTJYUGxCQUd5d0ltTGZKUy04TmpGMlJ6TTVyNE9EVWlrd2JNbi1QeEJFVE12THQ0M2lqWnNTUTQ4bk5Sb2ZxeEp6RERuV3JObzZhYTRDUTFUZW1ReTNDeDRST0cteDVhT1RNTGNYZ3RMcVY3dkxMeVhCcXBSQWc1ZnJGbG0yNVYzWlpVRGd4OUlDM2tqQmJvb2w3Qk5pV0RlM3ZpZTJReVBNVFJjOW9uZ0xTMlpsaHdHdXlHZHdOeGZQLW1JbFd3R0ZjQ2ptNFlBRE1MZ3lwTElFMUxoRk1sTWVSZVRuQ1Jvb1d1NEhjOFh3dTA4Ug?oc=5",
-        "publisher_name": "Smithsonian Magazine",
-        "publisher_url": "https://www.smithsonianmag.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 47300000
+        "candidate_id": "c8553eaae1799c09",
+        "title": "San Francisco ‘squatter mansion’ sells for $3.8M at auction after cops made gross discovery inside - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmY0bENtMFRZVFlDVUFtTmNvSFhPVUR1dDFjTFQzQkljRjJSeHFXamwtd3N1MGc0SGZwekNFNWdpdTJjSUNhdVVyOV91MDNwZjN5MzRXVkN0NHpNTjVoTDZGMlhHMk55S2kxaGE1YVh4X0EtQllzVzlxY1IxdzRiNnBEOEhyYkwtajRGaEktOGthcXMyTnowYTRYckJ0amtv?oc=5",
+        "publisher_name": "New York Post",
+        "publisher_url": "https://nypost.com",
+        "published_at": "2026-12-30T18:43:00+00:00",
+        "indicative_usd": 3800000
       },
       {
-        "candidate_id": "2d219568cb567eb9",
-        "title": "Second most valuable dinosaur fossil in the world is sold for over $47 million - FOX Weather",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3FCMEdkYUpDWW9sM3g2QmtZMmc4NTNvWG43MUFXcVh0aU9NcVptLVllZHd4cFk1ZS05Q055MEVmSXpfMWw3RnN2cE1kV2F1eUNPQ0F3WXhtODBqN3M4aUMzbndFbWZqX0hVWmJBWHlKS1VkdWJ1Q2tQTkY3c2hDR3ZFMHhUVVJINWIyU3RJR3YwRzVWMDZ5X2RzU2NVZw?oc=5",
-        "publisher_name": "FOX Weather",
-        "publisher_url": "https://www.foxweather.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 47000000
-      },
-      {
-        "candidate_id": "1f1475b597204298",
-        "title": "Second most valuable dinosaur fossil in the world is sold for over $47 million - FOX Weather",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3FCMEdkYUpDWW9sM3g2QmtZMmc4NTNvWG43MUFXcVh0aU9NcVptLVllZHd4cFk1ZS05Q055MEVmSXpfMWw3RnN2cE1kV2F1eUNPQ0F3WXhtODBqN3M4aUMzbndFbWZqX0hVWmJBWHlKS1VkdWJ1Q2tQTkY3c2hDR3ZFMHhUVVJINWIyU3RJR3YwRzVWMDZ5X2RzU2NVZ9IBowFBVV95cUxPRG9xTU1YbVRwNEk5S3dYWlNuOVdOeTNsY2h6VGIwSVVZQkgzVDFSZm1paWpkTHM5SXdiYWw3NTQ2anlrMzVndEFwTXZERmxOcGNGMW5JVEp3UXlQNUZYd0RPN1NzbWNPalNHQ2o5NUNseUxnR2hTVFFaNFN6aXRoV1JMYzEzUTdkN0FIUWlVLW5PQmozSzhPd3c2Z1A4VVpRUEM0?oc=5",
-        "publisher_name": "FOX Weather",
-        "publisher_url": "https://www.foxweather.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 47000000
+        "candidate_id": "a33356a1d17851cb",
+        "title": "Infamous San Francisco Squatter Mansion Sells at Auction For $3.9 Million - Realtor.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMGlmX0Y1cGN3QlNkLVZPYWtBcVFCb3lIaGxWTnFac0Vxc0ZHRERnRFFOcklpUWZmeXhrMkQwNVRfYUlENnpzVVNrSXI0MEFSa25lTkUzUkdhelZPOXVRWlV5dHBFUU9OUlRzVGx4RWNjb3hDSWdHNDN2ZFhZSmVGUlJLZGtVNjJLdzZCd3JXM1c1cS12?oc=5",
+        "publisher_name": "Realtor.com",
+        "publisher_url": "https://www.realtor.com",
+        "published_at": "2026-12-29T18:13:21+00:00",
+        "indicative_usd": 3900000
       }
     ]
   },
@@ -4319,6 +4309,49 @@
     ]
   },
   {
+    "group_id": "93a6d67eda7d661f",
+    "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
+    "category_hint": "other",
+    "articles": 2,
+    "publishers": 2,
+    "indicative_usd_values": [
+      47000000,
+      47300000
+    ],
+    "amount_variation_pct": 0.6,
+    "last_publication_at": "2026-10-29T07:00:00+00:00",
+    "priority": 2,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "6f427099724c7587",
+      "2d219568cb567eb9"
+    ],
+    "links": [
+      {
+        "candidate_id": "6f427099724c7587",
+        "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNkpyUTJYUGxCQUd5d0ltTGZKUy04TmpGMlJ6TTVyNE9EVWlrd2JNbi1QeEJFVE12THQ0M2lqWnNTUTQ4bk5Sb2ZxeEp6RERuV3JObzZhYTRDUTFUZW1ReTNDeDRST0cteDVhT1RNTGNYZ3RMcVY3dkxMeVhCcXBSQWc1ZnJGbG0yNVYzWlpVRGd4OUlDM2tqQmJvb2w3Qk5pV0RlM3ZpZTJReVBNVFJjOW9uZ0xTMlpsaHdHdXlHZHdOeGZQLW1JbFd3R0ZjQ2ptNFlBRE1MZ3lwTElFMUxoRk1sTWVSZVRuQ1Jvb1d1NEhjOFh3dTA4Ug?oc=5",
+        "publisher_name": "Smithsonian Magazine",
+        "publisher_url": "https://www.smithsonianmag.com",
+        "published_at": "2026-10-29T07:00:00+00:00",
+        "indicative_usd": 47300000
+      },
+      {
+        "candidate_id": "2d219568cb567eb9",
+        "title": "Second most valuable dinosaur fossil in the world is sold for over $47 million - FOX Weather",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3FCMEdkYUpDWW9sM3g2QmtZMmc4NTNvWG43MUFXcVh0aU9NcVptLVllZHd4cFk1ZS05Q055MEVmSXpfMWw3RnN2cE1kV2F1eUNPQ0F3WXhtODBqN3M4aUMzbndFbWZqX0hVWmJBWHlKS1VkdWJ1Q2tQTkY3c2hDR3ZFMHhUVVJINWIyU3RJR3YwRzVWMDZ5X2RzU2NVZw?oc=5",
+        "publisher_name": "FOX Weather",
+        "publisher_url": "https://www.foxweather.com",
+        "published_at": "2026-10-29T07:00:00+00:00",
+        "indicative_usd": 47000000
+      }
+    ]
+  },
+  {
     "group_id": "80ea2e16c46ab022",
     "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
     "category_hint": "other",
@@ -4724,38 +4757,6 @@
         "publisher_name": "San Francisco Chronicle",
         "publisher_url": "https://www.sfchronicle.com",
         "published_at": "2026-12-29T21:38:04+00:00",
-        "indicative_usd": 3900000
-      }
-    ]
-  },
-  {
-    "group_id": "10dfb50e7ce9d874",
-    "title": "Infamous San Francisco Squatter Mansion Sells at Auction For $3.9 Million - Realtor.com",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      3900000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-12-29T18:13:21+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "a33356a1d17851cb"
-    ],
-    "links": [
-      {
-        "candidate_id": "a33356a1d17851cb",
-        "title": "Infamous San Francisco Squatter Mansion Sells at Auction For $3.9 Million - Realtor.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMGlmX0Y1cGN3QlNkLVZPYWtBcVFCb3lIaGxWTnFac0Vxc0ZHRERnRFFOcklpUWZmeXhrMkQwNVRfYUlENnpzVVNrSXI0MEFSa25lTkUzUkdhelZPOXVRWlV5dHBFUU9OUlRzVGx4RWNjb3hDSWdHNDN2ZFhZSmVGUlJLZGtVNjJLdzZCd3JXM1c1cS12?oc=5",
-        "publisher_name": "Realtor.com",
-        "publisher_url": "https://www.realtor.com",
-        "published_at": "2026-12-29T18:13:21+00:00",
         "indicative_usd": 3900000
       }
     ]
@@ -9784,38 +9785,6 @@
         "publisher_url": "https://blog.adafruit.com",
         "published_at": "2026-10-29T07:00:00+00:00",
         "indicative_usd": 1150000
-      }
-    ]
-  },
-  {
-    "group_id": "152447f2e03055c5",
-    "title": "Rare dinosaur skeleton discovered in Montana sells for $47 million at auction - KTVQ",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      47000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-29T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "225c451a87ba7c20"
-    ],
-    "links": [
-      {
-        "candidate_id": "225c451a87ba7c20",
-        "title": "Rare dinosaur skeleton discovered in Montana sells for $47 million at auction - KTVQ",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM2RMb3MtUVN3ZFlhTHM3TTNXM1EyaDYwWFdKbDczemdxalYwdUg3aHpKWFRKblUyZGFlaXN5RklLZXI5U1hyRTRfQ2UxNzU1dXlKYkR4ZTdHQzItX2YwQ0xudU15bzNRaHZTTzlieE1SRG1ISFZlVUNBZXFMUG9rVHhTSmpFOU9ZVXJPV0pGVlg1TENtTlR5eGNqOU9lU0JXWUVFTQ?oc=5",
-        "publisher_name": "KTVQ",
-        "publisher_url": "https://www.ktvq.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 47000000
       }
     ]
   },
