@@ -462,11 +462,11 @@
     ]
   },
   {
-    "group_id": "99e03337ba2c40e7",
+    "group_id": "cb3a776a4c0aa0e9",
     "title": "Princess Diana's 'revenge dress' has sold for $5.8 million. Here are 30 other expensive celeb items sold at auction. - Business Insider",
     "category_hint": "other",
-    "articles": 24,
-    "publishers": 21,
+    "articles": 25,
+    "publishers": 22,
     "indicative_usd_values": [
       5800000
     ],
@@ -502,6 +502,7 @@
       "a2249d04d0b0c983",
       "0bb2916e0d1c5a4f",
       "7572c5f6235b3b3b",
+      "e36c9b1092c5fc57",
       "65234fc9c2a142b4"
     ],
     "links": [
@@ -4309,49 +4310,6 @@
     ]
   },
   {
-    "group_id": "93a6d67eda7d661f",
-    "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
-    "category_hint": "other",
-    "articles": 2,
-    "publishers": 2,
-    "indicative_usd_values": [
-      47000000,
-      47300000
-    ],
-    "amount_variation_pct": 0.6,
-    "last_publication_at": "2026-10-29T07:00:00+00:00",
-    "priority": 2,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "6f427099724c7587",
-      "2d219568cb567eb9"
-    ],
-    "links": [
-      {
-        "candidate_id": "6f427099724c7587",
-        "title": "A Rare Nanotyrannus Skeleton Sells for $47.3 Million, Becoming the Second Most Valuable Dinosaur Ever Auctioned - Smithsonian Magazine",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNkpyUTJYUGxCQUd5d0ltTGZKUy04TmpGMlJ6TTVyNE9EVWlrd2JNbi1QeEJFVE12THQ0M2lqWnNTUTQ4bk5Sb2ZxeEp6RERuV3JObzZhYTRDUTFUZW1ReTNDeDRST0cteDVhT1RNTGNYZ3RMcVY3dkxMeVhCcXBSQWc1ZnJGbG0yNVYzWlpVRGd4OUlDM2tqQmJvb2w3Qk5pV0RlM3ZpZTJReVBNVFJjOW9uZ0xTMlpsaHdHdXlHZHdOeGZQLW1JbFd3R0ZjQ2ptNFlBRE1MZ3lwTElFMUxoRk1sTWVSZVRuQ1Jvb1d1NEhjOFh3dTA4Ug?oc=5",
-        "publisher_name": "Smithsonian Magazine",
-        "publisher_url": "https://www.smithsonianmag.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 47300000
-      },
-      {
-        "candidate_id": "2d219568cb567eb9",
-        "title": "Second most valuable dinosaur fossil in the world is sold for over $47 million - FOX Weather",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3FCMEdkYUpDWW9sM3g2QmtZMmc4NTNvWG43MUFXcVh0aU9NcVptLVllZHd4cFk1ZS05Q055MEVmSXpfMWw3RnN2cE1kV2F1eUNPQ0F3WXhtODBqN3M4aUMzbndFbWZqX0hVWmJBWHlKS1VkdWJ1Q2tQTkY3c2hDR3ZFMHhUVVJINWIyU3RJR3YwRzVWMDZ5X2RzU2NVZw?oc=5",
-        "publisher_name": "FOX Weather",
-        "publisher_url": "https://www.foxweather.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 47000000
-      }
-    ]
-  },
-  {
     "group_id": "80ea2e16c46ab022",
     "title": "Christie’s New York December 2026 Luxury Week Achieves Over $88.8 Million - Christie's Press",
     "category_hint": "other",
@@ -4694,6 +4652,70 @@
         "publisher_url": "https://www.sothebys.com",
         "published_at": "2026-11-20T23:31:28+00:00",
         "indicative_usd": 1310000000
+      }
+    ]
+  },
+  {
+    "group_id": "6dd821be36ecd0df",
+    "title": "Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million - CarScoops",
+    "category_hint": "cars",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      1665000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-31T23:00:00+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "990bbb6a50373a27"
+    ],
+    "links": [
+      {
+        "candidate_id": "990bbb6a50373a27",
+        "title": "Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million - CarScoops",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX2RiaC14T1RwdERtX3FrUmlXb2tCRDhNZUlOZWhoZmxrVWhzQl8wSnA4V3Q3TVBFMlo5SFdxR3JWUmlBWE8tMjQzU3FQR1VjWDJpTnpYa0FBekpKNjI1TzJUb1hkbnlvOGYzZzJUSFVtanpwMjZLTTRRc241Tlg4ZDRob0RRYmYwcm5TM1RHN2VMdXpG?oc=5",
+        "publisher_name": "CarScoops",
+        "publisher_url": "https://www.carscoops.com",
+        "published_at": "2026-12-31T23:00:00+00:00",
+        "indicative_usd": 1665000
+      }
+    ]
+  },
+  {
+    "group_id": "d3e929ea53938b9e",
+    "title": "Former Liberty Mutual Research Property in Hopkinton Sells for $3.8 Million at Auction - Boston Real Estate Times",
+    "category_hint": "other",
+    "articles": 1,
+    "publishers": 1,
+    "indicative_usd_values": [
+      3800000
+    ],
+    "amount_variation_pct": 0.0,
+    "last_publication_at": "2026-12-31T17:04:40+00:00",
+    "priority": 1,
+    "checks_needed": [
+      "Не найден проверенный результат конкретного лота из официального источника"
+    ],
+    "decision": "needs_official_primary_source",
+    "is_verified_sale": false,
+    "candidate_ids": [
+      "5b4a911eefb72e2a"
+    ],
+    "links": [
+      {
+        "candidate_id": "5b4a911eefb72e2a",
+        "title": "Former Liberty Mutual Research Property in Hopkinton Sells for $3.8 Million at Auction - Boston Real Estate Times",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLURrMTVuQjJFNWpQaGpESmU3ZzFKNnd1cVZwb2NsMFROTHNTaFJCRE13SDJsUFkxUEFsVkpNSWtGNWF5ZVhYRGdJZXBCdkR0R1JpcnpNejBaUFVoMEdlZWo2Rkh4OEN1V24xbDZVdlY0RlBSOXhrYUMtLVV3VTQtYkoyVG0wS3gxTEFDUWdZcDAzWkdhSFdNTm9ia3h6SnhOaGNhSmtzXzZmeFhYdWZib3pVZGFfWGxrdTMtaQ?oc=5",
+        "publisher_name": "Boston Real Estate Times",
+        "publisher_url": "https://bostonrealestatetimes.com",
+        "published_at": "2026-12-31T17:04:40+00:00",
+        "indicative_usd": 3800000
       }
     ]
   },
@@ -9753,38 +9775,6 @@
         "publisher_url": "https://sports.yahoo.com",
         "published_at": "2026-10-30T07:00:00+00:00",
         "indicative_usd": 1000000
-      }
-    ]
-  },
-  {
-    "group_id": "4ea80ff7281495e4",
-    "title": "The “Hatfield” Apple-1 computer achieves $1.15 million at Bonhams New York after bidding war - Adafruit",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1150000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-29T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "f4b301d5f99b49f1"
-    ],
-    "links": [
-      {
-        "candidate_id": "f4b301d5f99b49f1",
-        "title": "The “Hatfield” Apple-1 computer achieves $1.15 million at Bonhams New York after bidding war - Adafruit",
-        "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQUEgwM19LLS11YmV1R3JWWVlOYjRiTTNRNTVLcGNNYU9WeHZpeFhMN1pUeGdmNE1vQU9STkFfOEVDdWxYT0pBMVFmX2lEV3BNU3RpQjZidGNzd1NOeXRfSmxwQWJaank1VzF3LURwN3NiM19jdDJUY2lSZkozZzdaR3ZYT3dyeFdRd1daQVMzV0kyOXVMYXB2RnBUWEdWdHM0UUUzVHprTVpCMElGYmdQdHhaa1FVdjdMOEpvenQ5QkVQT2JhdkdzVjFFaER4WmxnYVNYd0ZxSlBpQmdqbVRIVWlKb3ZjN3RXdGFuRmItT2F0Qjc2Rzd2V3hBZHp5bmNMc3B2UzJLLURtb1dGUXVOZU8ycFlIVlQ2ZzdQbTBYTHFQOEg1R3p6OGozU3FJejdJb01BTlJpMW5oQmg1XzBkWDJzU1BnSzNfS1ltdl9ELWs?oc=5",
-        "publisher_name": "Adafruit",
-        "publisher_url": "https://blog.adafruit.com",
-        "published_at": "2026-10-29T07:00:00+00:00",
-        "indicative_usd": 1150000
       }
     ]
   },
