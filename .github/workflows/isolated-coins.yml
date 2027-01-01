@@ -1,0 +1,40 @@
+name: Isolated synthetic coin check
+on:
+  push:
+    branches: [isolated-coins-j10-0101]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check pair and replay
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP"
+          python3 - <<'PY'
+          import datetime, hashlib, itertools, json, os, pathlib, sqlite3
+          rows = [('A',1898,1,'X','Ag','a','MS65'), ('B',1898,1,'X','Ag','a','MS63'), ('C',1898,1,'X','Ag','a','MS65')]
+          key = 'synthetic-01'
+          rev = os.environ.get('GITHUB_SHA','local')
+          db = pathlib.Path('synthetic.sqlite')
+          def trial():
+              pairs = [[a[0], b[0]] for a, b in itertools.combinations(rows,2) if a[1:] == b[1:]]
+              receipt = dict(job_key=key, revision=rev, inputs=len(rows), pairs=pairs)
+              payload = json.dumps(receipt,sort_keys=True)
+              with sqlite3.connect(db) as con:
+                  con.execute('CREATE TABLE IF NOT EXISTS jobs(k TEXT PRIMARY KEY, payload TEXT NOT NULL)')
+                  added = con.execute('INSERT OR IGNORE INTO jobs VALUES (?,?)',(key,payload)).rowcount
+              con.close()
+              with sqlite3.connect(db) as con:
+                  assert con.execute('SELECT * FROM jobs').fetchall()==[(key,payload)]
+              con.close()
+              assert len(rows)==3 and pairs==[['A','C']]
+              return payload,added
+          first,n = trial()
+          again,m = trial()
+          assert first==again and (n,m)==(1,0)
+          print('RESULT',first)
+          print('READBACK',hashlib.sha256(first.encode()).hexdigest(),'insertions',n,m,'records',1)
+          print('RUN',os.environ.get('GITHUB_RUN_ID','local'),datetime.datetime.now(datetime.timezone.utc).isoformat())
+          PY
