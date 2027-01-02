@@ -926,6 +926,31 @@
     ]
   },
   {
+    "id": "aa2afc1e62473ba10499",
+    "house": "Morton & Eden",
+    "country": "GB",
+    "domain": "mortonandeden.com",
+    "source_type": "house",
+    "category": "coins",
+    "title": "Prices Realised Important Greek Coins Auction 124 The Collection of a European Connoisseur 26-27 September 2023 - Morton and Eden",
+    "publication_at": "2023-09-27T07:00:00+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM05odHdjZk9aZkFkeEVtZnNxSFZQOW5BQzMwcVZROG5qSWs3YVAzUjFrRjBkSVpDczFQVzI5eHhhN1E5cDRlUk1hVFZOOW9HSl9LaWxjYlUtNUlweW45TnhiZGVMaXNSQzdweXRfNVZWZTdNcXJic1EwbXQ1bURxZGJpNkhGNktidFlGNmJB?oc=5",
+    "publisher_website": "https://www.mortonandeden.com",
+    "native_amount": 26,
+    "native_currency": "EUR",
+    "raw_price": "eur 26",
+    "indicative_usd": null,
+    "possible_aggregate": false,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
+    ]
+  },
+  {
     "id": "101fa98c6cb10fe4b3f6",
     "house": "Woolley & Wallis",
     "country": "GB",
@@ -1482,6 +1507,32 @@
       "Требуется оригинальная страница с окончательной ценой конкретного лота",
       "Дата публикации не считается датой продажи",
       "Без официального результата запись не является подтверждённой"
+    ]
+  },
+  {
+    "id": "ef5b09c247abe8a53bf2",
+    "house": "Morton & Eden",
+    "country": "GB",
+    "domain": "mortonandeden.com",
+    "source_type": "house",
+    "category": "coins",
+    "title": "Prices Realised War Medals, Orders and Decorations Auction 98 29 November 2018 Sale Total (including Buyer’s Premium): £215,1 - Morton and Eden",
+    "publication_at": "2020-06-18T14:58:26+00:00",
+    "google_news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeFpBaDVTdFRMQjdEZU01blZ0M21MUnVUT2J3aTluS1hWYXZuNTFzczRDeGN0dXp0YzZjdE9YUVEyUHpQNWdKa0Z4cG5JcFhzNXp1UjB5WEkxTWNKN25zdElVUHVQb0N4Z25Nd1c2dmtNM0I4QXRWZk1fZlhFSUpzamF4bC05dw?oc=5",
+    "publisher_website": "https://www.mortonandeden.com",
+    "native_amount": 215,
+    "native_currency": "GBP",
+    "raw_price": "£215,1",
+    "indicative_usd": null,
+    "possible_aggregate": true,
+    "status": "needs_primary_source",
+    "verified_sale": false,
+    "review_reasons": [
+      "Требуется оригинальная страница с окончательной ценой конкретного лота",
+      "Дата публикации не считается датой продажи",
+      "Без официального результата запись не является подтверждённой",
+      "В заголовке есть признаки суммы всего аукциона",
+      "Требуется конвертация валюты на дату продажи; порог $300 000 ещё не проверен"
     ]
   },
   {
