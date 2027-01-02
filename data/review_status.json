@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2027-01-01T20:05:06.034884+00:00",
+  "generated_at_utc": "2027-01-02T06:47:41.849481+00:00",
   "candidate_messages": 499,
-  "potential_sale_groups": 228,
-  "potential_repeats": 271,
+  "potential_sale_groups": 227,
+  "potential_repeats": 272,
   "groups_with_multiple_publishers": 58,
-  "groups_with_price_conflicts": 1,
+  "groups_with_price_conflicts": 2,
   "officially_verified_by_this_step": 0,
   "status": "triage_only",
   "note": "Автоматическая группировка публикаций и поиск противоречий. Никакая группа не считается подтвержденной продажей без сверки официального результата конкретного лота."

@@ -2506,6 +2506,20 @@
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   },
   {
+    "id": "36866242e99c03f4",
+    "title": "Princess Diana’s revenge dress sells at auction for nearly $6M - Page Six",
+    "summary": "Princess Diana’s revenge dress sells at auction for nearly $6M    Page Six",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1NySzJzT1YwWUlNSWotcnIxTXltRXhISjlNWmtseHNvaFJxSUlVbFgtc1VDUGtEYTBvN3QwS0xKQnotd2ZqR0lUZ09TMTVYUWMyM3F4dU9KZUVWX2xZd0E3UlQ5S0tkMkhQeWlHcUtiR2xBenBjNWdfcHVWNjFyY28yTFRnd3VVYzAzMmUtaHJfQ3hGSVhnQTRyY2Jsdzg?oc=5",
+    "published_at": "2026-12-09T08:00:00+00:00",
+    "indicative_usd": 6000000,
+    "category_hint": "other",
+    "source_name": "Google News: auction \"sold for\" \"million\"",
+    "publisher_name": "Page Six",
+    "publisher_url": "https://pagesix.com",
+    "status": "candidate",
+    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
+  },
+  {
     "id": "19a47f5a5d292dfa",
     "title": "Sotheby's sale celebrating the legacy of Anthony DeLorenzo achieves $10 million - ArtDaily",
     "summary": "Sotheby's sale celebrating the legacy of Anthony DeLorenzo achieves $10 million    ArtDaily",
@@ -6930,20 +6944,6 @@
     "source_name": "Google News: auction \"sold for\" \"million\"",
     "publisher_name": "Parade Magazine",
     "publisher_url": "https://parade.com",
-    "status": "candidate",
-    "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
-  },
-  {
-    "id": "2ca9f4ccdfc79e25",
-    "title": "This One-of-a-Kind Michael Jordan Collectible Just Sold for Nearly $1 Million - Yahoo Sports",
-    "summary": "This One-of-a-Kind Michael Jordan Collectible Just Sold for Nearly $1 Million    Yahoo Sports",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWVEwMWs1ZExVWmlUWWFoTEFYWmpEV1ItVzhjNGtpX2JIaVpkUDZncS1nNHJSbVFqTFdiZlREX2ZHcGoyd2tkSHp2ZUxEZ2FZMmV6ckNFVE96cE04M2dKdkRRUGpaeXJaS2FKdDA4dTdYVGhqMnlGa0xfZnRvUVBabVpkOXJINWVMU1NaNQ?oc=5",
-    "published_at": "2026-10-30T07:00:00+00:00",
-    "indicative_usd": 1000000,
-    "category_hint": "other",
-    "source_name": "Google News: sports card collectible auction \"sold for\"",
-    "publisher_name": "Yahoo Sports",
-    "publisher_url": "https://sports.yahoo.com",
     "status": "candidate",
     "note": "Сообщение требует проверки. Цена, тип сделки и дата продажи не установлены."
   }

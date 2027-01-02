@@ -231,22 +231,24 @@
     ]
   },
   {
-    "group_id": "cb00e6b5cb71647d",
+    "group_id": "f5475f75e9e11845",
     "title": "She Bought a Famous Gown at a Charity Auction in 1998 and Kept It in Storage. Princess Diana’s “Revenge Dress” Just Sold for $7.2 Million, and Medicaid Wants Her Closet Appraised - Yahoo Finance",
     "category_hint": "other",
-    "articles": 26,
-    "publishers": 25,
+    "articles": 27,
+    "publishers": 26,
     "indicative_usd_values": [
+      6000000,
       7000000,
       7190000,
       7196000,
       7200000
     ],
-    "amount_variation_pct": 2.8,
+    "amount_variation_pct": 16.7,
     "last_publication_at": "2026-12-18T00:04:00+00:00",
     "priority": 2,
     "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
+      "Не найден проверенный результат конкретного лота из официального источника",
+      "Различающиеся суммы из публикаций — проверить округление и комиссию"
     ],
     "decision": "needs_official_primary_source",
     "is_verified_sale": false,
@@ -276,7 +278,8 @@
       "a0c4f24c5a8a25d8",
       "f9d4f706326cbd9b",
       "95c0c6ff918769fe",
-      "956419b95cd3555c"
+      "956419b95cd3555c",
+      "36866242e99c03f4"
     ],
     "links": [
       {
@@ -9743,38 +9746,6 @@
         "publisher_url": "https://parade.com",
         "published_at": "2026-10-30T07:00:00+00:00",
         "indicative_usd": 27500000
-      }
-    ]
-  },
-  {
-    "group_id": "a26bdd5798a908a5",
-    "title": "This One-of-a-Kind Michael Jordan Collectible Just Sold for Nearly $1 Million - Yahoo Sports",
-    "category_hint": "other",
-    "articles": 1,
-    "publishers": 1,
-    "indicative_usd_values": [
-      1000000
-    ],
-    "amount_variation_pct": 0.0,
-    "last_publication_at": "2026-10-30T07:00:00+00:00",
-    "priority": 1,
-    "checks_needed": [
-      "Не найден проверенный результат конкретного лота из официального источника"
-    ],
-    "decision": "needs_official_primary_source",
-    "is_verified_sale": false,
-    "candidate_ids": [
-      "2ca9f4ccdfc79e25"
-    ],
-    "links": [
-      {
-        "candidate_id": "2ca9f4ccdfc79e25",
-        "title": "This One-of-a-Kind Michael Jordan Collectible Just Sold for Nearly $1 Million - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWVEwMWs1ZExVWmlUWWFoTEFYWmpEV1ItVzhjNGtpX2JIaVpkUDZncS1nNHJSbVFqTFdiZlREX2ZHcGoyd2tkSHp2ZUxEZ2FZMmV6ckNFVE96cE04M2dKdkRRUGpaeXJaS2FKdDA4dTdYVGhqMnlGa0xfZnRvUVBabVpkOXJINWVMU1NaNQ?oc=5",
-        "publisher_name": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "published_at": "2026-10-30T07:00:00+00:00",
-        "indicative_usd": 1000000
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "last_attempt_utc": "2027-01-01T20:05:01.063208+00:00",
+  "last_attempt_utc": "2027-01-02T06:47:37.187764+00:00",
   "sources_checked": 10,
   "sources_ok": 10,
   "candidates_count": 500,
@@ -15,7 +15,7 @@
       "name": "Google News: collectible auction \"sells for\"",
       "status": "ok",
       "articles_seen": 100,
-      "new_candidates": 34
+      "new_candidates": 33
     },
     {
       "name": "Google News: auction \"achieves\" \"$\"",
@@ -26,8 +26,8 @@
     {
       "name": "Google News: private sale art collectible \"million\"",
       "status": "ok",
-      "articles_seen": 78,
-      "new_candidates": 15
+      "articles_seen": 79,
+      "new_candidates": 16
     },
     {
       "name": "Google News: vintage car auction \"sold for\"",
